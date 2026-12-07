@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "view": "prime-three-quarter-right",
+  "visemes": {
+    "rest": "prime-three-quarter-rest.png",
+    "narrow": "prime-three-quarter-narrow.png",
+    "ih": "prime-three-quarter-ih.png",
+    "close": "prime-three-quarter-close.png"
+  },
+  "poses": {
+    "dink-ready": {
+      "origin": [
+        132,
+        98
+      ],
+      "patch": "dink-ready-muzzle.png"
+    },
+    "dink-load": {
+      "origin": [
+        132,
+        98
+      ],
+      "patch": "dink-load-muzzle.png"
+    },
+    "dink-contact": {
+      "origin": [
+        132,
+        98
+      ],
+      "patch": "dink-contact-muzzle.png"
+    },
+    "dink-finish": {
+      "origin": [
+        132,
+        98
+      ],
+      "patch": "dink-finish-muzzle.png"
+    },
+    "dink-recover": {
+      "origin": [
+        132,
+        98
+      ],
+      "patch": "dink-recover-muzzle.png"
+    }
+  },
+  "tracks": {
+    "voc_dink": {
+      "clock": "elapsed-from-scheduled-vocal-start",
+      "audioSha256": "a8bf492698ced0018b238085c49f6dcb27b8e4d98dd390a00321cca97ae4101b",
+      "cues": [
+        {
+          "ms": 0,
+          "viseme": "narrow"
+        },
+        {
+          "ms": 33,
+          "viseme": "ih"
+        },
+        {
+          "ms": 142,
+          "viseme": "narrow"
+        },
+        {
+          "ms": 290,
+          "viseme": "close"
+        },
+        {
+          "ms": 320,
+          "viseme": "narrow"
+        },
+        {
+          "ms": 350,
+          "viseme": "rest"
+        }
+      ]
+    }
+  }
+}

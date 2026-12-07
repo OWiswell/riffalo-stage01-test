@@ -1,0 +1,600 @@
+{
+  "stage_id": "stage01_pickleball_kitchen_v4",
+  "title": "First Match Ready! (Kitchen Rules \u2014 Extended 64-Bar Cut)",
+  "bpm": 96,
+  "time_signature": "4/4",
+  "sample_rate": 48000,
+  "samples_per_beat": 30000,
+  "samples_per_bar": 120000,
+  "cells_per_bar": 16,
+  "samples_per_cell": 7500,
+  "total_bars": 64,
+  "total_samples": 7680000,
+  "duration_seconds": 160.0,
+  "default_tolerance_ms": 175,
+  "stems": {
+    "good": "stems/pickleball_good_96bpm.wav",
+    "cool": "stems/pickleball_cool_96bpm.wav",
+    "bad": "stems/pickleball_bad_96bpm.wav",
+    "awful": "stems/pickleball_awful_96bpm.wav"
+  },
+  "solo_sections": [
+    {
+      "id": "intro",
+      "start_bar": 1,
+      "end_bar": 4,
+      "start_sample": 0,
+      "end_sample": 480000
+    },
+    {
+      "id": "setup1",
+      "start_bar": 5,
+      "end_bar": 6,
+      "start_sample": 480000,
+      "end_sample": 720000
+    },
+    {
+      "id": "setup2",
+      "start_bar": 19,
+      "end_bar": 20,
+      "start_sample": 2160000,
+      "end_sample": 2400000
+    },
+    {
+      "id": "setup3",
+      "start_bar": 33,
+      "end_bar": 34,
+      "start_sample": 3840000,
+      "end_sample": 4080000
+    },
+    {
+      "id": "bridge",
+      "start_bar": 47,
+      "end_bar": 50,
+      "start_sample": 5520000,
+      "end_sample": 6000000
+    },
+    {
+      "id": "freestyle_cool",
+      "start_bar": 59,
+      "end_bar": 60,
+      "start_sample": 6960000,
+      "end_sample": 7200000
+    },
+    {
+      "id": "outro",
+      "start_bar": 61,
+      "end_bar": 64,
+      "start_sample": 7200000,
+      "end_sample": 7680000
+    }
+  ],
+  "phrases": [
+    {
+      "phrase_id": 1,
+      "lesson": 1,
+      "teacher_bar": 7,
+      "player_bar": 8,
+      "cues": [
+        {
+          "cell": 0,
+          "target_sample": 840000,
+          "button": "TRIANGLE",
+          "syllable": "Step!",
+          "cue_id": "voc_step"
+        }
+      ]
+    },
+    {
+      "phrase_id": 2,
+      "lesson": 1,
+      "teacher_bar": 9,
+      "player_bar": 10,
+      "cues": [
+        {
+          "cell": 0,
+          "target_sample": 1080000,
+          "button": "CROSS",
+          "syllable": "Dink!",
+          "cue_id": "voc_dink"
+        }
+      ]
+    },
+    {
+      "phrase_id": 3,
+      "lesson": 1,
+      "teacher_bar": 11,
+      "player_bar": 12,
+      "cues": [
+        {
+          "cell": 0,
+          "target_sample": 1320000,
+          "button": "CIRCLE",
+          "syllable": "Swing!",
+          "cue_id": "voc_swing"
+        }
+      ]
+    },
+    {
+      "phrase_id": 4,
+      "lesson": 1,
+      "teacher_bar": 13,
+      "player_bar": 14,
+      "cues": [
+        {
+          "cell": 0,
+          "target_sample": 1560000,
+          "button": "SQUARE",
+          "syllable": "Drive!",
+          "cue_id": "voc_drive"
+        }
+      ]
+    },
+    {
+      "phrase_id": 5,
+      "lesson": 1,
+      "teacher_bar": 15,
+      "player_bar": 16,
+      "cues": [
+        {
+          "cell": 0,
+          "target_sample": 1800000,
+          "button": "CROSS",
+          "syllable": "Dink!",
+          "cue_id": "voc_dink"
+        }
+      ]
+    },
+    {
+      "phrase_id": 6,
+      "lesson": 1,
+      "teacher_bar": 17,
+      "player_bar": 18,
+      "cues": [
+        {
+          "cell": 0,
+          "target_sample": 2040000,
+          "button": "TRIANGLE",
+          "syllable": "Step!",
+          "cue_id": "voc_step"
+        }
+      ]
+    },
+    {
+      "phrase_id": 7,
+      "lesson": 2,
+      "teacher_bar": 21,
+      "player_bar": 22,
+      "cues": [
+        {
+          "cell": 0,
+          "target_sample": 2520000,
+          "button": "TRIANGLE",
+          "syllable": "Step!",
+          "cue_id": "voc_step"
+        },
+        {
+          "cell": 8,
+          "target_sample": 2580000,
+          "button": "CROSS",
+          "syllable": "Dink!",
+          "cue_id": "voc_dink"
+        }
+      ]
+    },
+    {
+      "phrase_id": 8,
+      "lesson": 2,
+      "teacher_bar": 23,
+      "player_bar": 24,
+      "cues": [
+        {
+          "cell": 0,
+          "target_sample": 2760000,
+          "button": "CIRCLE",
+          "syllable": "Swing!",
+          "cue_id": "voc_swing"
+        },
+        {
+          "cell": 8,
+          "target_sample": 2820000,
+          "button": "SQUARE",
+          "syllable": "Drive!",
+          "cue_id": "voc_drive"
+        }
+      ]
+    },
+    {
+      "phrase_id": 9,
+      "lesson": 2,
+      "teacher_bar": 25,
+      "player_bar": 26,
+      "cues": [
+        {
+          "cell": 0,
+          "target_sample": 3000000,
+          "button": "TRIANGLE",
+          "syllable": "Step!",
+          "cue_id": "voc_step"
+        },
+        {
+          "cell": 8,
+          "target_sample": 3060000,
+          "button": "CIRCLE",
+          "syllable": "Swing!",
+          "cue_id": "voc_swing"
+        }
+      ]
+    },
+    {
+      "phrase_id": 10,
+      "lesson": 2,
+      "teacher_bar": 27,
+      "player_bar": 28,
+      "cues": [
+        {
+          "cell": 0,
+          "target_sample": 3240000,
+          "button": "SQUARE",
+          "syllable": "Drive!",
+          "cue_id": "voc_drive"
+        },
+        {
+          "cell": 8,
+          "target_sample": 3300000,
+          "button": "CROSS",
+          "syllable": "Dink!",
+          "cue_id": "voc_dink"
+        }
+      ]
+    },
+    {
+      "phrase_id": 11,
+      "lesson": 2,
+      "teacher_bar": 29,
+      "player_bar": 30,
+      "cues": [
+        {
+          "cell": 0,
+          "target_sample": 3480000,
+          "button": "CROSS",
+          "syllable": "Dink!",
+          "cue_id": "voc_dink"
+        },
+        {
+          "cell": 8,
+          "target_sample": 3540000,
+          "button": "TRIANGLE",
+          "syllable": "Step!",
+          "cue_id": "voc_step"
+        }
+      ]
+    },
+    {
+      "phrase_id": 12,
+      "lesson": 2,
+      "teacher_bar": 31,
+      "player_bar": 32,
+      "cues": [
+        {
+          "cell": 0,
+          "target_sample": 3720000,
+          "button": "CIRCLE",
+          "syllable": "Swing!",
+          "cue_id": "voc_swing"
+        },
+        {
+          "cell": 8,
+          "target_sample": 3780000,
+          "button": "CROSS",
+          "syllable": "Dink!",
+          "cue_id": "voc_dink"
+        }
+      ]
+    },
+    {
+      "phrase_id": 13,
+      "lesson": 3,
+      "teacher_bar": 35,
+      "player_bar": 36,
+      "cues": [
+        {
+          "cell": 0,
+          "target_sample": 4200000,
+          "button": "TRIANGLE",
+          "syllable": "Step!",
+          "cue_id": "voc_step"
+        },
+        {
+          "cell": 6,
+          "target_sample": 4245000,
+          "button": "CROSS",
+          "syllable": "Dink!",
+          "cue_id": "voc_dink"
+        },
+        {
+          "cell": 12,
+          "target_sample": 4290000,
+          "button": "SQUARE",
+          "syllable": "Drive!",
+          "cue_id": "voc_drive"
+        }
+      ]
+    },
+    {
+      "phrase_id": 14,
+      "lesson": 3,
+      "teacher_bar": 37,
+      "player_bar": 38,
+      "cues": [
+        {
+          "cell": 0,
+          "target_sample": 4440000,
+          "button": "CIRCLE",
+          "syllable": "Swing!",
+          "cue_id": "voc_swing"
+        },
+        {
+          "cell": 6,
+          "target_sample": 4485000,
+          "button": "TRIANGLE",
+          "syllable": "Step!",
+          "cue_id": "voc_step"
+        },
+        {
+          "cell": 12,
+          "target_sample": 4530000,
+          "button": "CROSS",
+          "syllable": "Dink!",
+          "cue_id": "voc_dink"
+        }
+      ]
+    },
+    {
+      "phrase_id": 15,
+      "lesson": 3,
+      "teacher_bar": 39,
+      "player_bar": 40,
+      "cues": [
+        {
+          "cell": 2,
+          "target_sample": 4695000,
+          "button": "CROSS",
+          "syllable": "Dink!",
+          "cue_id": "voc_dink"
+        },
+        {
+          "cell": 8,
+          "target_sample": 4740000,
+          "button": "CIRCLE",
+          "syllable": "Swing!",
+          "cue_id": "voc_swing"
+        },
+        {
+          "cell": 12,
+          "target_sample": 4770000,
+          "button": "SQUARE",
+          "syllable": "Drive!",
+          "cue_id": "voc_drive"
+        }
+      ]
+    },
+    {
+      "phrase_id": 16,
+      "lesson": 3,
+      "teacher_bar": 41,
+      "player_bar": 42,
+      "cues": [
+        {
+          "cell": 0,
+          "target_sample": 4920000,
+          "button": "TRIANGLE",
+          "syllable": "Step!",
+          "cue_id": "voc_step"
+        },
+        {
+          "cell": 4,
+          "target_sample": 4950000,
+          "button": "TRIANGLE",
+          "syllable": "Step!",
+          "cue_id": "voc_step"
+        },
+        {
+          "cell": 10,
+          "target_sample": 4995000,
+          "button": "SQUARE",
+          "syllable": "Drive!",
+          "cue_id": "voc_drive"
+        }
+      ]
+    },
+    {
+      "phrase_id": 17,
+      "lesson": 3,
+      "teacher_bar": 43,
+      "player_bar": 44,
+      "cues": [
+        {
+          "cell": 0,
+          "target_sample": 5160000,
+          "button": "CROSS",
+          "syllable": "Dink!",
+          "cue_id": "voc_dink"
+        },
+        {
+          "cell": 6,
+          "target_sample": 5205000,
+          "button": "CIRCLE",
+          "syllable": "Swing!",
+          "cue_id": "voc_swing"
+        },
+        {
+          "cell": 10,
+          "target_sample": 5235000,
+          "button": "TRIANGLE",
+          "syllable": "Step!",
+          "cue_id": "voc_step"
+        }
+      ]
+    },
+    {
+      "phrase_id": 18,
+      "lesson": 3,
+      "teacher_bar": 45,
+      "player_bar": 46,
+      "cues": [
+        {
+          "cell": 0,
+          "target_sample": 5400000,
+          "button": "CIRCLE",
+          "syllable": "Swing!",
+          "cue_id": "voc_swing"
+        },
+        {
+          "cell": 8,
+          "target_sample": 5460000,
+          "button": "SQUARE",
+          "syllable": "Drive!",
+          "cue_id": "voc_drive"
+        },
+        {
+          "cell": 12,
+          "target_sample": 5490000,
+          "button": "CROSS",
+          "syllable": "Dink!",
+          "cue_id": "voc_dink"
+        }
+      ]
+    },
+    {
+      "phrase_id": 19,
+      "lesson": 4,
+      "teacher_bar": 51,
+      "player_bar": 52,
+      "cues": [
+        {
+          "cell": 0,
+          "target_sample": 6120000,
+          "button": "TRIANGLE",
+          "syllable": "Step!",
+          "cue_id": "voc_step"
+        },
+        {
+          "cell": 6,
+          "target_sample": 6165000,
+          "button": "CROSS",
+          "syllable": "Dink!",
+          "cue_id": "voc_dink"
+        },
+        {
+          "cell": 12,
+          "target_sample": 6210000,
+          "button": "CIRCLE",
+          "syllable": "Swing!",
+          "cue_id": "voc_swing"
+        }
+      ]
+    },
+    {
+      "phrase_id": 20,
+      "lesson": 4,
+      "teacher_bar": 53,
+      "player_bar": 54,
+      "cues": [
+        {
+          "cell": 0,
+          "target_sample": 6360000,
+          "button": "CIRCLE",
+          "syllable": "Swing!",
+          "cue_id": "voc_swing"
+        },
+        {
+          "cell": 4,
+          "target_sample": 6390000,
+          "button": "CROSS",
+          "syllable": "Dink!",
+          "cue_id": "voc_dink"
+        },
+        {
+          "cell": 10,
+          "target_sample": 6435000,
+          "button": "SQUARE",
+          "syllable": "Drive!",
+          "cue_id": "voc_drive"
+        }
+      ]
+    },
+    {
+      "phrase_id": 21,
+      "lesson": 4,
+      "teacher_bar": 55,
+      "player_bar": 56,
+      "cues": [
+        {
+          "cell": 2,
+          "target_sample": 6615000,
+          "button": "TRIANGLE",
+          "syllable": "Step!",
+          "cue_id": "voc_step"
+        },
+        {
+          "cell": 6,
+          "target_sample": 6645000,
+          "button": "CROSS",
+          "syllable": "Dink!",
+          "cue_id": "voc_dink"
+        },
+        {
+          "cell": 10,
+          "target_sample": 6675000,
+          "button": "CIRCLE",
+          "syllable": "Swing!",
+          "cue_id": "voc_swing"
+        },
+        {
+          "cell": 14,
+          "target_sample": 6705000,
+          "button": "SQUARE",
+          "syllable": "Drive!",
+          "cue_id": "voc_drive"
+        }
+      ]
+    },
+    {
+      "phrase_id": 22,
+      "lesson": 4,
+      "teacher_bar": 57,
+      "player_bar": 58,
+      "cues": [
+        {
+          "cell": 0,
+          "target_sample": 6840000,
+          "button": "TRIANGLE",
+          "syllable": "Step!",
+          "cue_id": "voc_step"
+        },
+        {
+          "cell": 4,
+          "target_sample": 6870000,
+          "button": "CROSS",
+          "syllable": "Dink!",
+          "cue_id": "voc_dink"
+        },
+        {
+          "cell": 8,
+          "target_sample": 6900000,
+          "button": "CIRCLE",
+          "syllable": "Swing!",
+          "cue_id": "voc_swing"
+        },
+        {
+          "cell": 12,
+          "target_sample": 6930000,
+          "button": "SQUARE",
+          "syllable": "Drive!",
+          "cue_id": "voc_drive"
+        }
+      ]
+    }
+  ]
+}

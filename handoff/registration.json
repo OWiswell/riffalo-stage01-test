@@ -1,0 +1,62 @@
+{
+  "handoff-settle": {
+    "file": "settle.png",
+    "base": "settle-rest",
+    "transform": [
+      -5.9,
+      7.2,
+      0.392
+    ],
+    "cut": [
+      0,
+      409
+    ],
+    "contact": {
+      "sole": 0.92308,
+      "feet": [
+        0.36653,
+        0.5678
+      ]
+    }
+  },
+  "handoff-prepare": {
+    "file": "prepare.png",
+    "base": "dink-ready",
+    "transform": [
+      -3.4,
+      -3.3,
+      0.395
+    ],
+    "cut": [
+      0,
+      413
+    ],
+    "contact": {
+      "sole": 0.93522,
+      "feet": [
+        0.38771,
+        0.59534
+      ]
+    }
+  },
+  "handoff-track": {
+    "file": "track.png",
+    "base": "dink-ready",
+    "transform": [
+      -6.5,
+      0,
+      0.39
+    ],
+    "cut": [
+      0,
+      240
+    ],
+    "contact": {
+      "sole": 0.93522,
+      "feet": [
+        0.38771,
+        0.59534
+      ]
+    }
+  }
+}

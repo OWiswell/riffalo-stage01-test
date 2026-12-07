@@ -1,0 +1,30 @@
+{
+  "cue_id": "voc_step",
+  "button": "TRIANGLE",
+  "phrase_id": 1,
+  "chart_id": "stage01_pickleball_kitchen_v4",
+  "target_sample": 840000,
+  "target_seconds": 17.5,
+  "sample_rate": 48000,
+  "duration_ms": 809.98,
+  "sha256": "db6335098f059543b7f621ecf5925e5a866c91ca1b0391a07ef7063e48e6a3b5",
+  "acoustic_landmarks_ms": {
+    "s_fricative": [0, 150],
+    "t_stop_gap": [150, 225],
+    "t_burst_to_eh_vowel": [230, 335],
+    "p_bilabial_closure": [340, 365],
+    "digital_silence_start": 370
+  },
+  "markers_ms": {
+    "onset": 0,
+    "stressed_vowel_eh": 240,
+    "p_closure": 340,
+    "return_to_rest": 410
+  },
+  "frames": {
+    "onset": "art/p01_prime/prime-head-onset.png",
+    "vowel": "art/p01_prime/prime-head-vowel.png",
+    "p_close": "art/p01_prime/prime-head-p-close.png",
+    "rest": "art/p01_prime/prime-head-rest.png"
+  }
+}

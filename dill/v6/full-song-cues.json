@@ -1,0 +1,9008 @@
+{
+  "chart": "stage01_pickleball_kitchen_v4",
+  "chartSha256": "b47d2d7b37d938486e0aeda01c140913eda0f14b8012d6f358df08cac767973e",
+  "backingSha256": "9943065303d69a01548fd3f3e786aa792f9e534b72682b43970cb58b522288f2",
+  "bpm": 96,
+  "sampleRate": 48000,
+  "fps": 24,
+  "duration": 160.0,
+  "route": "GOOD with editorial player answers",
+  "count": {
+    "bar": 33,
+    "clipSeconds": 2.4583333333333335,
+    "stageSeconds": 82.45833333333333,
+    "basis": "first strong voicing in second clause, acoustic estimate"
+  },
+  "voiceTracks": {
+    "1": {
+      "file": "intro_a_01_02.wav",
+      "accentSamples": [],
+      "accentMethod": "continuous speech track",
+      "stageSample": 0,
+      "durationSamples": 218400,
+      "sourceSamples": 218400,
+      "sha256": "4aa951aa1fabf23337e8827305b21d2a4a55e5885e8031a1b535d0c4c6e76cc6",
+      "mouthMethod": "estimated from dry vocal",
+      "mouth": [
+        "teeth",
+        "teeth",
+        "teeth",
+        "rest",
+        "wide",
+        "wide",
+        "wide",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "teeth",
+        "wide",
+        "wide",
+        "teeth",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "teeth",
+        "teeth",
+        "teeth",
+        "teeth",
+        "wide",
+        "wide",
+        "open",
+        "round",
+        "round",
+        "round",
+        "wide",
+        "wide",
+        "round",
+        "round",
+        "wide",
+        "open",
+        "open",
+        "wide",
+        "wide",
+        "narrow",
+        "teeth",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "teeth",
+        "teeth",
+        "rest",
+        "rest",
+        "teeth",
+        "teeth",
+        "teeth",
+        "teeth",
+        "teeth",
+        "teeth",
+        "teeth",
+        "wide",
+        "open",
+        "open",
+        "round",
+        "wide",
+        "teeth",
+        "teeth",
+        "teeth",
+        "wide",
+        "round",
+        "narrow",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "teeth",
+        "wide",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "wide",
+        "wide",
+        "wide",
+        "wide",
+        "wide",
+        "wide",
+        "wide",
+        "round",
+        "round",
+        "narrow",
+        "teeth",
+        "round",
+        "wide",
+        "wide",
+        "narrow",
+        "rest"
+      ]
+    },
+    "3": {
+      "file": "intro_b_03_04.wav",
+      "accentSamples": [],
+      "accentMethod": "continuous speech track",
+      "stageSample": 240000,
+      "durationSamples": 218400,
+      "sourceSamples": 218400,
+      "sha256": "493ef016ea17c87ba50d616bf1177dbe9c3fa08fcdeae9c8f6941b91ce6c2b1a",
+      "mouthMethod": "estimated from dry vocal",
+      "mouth": [
+        "teeth",
+        "teeth",
+        "wide",
+        "wide",
+        "wide",
+        "teeth",
+        "teeth",
+        "wide",
+        "wide",
+        "wide",
+        "wide",
+        "teeth",
+        "teeth",
+        "teeth",
+        "wide",
+        "open",
+        "open",
+        "wide",
+        "round",
+        "round",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "teeth",
+        "narrow",
+        "narrow",
+        "narrow",
+        "wide",
+        "wide",
+        "rest",
+        "narrow",
+        "wide",
+        "open",
+        "narrow",
+        "wide",
+        "teeth",
+        "teeth",
+        "teeth",
+        "teeth",
+        "wide",
+        "open",
+        "round",
+        "narrow",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "wide",
+        "wide",
+        "teeth",
+        "teeth",
+        "wide",
+        "wide",
+        "wide",
+        "round",
+        "narrow",
+        "teeth",
+        "wide",
+        "open",
+        "open",
+        "wide",
+        "round",
+        "rest",
+        "rest",
+        "rest",
+        "teeth",
+        "wide",
+        "narrow",
+        "narrow",
+        "narrow",
+        "rest",
+        "rest",
+        "teeth",
+        "teeth",
+        "wide",
+        "wide",
+        "wide",
+        "wide",
+        "rest",
+        "rest",
+        "teeth",
+        "narrow",
+        "wide",
+        "round",
+        "narrow",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "wide",
+        "teeth",
+        "teeth",
+        "rest",
+        "wide",
+        "open",
+        "narrow",
+        "rest"
+      ]
+    },
+    "5": {
+      "file": "setup1_05_06.wav",
+      "accentSamples": [],
+      "accentMethod": "continuous speech track",
+      "stageSample": 480000,
+      "durationSamples": 218400,
+      "sourceSamples": 218400,
+      "sha256": "7059f9eb49732f31ebd3c048b7d3d0232a6cb1335f5c7895b701b6e32aae68c7",
+      "mouthMethod": "estimated from dry vocal",
+      "mouth": [
+        "round",
+        "wide",
+        "open",
+        "narrow",
+        "teeth",
+        "open",
+        "open",
+        "rest",
+        "teeth",
+        "teeth",
+        "teeth",
+        "teeth",
+        "rest",
+        "rest",
+        "rest",
+        "wide",
+        "wide",
+        "wide",
+        "wide",
+        "wide",
+        "wide",
+        "narrow",
+        "rest",
+        "teeth",
+        "teeth",
+        "teeth",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "teeth",
+        "wide",
+        "wide",
+        "wide",
+        "wide",
+        "rest",
+        "teeth",
+        "wide",
+        "wide",
+        "open",
+        "open",
+        "teeth",
+        "rest",
+        "wide",
+        "open",
+        "teeth",
+        "rest",
+        "rest",
+        "rest",
+        "wide",
+        "wide",
+        "wide",
+        "teeth",
+        "teeth",
+        "teeth",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "teeth",
+        "teeth",
+        "wide",
+        "open",
+        "round",
+        "teeth",
+        "rest",
+        "rest",
+        "wide",
+        "wide",
+        "wide",
+        "rest",
+        "teeth",
+        "narrow",
+        "wide",
+        "open",
+        "open",
+        "open",
+        "open",
+        "open",
+        "narrow",
+        "rest",
+        "rest",
+        "teeth",
+        "teeth",
+        "teeth",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "narrow",
+        "narrow",
+        "narrow",
+        "teeth",
+        "teeth",
+        "wide",
+        "wide",
+        "wide",
+        "wide",
+        "round",
+        "narrow",
+        "wide",
+        "round",
+        "teeth",
+        "rest"
+      ]
+    },
+    "7": {
+      "file": "call_p01.wav",
+      "accentSamples": [
+        41616
+      ],
+      "accentMethod": "clip-matched keyword key",
+      "stageSample": 720000,
+      "durationSamples": 70740,
+      "sourceSamples": 70740,
+      "sha256": "bd15f54261e8ea86e486f9072c1d280472c8da30a5f6519d5503e9eb9d800a1c",
+      "mouthMethod": "existing clip-matched keys",
+      "mouth": [
+        [
+          0,
+          "closed"
+        ],
+        [
+          23,
+          "open"
+        ],
+        [
+          118,
+          "rest"
+        ],
+        [
+          180,
+          "narrow"
+        ],
+        [
+          285,
+          "open"
+        ],
+        [
+          485,
+          "closed"
+        ],
+        [
+          540,
+          "rest"
+        ],
+        [
+          600,
+          "round"
+        ],
+        [
+          670,
+          "rest"
+        ],
+        [
+          867,
+          "teeth"
+        ],
+        [
+          966,
+          "open"
+        ],
+        [
+          1095,
+          "closed"
+        ],
+        [
+          1190,
+          "rest"
+        ]
+      ]
+    },
+    "9": {
+      "file": "call_p02.wav",
+      "accentSamples": [
+        73632
+      ],
+      "accentMethod": "clip-matched keyword key",
+      "stageSample": 960000,
+      "durationSamples": 90128,
+      "sourceSamples": 90128,
+      "sha256": "9f8a65b415f53baac4a0deb5e23aba1b1c65778383008e423b8ea2ff758f9129",
+      "mouthMethod": "existing clip-matched keys",
+      "mouth": [
+        [
+          0,
+          "narrow"
+        ],
+        [
+          55,
+          "round"
+        ],
+        [
+          218,
+          "teeth"
+        ],
+        [
+          305,
+          "open"
+        ],
+        [
+          407,
+          "narrow"
+        ],
+        [
+          464,
+          "open"
+        ],
+        [
+          550,
+          "closed"
+        ],
+        [
+          585,
+          "rest"
+        ],
+        [
+          636,
+          "narrow"
+        ],
+        [
+          695,
+          "open"
+        ],
+        [
+          940,
+          "narrow"
+        ],
+        [
+          980,
+          "rest"
+        ],
+        [
+          1108,
+          "narrow"
+        ],
+        [
+          1140,
+          "rest"
+        ],
+        [
+          1322,
+          "closed"
+        ],
+        [
+          1356,
+          "rest"
+        ],
+        [
+          1534,
+          "narrow"
+        ],
+        [
+          1580,
+          "wide"
+        ],
+        [
+          1720,
+          "closed"
+        ],
+        [
+          1750,
+          "rest"
+        ]
+      ]
+    },
+    "11": {
+      "file": "call_p03.wav",
+      "accentSamples": [
+        56640
+      ],
+      "accentMethod": "clip-matched keyword key",
+      "stageSample": 1200000,
+      "durationSamples": 91998,
+      "sourceSamples": 91998,
+      "sha256": "695e69982a6022726437c06d2c6f85c8bb81a8c712967ef8ed297acae8bc7c87",
+      "mouthMethod": "existing clip-matched keys",
+      "mouth": [
+        [
+          0,
+          "closed"
+        ],
+        [
+          155,
+          "narrow"
+        ],
+        [
+          225,
+          "wide"
+        ],
+        [
+          400,
+          "round"
+        ],
+        [
+          555,
+          "open"
+        ],
+        [
+          815,
+          "narrow"
+        ],
+        [
+          1030,
+          "closed"
+        ],
+        [
+          1180,
+          "round"
+        ],
+        [
+          1280,
+          "wide"
+        ],
+        [
+          1420,
+          "narrow"
+        ],
+        [
+          1484,
+          "wide"
+        ],
+        [
+          1680,
+          "closed"
+        ],
+        [
+          1760,
+          "rest"
+        ]
+      ]
+    },
+    "13": {
+      "file": "call_p04.wav",
+      "accentSamples": [
+        60624
+      ],
+      "accentMethod": "clip-matched keyword key",
+      "stageSample": 1440000,
+      "durationSamples": 90790,
+      "sourceSamples": 90790,
+      "sha256": "099ff5296de55ea1e636ae65ec78a3908e5d6f43dc0caeff9abb6d5435b7b10c",
+      "mouthMethod": "existing clip-matched keys",
+      "mouth": [
+        [
+          0,
+          "closed"
+        ],
+        [
+          76,
+          "open"
+        ],
+        [
+          275,
+          "round"
+        ],
+        [
+          390,
+          "narrow"
+        ],
+        [
+          480,
+          "open"
+        ],
+        [
+          635,
+          "wide"
+        ],
+        [
+          790,
+          "closed"
+        ],
+        [
+          829,
+          "rest"
+        ],
+        [
+          963,
+          "narrow"
+        ],
+        [
+          1000,
+          "rest"
+        ],
+        [
+          1263,
+          "closed"
+        ],
+        [
+          1330,
+          "round"
+        ],
+        [
+          1410,
+          "open"
+        ],
+        [
+          1620,
+          "wide"
+        ],
+        [
+          1775,
+          "teeth"
+        ],
+        [
+          1840,
+          "rest"
+        ]
+      ]
+    },
+    "15": {
+      "file": "call_p05.wav",
+      "accentSamples": [
+        90000
+      ],
+      "accentMethod": "estimated keyword region and dry-clip energy",
+      "stageSample": 1680000,
+      "durationSamples": 103200,
+      "sourceSamples": 103200,
+      "sha256": "96262f72ff605d9eb4672063bdc851e8823857b7c7ed68e0e6341082971e2e74",
+      "mouthMethod": "estimated from dry vocal",
+      "mouth": [
+        "narrow",
+        "wide",
+        "wide",
+        "open",
+        "open",
+        "teeth",
+        "teeth",
+        "teeth",
+        "wide",
+        "round",
+        "round",
+        "narrow",
+        "narrow",
+        "narrow",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "teeth",
+        "teeth",
+        "teeth",
+        "teeth",
+        "open",
+        "open",
+        "round",
+        "narrow",
+        "narrow",
+        "teeth",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "wide",
+        "wide",
+        "narrow",
+        "rest",
+        "rest",
+        "teeth"
+      ]
+    },
+    "17": {
+      "file": "call_p06.wav",
+      "accentSamples": [
+        60000
+      ],
+      "accentMethod": "estimated keyword region and dry-clip energy",
+      "stageSample": 1920000,
+      "durationSamples": 73908,
+      "sourceSamples": 73908,
+      "sha256": "2393a79fed16f9d773539670a1cf22528a17a7d1228a533cdd216a6d23151341",
+      "mouthMethod": "estimated from dry vocal",
+      "mouth": [
+        "round",
+        "round",
+        "round",
+        "round",
+        "round",
+        "wide",
+        "rest",
+        "rest",
+        "teeth",
+        "teeth",
+        "wide",
+        "open",
+        "round",
+        "wide",
+        "wide",
+        "open",
+        "open",
+        "round",
+        "round",
+        "narrow",
+        "teeth",
+        "teeth",
+        "teeth",
+        "teeth",
+        "teeth",
+        "teeth",
+        "teeth",
+        "teeth",
+        "rest",
+        "teeth",
+        "wide",
+        "wide",
+        "narrow",
+        "narrow",
+        "rest",
+        "rest",
+        "rest"
+      ]
+    },
+    "19": {
+      "file": "setup2_19_20.wav",
+      "accentSamples": [],
+      "accentMethod": "continuous speech track",
+      "stageSample": 2160000,
+      "durationSamples": 218400,
+      "sourceSamples": 218400,
+      "sha256": "ff1e23c8ac28f2dad9b19aba32eb7819ad21fb989a89e3c00230085dcde8aaa8",
+      "mouthMethod": "estimated from dry vocal",
+      "mouth": [
+        "narrow",
+        "wide",
+        "open",
+        "rest",
+        "wide",
+        "wide",
+        "round",
+        "round",
+        "narrow",
+        "rest",
+        "rest",
+        "rest",
+        "narrow",
+        "narrow",
+        "narrow",
+        "teeth",
+        "wide",
+        "wide",
+        "teeth",
+        "teeth",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "wide",
+        "round",
+        "rest",
+        "teeth",
+        "wide",
+        "round",
+        "narrow",
+        "narrow",
+        "narrow",
+        "rest",
+        "wide",
+        "wide",
+        "wide",
+        "wide",
+        "round",
+        "teeth",
+        "teeth",
+        "rest",
+        "teeth",
+        "narrow",
+        "wide",
+        "wide",
+        "wide",
+        "teeth",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "teeth",
+        "teeth",
+        "wide",
+        "open",
+        "open",
+        "open",
+        "open",
+        "teeth",
+        "teeth",
+        "teeth",
+        "wide",
+        "wide",
+        "wide",
+        "open",
+        "narrow",
+        "narrow",
+        "narrow",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "narrow",
+        "teeth",
+        "teeth",
+        "rest",
+        "teeth",
+        "teeth",
+        "wide",
+        "open",
+        "open",
+        "open",
+        "round",
+        "narrow",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "wide",
+        "wide",
+        "wide",
+        "round",
+        "round",
+        "wide",
+        "narrow",
+        "rest"
+      ]
+    },
+    "21": {
+      "file": "call_p07.wav",
+      "accentSamples": [
+        34000,
+        66000
+      ],
+      "accentMethod": "estimated keyword region and dry-clip energy",
+      "stageSample": 2400000,
+      "durationSamples": 103200,
+      "sourceSamples": 103200,
+      "sha256": "59fc32021ee35292e54ba6f41b9d43cacca17eca512634e166515773f3378c7a",
+      "mouthMethod": "estimated from dry vocal",
+      "mouth": [
+        "round",
+        "wide",
+        "wide",
+        "open",
+        "open",
+        "open",
+        "open",
+        "teeth",
+        "teeth",
+        "rest",
+        "rest",
+        "rest",
+        "wide",
+        "round",
+        "narrow",
+        "teeth",
+        "round",
+        "wide",
+        "wide",
+        "narrow",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "teeth",
+        "teeth",
+        "teeth",
+        "rest",
+        "teeth",
+        "open",
+        "wide",
+        "rest",
+        "narrow",
+        "narrow",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "teeth",
+        "wide",
+        "open",
+        "narrow",
+        "teeth",
+        "teeth"
+      ]
+    },
+    "23": {
+      "file": "call_p08.wav",
+      "accentSamples": [
+        42000,
+        82000
+      ],
+      "accentMethod": "estimated keyword region and dry-clip energy",
+      "stageSample": 2640000,
+      "durationSamples": 103200,
+      "sourceSamples": 103200,
+      "sha256": "3ed6ea9dd12b9ca97d8c45507af2a3e49e89cc20bd09ede91cef2797cd794672",
+      "mouthMethod": "estimated from dry vocal",
+      "mouth": [
+        "round",
+        "open",
+        "open",
+        "wide",
+        "wide",
+        "wide",
+        "rest",
+        "rest",
+        "narrow",
+        "wide",
+        "wide",
+        "open",
+        "open",
+        "wide",
+        "narrow",
+        "teeth",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "teeth",
+        "teeth",
+        "teeth",
+        "teeth",
+        "wide",
+        "wide",
+        "wide",
+        "open",
+        "open",
+        "wide",
+        "wide",
+        "narrow",
+        "narrow",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "narrow",
+        "teeth",
+        "teeth",
+        "wide",
+        "wide",
+        "wide",
+        "wide",
+        "wide",
+        "wide",
+        "wide",
+        "narrow",
+        "rest",
+        "rest",
+        "rest"
+      ]
+    },
+    "25": {
+      "file": "call_p09.wav",
+      "accentSamples": [
+        50000,
+        64000
+      ],
+      "accentMethod": "estimated keyword region and dry-clip energy",
+      "stageSample": 2880000,
+      "durationSamples": 103200,
+      "sourceSamples": 103200,
+      "sha256": "45537670b00b8344ebe9e99b4d9514514e87e35c8ac95e73163d42d9b7feadaf",
+      "mouthMethod": "estimated from dry vocal",
+      "mouth": [
+        "teeth",
+        "teeth",
+        "teeth",
+        "teeth",
+        "wide",
+        "round",
+        "teeth",
+        "teeth",
+        "teeth",
+        "teeth",
+        "wide",
+        "open",
+        "open",
+        "round",
+        "narrow",
+        "rest",
+        "teeth",
+        "teeth",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "teeth",
+        "teeth",
+        "teeth",
+        "teeth",
+        "teeth",
+        "rest",
+        "wide",
+        "wide",
+        "wide",
+        "narrow",
+        "narrow",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "teeth",
+        "teeth",
+        "teeth",
+        "open",
+        "open",
+        "round",
+        "wide",
+        "teeth",
+        "teeth"
+      ]
+    },
+    "27": {
+      "file": "call_p10.wav",
+      "accentSamples": [
+        42000,
+        66000
+      ],
+      "accentMethod": "estimated keyword region and dry-clip energy",
+      "stageSample": 3120000,
+      "durationSamples": 103200,
+      "sourceSamples": 103200,
+      "sha256": "902f5bb554d130b4c4a96fb4d89fcc6fee39f607b8b5888c5a6db6e9008c8c85",
+      "mouthMethod": "estimated from dry vocal",
+      "mouth": [
+        "rest",
+        "teeth",
+        "teeth",
+        "teeth",
+        "wide",
+        "wide",
+        "wide",
+        "wide",
+        "teeth",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "wide",
+        "wide",
+        "wide",
+        "teeth",
+        "teeth",
+        "teeth",
+        "wide",
+        "wide",
+        "narrow",
+        "teeth",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "narrow",
+        "wide",
+        "open",
+        "open",
+        "wide",
+        "wide",
+        "narrow",
+        "teeth",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "wide",
+        "open",
+        "open",
+        "rest",
+        "teeth"
+      ]
+    },
+    "29": {
+      "file": "call_p11.wav",
+      "accentSamples": [
+        34000,
+        64000
+      ],
+      "accentMethod": "estimated keyword region and dry-clip energy",
+      "stageSample": 3360000,
+      "durationSamples": 95048,
+      "sourceSamples": 95048,
+      "sha256": "0b77056ecf976487d952fc03512ffe73acedd4880cbfc79a33016e59250fd32a",
+      "mouthMethod": "estimated from dry vocal",
+      "mouth": [
+        "teeth",
+        "rest",
+        "rest",
+        "wide",
+        "wide",
+        "wide",
+        "wide",
+        "narrow",
+        "narrow",
+        "teeth",
+        "teeth",
+        "teeth",
+        "wide",
+        "open",
+        "open",
+        "teeth",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "teeth",
+        "wide",
+        "open",
+        "narrow",
+        "rest",
+        "teeth",
+        "teeth",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "teeth",
+        "teeth",
+        "rest",
+        "wide",
+        "open",
+        "narrow"
+      ]
+    },
+    "31": {
+      "file": "call_p12.wav",
+      "accentSamples": [
+        46000,
+        64000
+      ],
+      "accentMethod": "estimated keyword region and dry-clip energy",
+      "stageSample": 3600000,
+      "durationSamples": 103200,
+      "sourceSamples": 103200,
+      "sha256": "ee0f1ea739f73263a08a2196b2b16097c16c563ade60659d1d9a98b7a164efca",
+      "mouthMethod": "estimated from dry vocal",
+      "mouth": [
+        "narrow",
+        "wide",
+        "round",
+        "round",
+        "narrow",
+        "wide",
+        "wide",
+        "wide",
+        "wide",
+        "wide",
+        "wide",
+        "wide",
+        "round",
+        "narrow",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "teeth",
+        "teeth",
+        "teeth",
+        "round",
+        "round",
+        "round",
+        "wide",
+        "open",
+        "open",
+        "open",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "wide",
+        "wide",
+        "round",
+        "round",
+        "rest",
+        "teeth",
+        "narrow"
+      ]
+    },
+    "33": {
+      "file": "setup3_33_34.wav",
+      "accentSamples": [],
+      "accentMethod": "continuous speech track",
+      "stageSample": 3840000,
+      "durationSamples": 218400,
+      "sourceSamples": 218400,
+      "sha256": "9b130e154a4fcff5a0d35f5848a569f0e6fa1c20905bd8c61b84645c6c972b34",
+      "mouthMethod": "estimated from dry vocal",
+      "mouth": [
+        "open",
+        "open",
+        "narrow",
+        "teeth",
+        "wide",
+        "wide",
+        "wide",
+        "open",
+        "open",
+        "round",
+        "round",
+        "wide",
+        "teeth",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "teeth",
+        "wide",
+        "open",
+        "narrow",
+        "rest",
+        "wide",
+        "round",
+        "rest",
+        "teeth",
+        "wide",
+        "wide",
+        "wide",
+        "rest",
+        "narrow",
+        "wide",
+        "wide",
+        "round",
+        "narrow",
+        "narrow",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "wide",
+        "wide",
+        "wide",
+        "open",
+        "open",
+        "round",
+        "wide",
+        "open",
+        "round",
+        "round",
+        "round",
+        "round",
+        "teeth",
+        "teeth",
+        "rest",
+        "rest",
+        "wide",
+        "open",
+        "open",
+        "open",
+        "round",
+        "round",
+        "round",
+        "round",
+        "round",
+        "narrow",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "narrow",
+        "wide",
+        "teeth",
+        "teeth",
+        "teeth",
+        "teeth",
+        "open",
+        "round",
+        "round",
+        "round",
+        "wide",
+        "teeth",
+        "teeth",
+        "teeth",
+        "wide",
+        "wide",
+        "round",
+        "rest"
+      ]
+    },
+    "35": {
+      "file": "call_p13.wav",
+      "accentSamples": [
+        4000,
+        46000,
+        98000
+      ],
+      "accentMethod": "chart cell and dry-clip energy",
+      "stageSample": 4080000,
+      "durationSamples": 112800,
+      "sourceSamples": 112800,
+      "sha256": "3357711c0d8b96d60bc5652e2bd6f1eecfc1ac9736b98d307f224aa2fb4a26ab",
+      "mouthMethod": "estimated from dry vocal",
+      "mouth": [
+        "teeth",
+        "teeth",
+        "teeth",
+        "teeth",
+        "teeth",
+        "teeth",
+        "rest",
+        "teeth",
+        "wide",
+        "wide",
+        "narrow",
+        "narrow",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "wide",
+        "wide",
+        "open",
+        "round",
+        "round",
+        "rest",
+        "rest",
+        "teeth",
+        "narrow",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "teeth",
+        "teeth",
+        "round",
+        "wide",
+        "open",
+        "open",
+        "open",
+        "open",
+        "open",
+        "wide",
+        "wide",
+        "narrow"
+      ]
+    },
+    "37": {
+      "file": "call_p14.wav",
+      "accentSamples": [
+        8000,
+        48000,
+        92000
+      ],
+      "accentMethod": "chart cell and dry-clip energy",
+      "stageSample": 4320000,
+      "durationSamples": 112800,
+      "sourceSamples": 112800,
+      "sha256": "0d8524615db7b55c00dc1eefb88dd34cc3021a3bef10ca482ae979d0afe19224",
+      "mouthMethod": "estimated from dry vocal",
+      "mouth": [
+        "teeth",
+        "teeth",
+        "teeth",
+        "teeth",
+        "teeth",
+        "wide",
+        "wide",
+        "wide",
+        "wide",
+        "teeth",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "teeth",
+        "teeth",
+        "teeth",
+        "teeth",
+        "teeth",
+        "rest",
+        "rest",
+        "teeth",
+        "wide",
+        "wide",
+        "narrow",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "teeth",
+        "open",
+        "open",
+        "wide",
+        "narrow",
+        "rest",
+        "wide",
+        "teeth",
+        "narrow",
+        "rest",
+        "rest",
+        "rest"
+      ]
+    },
+    "39": {
+      "file": "call_p15.wav",
+      "accentSamples": [
+        16000,
+        68000,
+        98000
+      ],
+      "accentMethod": "chart cell and dry-clip energy",
+      "stageSample": 4560000,
+      "durationSamples": 112800,
+      "sourceSamples": 112800,
+      "sha256": "da552c004097c2c9bf7fa060fb0e9aa35d4e9b32fbdc70a73b9ef49ac3fb62e1",
+      "mouthMethod": "estimated from dry vocal",
+      "mouth": [
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "wide",
+        "wide",
+        "open",
+        "open",
+        "round",
+        "rest",
+        "rest",
+        "teeth",
+        "narrow",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "teeth",
+        "teeth",
+        "teeth",
+        "teeth",
+        "teeth",
+        "wide",
+        "wide",
+        "wide",
+        "wide",
+        "teeth",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "teeth",
+        "teeth",
+        "round",
+        "wide",
+        "open",
+        "open",
+        "open",
+        "open",
+        "open",
+        "wide",
+        "wide",
+        "wide"
+      ]
+    },
+    "41": {
+      "file": "call_p16.wav",
+      "accentSamples": [
+        4000,
+        34000,
+        82000
+      ],
+      "accentMethod": "chart cell and dry-clip energy",
+      "stageSample": 4800000,
+      "durationSamples": 112800,
+      "sourceSamples": 112800,
+      "sha256": "afab815d8dff22540764c29d3faa44a0a9ff4bc613194b9bc781d7eb6de0d005",
+      "mouthMethod": "estimated from dry vocal",
+      "mouth": [
+        "teeth",
+        "teeth",
+        "teeth",
+        "teeth",
+        "teeth",
+        "teeth",
+        "rest",
+        "teeth",
+        "wide",
+        "wide",
+        "narrow",
+        "narrow",
+        "rest",
+        "rest",
+        "rest",
+        "teeth",
+        "teeth",
+        "teeth",
+        "teeth",
+        "teeth",
+        "teeth",
+        "rest",
+        "teeth",
+        "wide",
+        "wide",
+        "narrow",
+        "narrow",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "teeth",
+        "teeth",
+        "wide",
+        "wide",
+        "wide",
+        "wide",
+        "wide",
+        "wide",
+        "wide",
+        "wide",
+        "narrow",
+        "narrow",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest"
+      ]
+    },
+    "43": {
+      "file": "call_p17.wav",
+      "accentSamples": [
+        2000,
+        54000,
+        78000
+      ],
+      "accentMethod": "chart cell and dry-clip energy",
+      "stageSample": 5040000,
+      "durationSamples": 112800,
+      "sourceSamples": 112800,
+      "sha256": "3666cd1bb9d8701b91f41875f779c6ed45f4ac063c6946525aba7d11f9908bfa",
+      "mouthMethod": "estimated from dry vocal",
+      "mouth": [
+        "teeth",
+        "open",
+        "open",
+        "wide",
+        "narrow",
+        "rest",
+        "wide",
+        "teeth",
+        "narrow",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "teeth",
+        "teeth",
+        "teeth",
+        "teeth",
+        "wide",
+        "open",
+        "open",
+        "open",
+        "teeth",
+        "teeth",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "teeth",
+        "teeth",
+        "teeth",
+        "teeth",
+        "teeth",
+        "rest",
+        "rest",
+        "teeth",
+        "wide",
+        "wide",
+        "narrow",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest"
+      ]
+    },
+    "45": {
+      "file": "call_p18.wav",
+      "accentSamples": [
+        8000,
+        68000,
+        92000
+      ],
+      "accentMethod": "chart cell and dry-clip energy",
+      "stageSample": 5280000,
+      "durationSamples": 112800,
+      "sourceSamples": 112800,
+      "sha256": "6489bc291134b687f6973bcc66b35ec2ba6ddf8e230680c66b303df3a319557b",
+      "mouthMethod": "estimated from dry vocal",
+      "mouth": [
+        "teeth",
+        "teeth",
+        "teeth",
+        "teeth",
+        "teeth",
+        "wide",
+        "wide",
+        "wide",
+        "wide",
+        "teeth",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "teeth",
+        "teeth",
+        "round",
+        "wide",
+        "open",
+        "open",
+        "open",
+        "open",
+        "open",
+        "wide",
+        "wide",
+        "narrow",
+        "rest",
+        "teeth",
+        "teeth",
+        "teeth",
+        "open",
+        "open",
+        "wide",
+        "narrow",
+        "rest",
+        "wide",
+        "teeth",
+        "narrow",
+        "rest",
+        "rest",
+        "rest"
+      ]
+    },
+    "47": {
+      "file": "bridge_a_47_48.wav",
+      "accentSamples": [],
+      "accentMethod": "continuous speech track",
+      "stageSample": 5520000,
+      "durationSamples": 218400,
+      "sourceSamples": 218400,
+      "sha256": "cdd479ec4e7e1c96adec04248c6d2d46f7ad0e59cde54d7993d83dd2ca868615",
+      "mouthMethod": "estimated from dry vocal",
+      "mouth": [
+        "teeth",
+        "narrow",
+        "wide",
+        "open",
+        "open",
+        "open",
+        "round",
+        "wide",
+        "open",
+        "open",
+        "round",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "narrow",
+        "wide",
+        "wide",
+        "wide",
+        "teeth",
+        "teeth",
+        "wide",
+        "narrow",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "wide",
+        "open",
+        "round",
+        "round",
+        "round",
+        "narrow",
+        "wide",
+        "open",
+        "teeth",
+        "teeth",
+        "wide",
+        "round",
+        "narrow",
+        "wide",
+        "open",
+        "open",
+        "round",
+        "narrow",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "teeth",
+        "teeth",
+        "teeth",
+        "wide",
+        "wide",
+        "wide",
+        "teeth",
+        "teeth",
+        "teeth",
+        "wide",
+        "wide",
+        "wide",
+        "wide",
+        "wide",
+        "wide",
+        "wide",
+        "wide",
+        "wide",
+        "wide",
+        "teeth",
+        "teeth",
+        "teeth",
+        "narrow",
+        "narrow",
+        "wide",
+        "wide",
+        "teeth",
+        "teeth",
+        "teeth",
+        "wide",
+        "wide",
+        "round",
+        "round",
+        "narrow",
+        "narrow",
+        "rest",
+        "narrow",
+        "wide",
+        "wide",
+        "open",
+        "round",
+        "rest"
+      ]
+    },
+    "49": {
+      "file": "bridge_b_49_50.wav",
+      "accentSamples": [],
+      "accentMethod": "continuous speech track",
+      "stageSample": 5760000,
+      "durationSamples": 218400,
+      "sourceSamples": 218400,
+      "sha256": "6aacb009f2b334e13dd85c49d59308df1288c8d1fd2b3d3b09bea8e220ae04d1",
+      "mouthMethod": "estimated from dry vocal",
+      "mouth": [
+        "teeth",
+        "teeth",
+        "teeth",
+        "teeth",
+        "wide",
+        "open",
+        "open",
+        "round",
+        "wide",
+        "open",
+        "round",
+        "round",
+        "wide",
+        "narrow",
+        "rest",
+        "rest",
+        "wide",
+        "wide",
+        "wide",
+        "narrow",
+        "teeth",
+        "teeth",
+        "teeth",
+        "teeth",
+        "teeth",
+        "teeth",
+        "teeth",
+        "rest",
+        "rest",
+        "rest",
+        "narrow",
+        "wide",
+        "wide",
+        "open",
+        "open",
+        "round",
+        "round",
+        "round",
+        "wide",
+        "open",
+        "teeth",
+        "teeth",
+        "teeth",
+        "wide",
+        "wide",
+        "wide",
+        "round",
+        "round",
+        "narrow",
+        "wide",
+        "wide",
+        "narrow",
+        "narrow",
+        "narrow",
+        "narrow",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "teeth",
+        "teeth",
+        "teeth",
+        "wide",
+        "open",
+        "open",
+        "open",
+        "round",
+        "wide",
+        "open",
+        "open",
+        "teeth",
+        "rest",
+        "rest",
+        "teeth",
+        "wide",
+        "open",
+        "round",
+        "round",
+        "wide",
+        "teeth",
+        "teeth",
+        "teeth",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "wide",
+        "wide",
+        "wide",
+        "wide",
+        "wide",
+        "wide",
+        "rest",
+        "narrow",
+        "narrow",
+        "rest",
+        "rest",
+        "teeth",
+        "wide",
+        "narrow",
+        "teeth",
+        "teeth",
+        "rest",
+        "rest"
+      ]
+    },
+    "51": {
+      "file": "call_p19.wav",
+      "accentSamples": [
+        4000,
+        46000,
+        98000
+      ],
+      "accentMethod": "chart cell and dry-clip energy",
+      "stageSample": 6000000,
+      "durationSamples": 112800,
+      "sourceSamples": 112800,
+      "sha256": "86f48486fad5fcc373fab264390323435e669463667584ff99891893db982c74",
+      "mouthMethod": "estimated from dry vocal",
+      "mouth": [
+        "teeth",
+        "teeth",
+        "teeth",
+        "teeth",
+        "teeth",
+        "teeth",
+        "rest",
+        "teeth",
+        "wide",
+        "wide",
+        "narrow",
+        "narrow",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "wide",
+        "wide",
+        "open",
+        "open",
+        "round",
+        "rest",
+        "rest",
+        "teeth",
+        "narrow",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "teeth",
+        "teeth",
+        "teeth",
+        "teeth",
+        "teeth",
+        "wide",
+        "wide",
+        "wide",
+        "wide",
+        "teeth",
+        "rest",
+        "rest"
+      ]
+    },
+    "53": {
+      "file": "call_p20.wav",
+      "accentSamples": [
+        8000,
+        32000,
+        82000
+      ],
+      "accentMethod": "chart cell and dry-clip energy",
+      "stageSample": 6240000,
+      "durationSamples": 112800,
+      "sourceSamples": 112800,
+      "sha256": "3ae7da0fa6c95f5363656d789899d3e6aa64f85cf8c42e7a325fd541d87d3d71",
+      "mouthMethod": "estimated from dry vocal",
+      "mouth": [
+        "teeth",
+        "teeth",
+        "teeth",
+        "teeth",
+        "teeth",
+        "wide",
+        "wide",
+        "wide",
+        "wide",
+        "teeth",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "teeth",
+        "open",
+        "open",
+        "wide",
+        "narrow",
+        "rest",
+        "wide",
+        "teeth",
+        "narrow",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "teeth",
+        "teeth",
+        "wide",
+        "wide",
+        "open",
+        "open",
+        "open",
+        "open",
+        "wide",
+        "wide",
+        "wide",
+        "narrow",
+        "teeth",
+        "teeth",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest"
+      ]
+    },
+    "55": {
+      "file": "call_p21.wav",
+      "accentSamples": [
+        18000,
+        46000,
+        84000,
+        110000
+      ],
+      "accentMethod": "chart cell and dry-clip energy",
+      "stageSample": 6480000,
+      "durationSamples": 112800,
+      "sourceSamples": 112800,
+      "sha256": "ff638f7f189e967c7f6cfdda327c8012437b0527912371a0e53564b8cd010702",
+      "mouthMethod": "estimated from dry vocal",
+      "mouth": [
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "teeth",
+        "teeth",
+        "teeth",
+        "teeth",
+        "teeth",
+        "rest",
+        "rest",
+        "teeth",
+        "wide",
+        "wide",
+        "narrow",
+        "rest",
+        "rest",
+        "rest",
+        "wide",
+        "wide",
+        "open",
+        "round",
+        "round",
+        "rest",
+        "rest",
+        "teeth",
+        "narrow",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "teeth",
+        "teeth",
+        "teeth",
+        "teeth",
+        "wide",
+        "open",
+        "open",
+        "open",
+        "teeth",
+        "teeth",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "teeth",
+        "teeth",
+        "wide",
+        "open"
+      ]
+    },
+    "57": {
+      "file": "call_p22.wav",
+      "accentSamples": [
+        4000,
+        32000,
+        68000,
+        98000
+      ],
+      "accentMethod": "chart cell and dry-clip energy",
+      "stageSample": 6720000,
+      "durationSamples": 112800,
+      "sourceSamples": 112800,
+      "sha256": "fbf3a10dfb2485fd75946a48b49233e86d5fa8c0226d085c0e247b0410e60735",
+      "mouthMethod": "estimated from dry vocal",
+      "mouth": [
+        "teeth",
+        "teeth",
+        "teeth",
+        "teeth",
+        "teeth",
+        "teeth",
+        "rest",
+        "teeth",
+        "wide",
+        "wide",
+        "narrow",
+        "narrow",
+        "rest",
+        "rest",
+        "rest",
+        "teeth",
+        "open",
+        "round",
+        "wide",
+        "narrow",
+        "rest",
+        "wide",
+        "teeth",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "teeth",
+        "teeth",
+        "teeth",
+        "teeth",
+        "teeth",
+        "wide",
+        "wide",
+        "wide",
+        "wide",
+        "teeth",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "teeth",
+        "teeth",
+        "round",
+        "wide",
+        "open",
+        "open",
+        "wide",
+        "wide",
+        "wide",
+        "wide",
+        "wide",
+        "narrow"
+      ]
+    },
+    "59": {
+      "file": "react_good_2.wav",
+      "accentSamples": [],
+      "accentMethod": "continuous speech track",
+      "stageSample": 6960000,
+      "durationSamples": 96646,
+      "sourceSamples": 96646,
+      "sha256": "dfad6ae67304418947c2721b585aed23438c53e7ad71036bb8afbd7f6f259690",
+      "mouthMethod": "estimated from dry vocal",
+      "mouth": [
+        "narrow",
+        "teeth",
+        "rest",
+        "teeth",
+        "wide",
+        "open",
+        "open",
+        "open",
+        "open",
+        "open",
+        "open",
+        "open",
+        "round",
+        "narrow",
+        "wide",
+        "round",
+        "narrow",
+        "rest",
+        "narrow",
+        "teeth",
+        "wide",
+        "open",
+        "round",
+        "round",
+        "round",
+        "round",
+        "narrow",
+        "narrow",
+        "wide",
+        "wide",
+        "round",
+        "round",
+        "round",
+        "rest",
+        "rest",
+        "narrow",
+        "wide",
+        "round",
+        "rest",
+        "narrow",
+        "narrow",
+        "narrow",
+        "rest",
+        "wide",
+        "wide",
+        "wide",
+        "wide",
+        "narrow",
+        "narrow"
+      ]
+    },
+    "61": {
+      "file": "outro_a_61_62.wav",
+      "accentSamples": [],
+      "accentMethod": "continuous speech track",
+      "stageSample": 7200000,
+      "durationSamples": 218400,
+      "sourceSamples": 218400,
+      "sha256": "9f1ca398e2e2ac3a5f46ff59515330b9e47389258e678a2c88cb04f75747b9df",
+      "mouthMethod": "estimated from dry vocal",
+      "mouth": [
+        "wide",
+        "wide",
+        "wide",
+        "wide",
+        "teeth",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "wide",
+        "wide",
+        "wide",
+        "open",
+        "open",
+        "round",
+        "round",
+        "narrow",
+        "narrow",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "wide",
+        "wide",
+        "open",
+        "open",
+        "wide",
+        "teeth",
+        "rest",
+        "teeth",
+        "teeth",
+        "teeth",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "narrow",
+        "narrow",
+        "narrow",
+        "narrow",
+        "rest",
+        "rest",
+        "wide",
+        "open",
+        "teeth",
+        "teeth",
+        "wide",
+        "round",
+        "round",
+        "round",
+        "narrow",
+        "teeth",
+        "teeth",
+        "teeth",
+        "teeth",
+        "teeth",
+        "rest",
+        "rest",
+        "rest",
+        "teeth",
+        "teeth",
+        "rest",
+        "wide",
+        "wide",
+        "wide",
+        "wide",
+        "teeth",
+        "teeth",
+        "teeth",
+        "teeth",
+        "round",
+        "round",
+        "round",
+        "round",
+        "teeth",
+        "rest",
+        "wide",
+        "narrow",
+        "rest",
+        "teeth",
+        "wide",
+        "narrow",
+        "narrow",
+        "teeth",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "wide",
+        "round",
+        "rest",
+        "rest",
+        "wide",
+        "open",
+        "round",
+        "round",
+        "wide",
+        "teeth",
+        "teeth",
+        "teeth",
+        "wide",
+        "wide",
+        "teeth",
+        "rest"
+      ]
+    },
+    "63": {
+      "file": "outro_b_63_64.wav",
+      "accentSamples": [],
+      "accentMethod": "continuous speech track",
+      "stageSample": 7440000,
+      "durationSamples": 218400,
+      "sourceSamples": 218400,
+      "sha256": "43d3a91db2b3b46b95e6e8c71b8c8ff8b19d5930040bc2aa3353148681ad613f",
+      "mouthMethod": "estimated from dry vocal",
+      "mouth": [
+        "rest",
+        "rest",
+        "rest",
+        "teeth",
+        "wide",
+        "open",
+        "round",
+        "round",
+        "open",
+        "open",
+        "open",
+        "open",
+        "open",
+        "round",
+        "round",
+        "narrow",
+        "wide",
+        "wide",
+        "open",
+        "open",
+        "rest",
+        "teeth",
+        "wide",
+        "round",
+        "round",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "narrow",
+        "wide",
+        "wide",
+        "wide",
+        "open",
+        "open",
+        "rest",
+        "wide",
+        "wide",
+        "wide",
+        "wide",
+        "wide",
+        "wide",
+        "narrow",
+        "rest",
+        "rest",
+        "teeth",
+        "teeth",
+        "wide",
+        "round",
+        "round",
+        "round",
+        "round",
+        "narrow",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "wide",
+        "wide",
+        "wide",
+        "wide",
+        "wide",
+        "wide",
+        "round",
+        "rest",
+        "rest",
+        "wide",
+        "round",
+        "round",
+        "narrow",
+        "rest",
+        "wide",
+        "wide",
+        "wide",
+        "open",
+        "round",
+        "round",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "rest",
+        "teeth",
+        "wide",
+        "narrow",
+        "narrow",
+        "narrow",
+        "wide",
+        "wide",
+        "open",
+        "open",
+        "open",
+        "narrow",
+        "wide",
+        "round",
+        "round",
+        "round",
+        "round",
+        "rest"
+      ]
+    }
+  },
+  "bodyByBar": {
+    "1": [
+      [
+        0.0,
+        "intro-flow-1"
+      ],
+      [
+        0.4166666666666667,
+        "intro-flow-2"
+      ],
+      [
+        0.5833333333333334,
+        "intro-flow-3"
+      ],
+      [
+        0.75,
+        "intro-flow-4"
+      ],
+      [
+        1.1666666666666667,
+        "intro-flow-5"
+      ],
+      [
+        1.625,
+        "intro-flow-6"
+      ],
+      [
+        2.0,
+        "intro-flow-7"
+      ],
+      [
+        2.25,
+        "intro-flow-8"
+      ],
+      [
+        2.7916666666666665,
+        "quarter"
+      ],
+      [
+        3.0,
+        "settle-weight"
+      ],
+      [
+        3.4583333333333335,
+        "front"
+      ],
+      [
+        4.291666666666667,
+        "intro-settle"
+      ]
+    ],
+    "3": [
+      [
+        0.0,
+        "front"
+      ],
+      [
+        0.5,
+        "intro-flow-2"
+      ],
+      [
+        0.625,
+        "intro-flow-3"
+      ],
+      [
+        0.7916666666666666,
+        "intro-flow-4"
+      ],
+      [
+        1.0,
+        "intro-flow-5"
+      ],
+      [
+        1.6666666666666667,
+        "intro-flow-6"
+      ],
+      [
+        1.9583333333333333,
+        "intro-flow-7"
+      ],
+      [
+        2.375,
+        "intro-flow-8"
+      ],
+      [
+        2.9166666666666665,
+        "quarter"
+      ],
+      [
+        3.625,
+        "front"
+      ],
+      [
+        4.375,
+        "listen"
+      ]
+    ],
+    "5": [
+      [
+        0.0,
+        "listen"
+      ],
+      [
+        0.375,
+        "release-flow-1"
+      ],
+      [
+        0.5416666666666666,
+        "line-between"
+      ],
+      [
+        0.7916666666666666,
+        "line-point"
+      ],
+      [
+        1.125,
+        "line-between"
+      ],
+      [
+        1.375,
+        "release-flow-2"
+      ],
+      [
+        1.5416666666666667,
+        "lesson-rise"
+      ],
+      [
+        1.7916666666666667,
+        "release-flow-3"
+      ],
+      [
+        2.1666666666666665,
+        "release-flow-4"
+      ],
+      [
+        2.75,
+        "line-palm"
+      ],
+      [
+        3.9166666666666665,
+        "teach-between"
+      ],
+      [
+        4.458333333333333,
+        "listen"
+      ]
+    ],
+    "19": [
+      [
+        0.0,
+        "quarter"
+      ],
+      [
+        0.4583333333333333,
+        "teach-between"
+      ],
+      [
+        0.6666666666666666,
+        "line-palm"
+      ],
+      [
+        1.1666666666666667,
+        "release-flow-4"
+      ],
+      [
+        1.8333333333333333,
+        "front"
+      ],
+      [
+        2.4583333333333335,
+        "listen"
+      ],
+      [
+        3.9166666666666665,
+        "ball-flow-1"
+      ],
+      [
+        4.708333333333333,
+        "ball-flow-8"
+      ],
+      [
+        4.875,
+        "teach-between"
+      ],
+      [
+        4.958333333333333,
+        "listen"
+      ]
+    ],
+    "33": [
+      [
+        0.0,
+        "quarter"
+      ],
+      [
+        0.4583333333333333,
+        "count-ready"
+      ],
+      [
+        0.7916666666666666,
+        "count-load"
+      ],
+      [
+        1.375,
+        "count-ready"
+      ],
+      [
+        1.9583333333333333,
+        "count-load"
+      ],
+      [
+        2.25,
+        "count-closed"
+      ],
+      [
+        2.4583333333333335,
+        "count-reveal"
+      ],
+      [
+        2.625,
+        "count-hold"
+      ],
+      [
+        2.7916666666666665,
+        "count-fold-closed"
+      ],
+      [
+        3.0,
+        "count-chop-finish"
+      ],
+      [
+        3.3333333333333335,
+        "combo-release"
+      ],
+      [
+        3.8333333333333335,
+        "count-settle"
+      ],
+      [
+        4.458333333333333,
+        "listen"
+      ]
+    ],
+    "59": [
+      [
+        0.0,
+        "conduct-ready"
+      ],
+      [
+        0.3333333333333333,
+        "conduct-between"
+      ],
+      [
+        0.5833333333333334,
+        "conduct-sweep"
+      ],
+      [
+        1.0,
+        "release-flow-2"
+      ],
+      [
+        1.3333333333333333,
+        "release-flow-3"
+      ],
+      [
+        1.5833333333333333,
+        "release-flow-4"
+      ],
+      [
+        2.0,
+        "listen"
+      ]
+    ],
+    "60": [
+      [
+        0.0,
+        "listen"
+      ],
+      [
+        0.4166666666666667,
+        "listen-lower"
+      ],
+      [
+        0.625,
+        "listen-rise"
+      ],
+      [
+        0.9166666666666666,
+        "listen-quiet"
+      ],
+      [
+        1.5416666666666667,
+        "listen"
+      ]
+    ],
+    "61": [
+      [
+        0.0,
+        "quarter"
+      ],
+      [
+        0.2916666666666667,
+        "release-flow-5"
+      ],
+      [
+        0.5416666666666666,
+        "outro-clear"
+      ],
+      [
+        1.25,
+        "release-flow-5"
+      ],
+      [
+        1.75,
+        "release-flow-6"
+      ],
+      [
+        2.125,
+        "release-flow-7"
+      ],
+      [
+        2.4166666666666665,
+        "release-flow-8"
+      ],
+      [
+        3.0,
+        "front"
+      ],
+      [
+        3.2916666666666665,
+        "release-flow-5"
+      ],
+      [
+        3.625,
+        "outro-clear"
+      ],
+      [
+        4.333333333333333,
+        "front"
+      ]
+    ],
+    "63": [
+      [
+        0.0,
+        "front"
+      ],
+      [
+        0.3333333333333333,
+        "release-flow-5"
+      ],
+      [
+        0.6666666666666666,
+        "outro-clear"
+      ],
+      [
+        1.4166666666666667,
+        "release-flow-5"
+      ],
+      [
+        1.7916666666666667,
+        "release-flow-6"
+      ],
+      [
+        2.0416666666666665,
+        "release-flow-7"
+      ],
+      [
+        2.2083333333333335,
+        "release-flow-8"
+      ],
+      [
+        2.625,
+        "release-flow-5"
+      ],
+      [
+        3.1666666666666665,
+        "release-flow-6"
+      ],
+      [
+        3.4166666666666665,
+        "release-flow-7"
+      ],
+      [
+        3.75,
+        "outro-bow"
+      ],
+      [
+        4.125,
+        "release-flow-8"
+      ],
+      [
+        4.583333333333333,
+        "listen"
+      ]
+    ],
+    "7": [
+      [
+        0.0,
+        "teach-between"
+      ],
+      [
+        0.5416666666666666,
+        "listen-lower"
+      ],
+      [
+        0.7083333333333334,
+        "teach-step-prep"
+      ],
+      [
+        0.875,
+        "step-plant"
+      ],
+      [
+        1.0,
+        "teach-step-release"
+      ],
+      [
+        1.1666666666666667,
+        "step-release"
+      ],
+      [
+        1.3333333333333333,
+        "release-flow-4"
+      ],
+      [
+        1.4583333333333333,
+        "listen-quiet"
+      ]
+    ],
+    "9": [
+      [
+        0.0,
+        "teach-between"
+      ],
+      [
+        1.2083333333333333,
+        "listen-lower"
+      ],
+      [
+        1.375,
+        "teach-dink-prep"
+      ],
+      [
+        1.5416666666666667,
+        "dink-demo"
+      ],
+      [
+        1.6666666666666667,
+        "teach-dink-release"
+      ],
+      [
+        1.8333333333333333,
+        "unwind"
+      ],
+      [
+        2.0,
+        "release-flow-4"
+      ],
+      [
+        2.125,
+        "listen-quiet"
+      ]
+    ],
+    "11": [
+      [
+        0.0,
+        "teach-between"
+      ],
+      [
+        0.8333333333333334,
+        "listen-lower"
+      ],
+      [
+        1.0,
+        "teach-swing-prep"
+      ],
+      [
+        1.1666666666666667,
+        "pivot"
+      ],
+      [
+        1.2916666666666667,
+        "teach-swing-release"
+      ],
+      [
+        1.4583333333333333,
+        "unwind"
+      ],
+      [
+        1.625,
+        "release-flow-2"
+      ],
+      [
+        1.75,
+        "listen-quiet"
+      ]
+    ],
+    "13": [
+      [
+        0.0,
+        "teach-between"
+      ],
+      [
+        0.9166666666666666,
+        "listen-lower"
+      ],
+      [
+        1.0833333333333333,
+        "teach-drive-prep"
+      ],
+      [
+        1.25,
+        "drive-load"
+      ],
+      [
+        1.375,
+        "teach-drive-release"
+      ],
+      [
+        1.5416666666666667,
+        "gather"
+      ],
+      [
+        1.7083333333333333,
+        "release-flow-2"
+      ],
+      [
+        1.8333333333333333,
+        "listen-quiet"
+      ]
+    ],
+    "15": [
+      [
+        0.0,
+        "teach-between"
+      ],
+      [
+        1.5416666666666667,
+        "listen-lower"
+      ],
+      [
+        1.7083333333333333,
+        "teach-dink-prep"
+      ],
+      [
+        1.875,
+        "dink-demo"
+      ],
+      [
+        2.0,
+        "teach-dink-release"
+      ],
+      [
+        2.1666666666666665,
+        "unwind"
+      ],
+      [
+        2.2916666666666665,
+        "listen-quiet"
+      ]
+    ],
+    "17": [
+      [
+        0.0,
+        "teach-between"
+      ],
+      [
+        0.9166666666666666,
+        "listen-lower"
+      ],
+      [
+        1.0833333333333333,
+        "teach-step-prep"
+      ],
+      [
+        1.25,
+        "step-plant"
+      ],
+      [
+        1.375,
+        "teach-step-release"
+      ],
+      [
+        1.5416666666666667,
+        "step-release"
+      ],
+      [
+        1.7083333333333333,
+        "release-flow-4"
+      ],
+      [
+        1.8333333333333333,
+        "listen-quiet"
+      ]
+    ],
+    "21": [
+      [
+        0.0,
+        "release-flow-1"
+      ],
+      [
+        0.375,
+        "release-flow-1"
+      ],
+      [
+        0.5416666666666666,
+        "teach-step-prep"
+      ],
+      [
+        0.7083333333333334,
+        "step-plant"
+      ],
+      [
+        0.8333333333333334,
+        "teach-step-release"
+      ],
+      [
+        1.0,
+        "step-release"
+      ],
+      [
+        1.0416666666666667,
+        "release-flow-1"
+      ],
+      [
+        1.2083333333333333,
+        "teach-dink-prep"
+      ],
+      [
+        1.375,
+        "dink-demo"
+      ],
+      [
+        1.5,
+        "teach-dink-release"
+      ],
+      [
+        1.6666666666666667,
+        "unwind"
+      ],
+      [
+        1.8333333333333333,
+        "release-flow-4"
+      ],
+      [
+        1.9583333333333333,
+        "listen-quiet"
+      ]
+    ],
+    "23": [
+      [
+        0.0,
+        "release-flow-1"
+      ],
+      [
+        0.5416666666666666,
+        "release-flow-1"
+      ],
+      [
+        0.7083333333333334,
+        "teach-swing-prep"
+      ],
+      [
+        0.875,
+        "pivot"
+      ],
+      [
+        1.0,
+        "teach-swing-release"
+      ],
+      [
+        1.1666666666666667,
+        "unwind"
+      ],
+      [
+        1.3333333333333333,
+        "release-flow-2"
+      ],
+      [
+        1.375,
+        "release-flow-1"
+      ],
+      [
+        1.5416666666666667,
+        "teach-drive-prep"
+      ],
+      [
+        1.7083333333333333,
+        "drive-load"
+      ],
+      [
+        1.8333333333333333,
+        "teach-drive-release"
+      ],
+      [
+        2.0,
+        "gather"
+      ],
+      [
+        2.1666666666666665,
+        "release-flow-2"
+      ],
+      [
+        2.2916666666666665,
+        "listen-quiet"
+      ]
+    ],
+    "25": [
+      [
+        0.0,
+        "release-flow-1"
+      ],
+      [
+        0.7083333333333334,
+        "release-flow-1"
+      ],
+      [
+        0.875,
+        "teach-step-prep"
+      ],
+      [
+        1.0416666666666667,
+        "step-plant"
+      ],
+      [
+        1.1666666666666667,
+        "teach-swing-prep"
+      ],
+      [
+        1.3333333333333333,
+        "pivot"
+      ],
+      [
+        1.4583333333333333,
+        "teach-swing-release"
+      ],
+      [
+        1.625,
+        "unwind"
+      ],
+      [
+        1.7916666666666667,
+        "release-flow-2"
+      ],
+      [
+        1.9166666666666667,
+        "listen-quiet"
+      ]
+    ],
+    "27": [
+      [
+        0.0,
+        "release-flow-1"
+      ],
+      [
+        0.5416666666666666,
+        "release-flow-1"
+      ],
+      [
+        0.7083333333333334,
+        "teach-drive-prep"
+      ],
+      [
+        0.875,
+        "drive-load"
+      ],
+      [
+        1.0,
+        "teach-drive-release"
+      ],
+      [
+        1.0416666666666667,
+        "release-flow-1"
+      ],
+      [
+        1.1666666666666667,
+        "gather"
+      ],
+      [
+        1.2083333333333333,
+        "teach-dink-prep"
+      ],
+      [
+        1.375,
+        "dink-demo"
+      ],
+      [
+        1.5,
+        "teach-dink-release"
+      ],
+      [
+        1.6666666666666667,
+        "unwind"
+      ],
+      [
+        1.8333333333333333,
+        "release-flow-4"
+      ],
+      [
+        1.9583333333333333,
+        "listen-quiet"
+      ]
+    ],
+    "29": [
+      [
+        0.0,
+        "release-flow-1"
+      ],
+      [
+        0.375,
+        "release-flow-1"
+      ],
+      [
+        0.5416666666666666,
+        "teach-dink-prep"
+      ],
+      [
+        0.7083333333333334,
+        "dink-demo"
+      ],
+      [
+        0.8333333333333334,
+        "teach-dink-release"
+      ],
+      [
+        1.0,
+        "release-flow-1"
+      ],
+      [
+        1.1666666666666667,
+        "teach-step-prep"
+      ],
+      [
+        1.3333333333333333,
+        "step-plant"
+      ],
+      [
+        1.4583333333333333,
+        "teach-step-release"
+      ],
+      [
+        1.625,
+        "step-release"
+      ],
+      [
+        1.7916666666666667,
+        "release-flow-4"
+      ],
+      [
+        1.9166666666666667,
+        "listen-quiet"
+      ]
+    ],
+    "31": [
+      [
+        0.0,
+        "release-flow-1"
+      ],
+      [
+        0.625,
+        "release-flow-1"
+      ],
+      [
+        0.7916666666666666,
+        "teach-swing-prep"
+      ],
+      [
+        0.9583333333333334,
+        "pivot"
+      ],
+      [
+        1.0,
+        "release-flow-1"
+      ],
+      [
+        1.0833333333333333,
+        "teach-swing-release"
+      ],
+      [
+        1.1666666666666667,
+        "teach-dink-prep"
+      ],
+      [
+        1.3333333333333333,
+        "dink-demo"
+      ],
+      [
+        1.4583333333333333,
+        "teach-dink-release"
+      ],
+      [
+        1.625,
+        "unwind"
+      ],
+      [
+        1.7916666666666667,
+        "release-flow-4"
+      ],
+      [
+        1.9166666666666667,
+        "listen-quiet"
+      ]
+    ],
+    "35": [
+      [
+        0.0,
+        "teach-step-prep"
+      ],
+      [
+        0.08333333333333333,
+        "step-plant"
+      ],
+      [
+        0.20833333333333334,
+        "teach-step-release"
+      ],
+      [
+        0.375,
+        "step-release"
+      ],
+      [
+        0.5416666666666666,
+        "release-flow-4"
+      ],
+      [
+        0.625,
+        "release-flow-1"
+      ],
+      [
+        0.7916666666666666,
+        "teach-dink-prep"
+      ],
+      [
+        0.9583333333333334,
+        "dink-demo"
+      ],
+      [
+        1.0833333333333333,
+        "teach-dink-release"
+      ],
+      [
+        1.25,
+        "unwind"
+      ],
+      [
+        1.4166666666666667,
+        "release-flow-4"
+      ],
+      [
+        1.7083333333333333,
+        "release-flow-1"
+      ],
+      [
+        1.875,
+        "teach-drive-prep"
+      ],
+      [
+        2.0416666666666665,
+        "drive-load"
+      ],
+      [
+        2.1666666666666665,
+        "teach-drive-release"
+      ],
+      [
+        2.2916666666666665,
+        "listen-quiet"
+      ]
+    ],
+    "37": [
+      [
+        0.0,
+        "teach-swing-prep"
+      ],
+      [
+        0.16666666666666666,
+        "pivot"
+      ],
+      [
+        0.2916666666666667,
+        "teach-swing-release"
+      ],
+      [
+        0.4583333333333333,
+        "unwind"
+      ],
+      [
+        0.625,
+        "release-flow-2"
+      ],
+      [
+        0.6666666666666666,
+        "release-flow-1"
+      ],
+      [
+        0.8333333333333334,
+        "teach-step-prep"
+      ],
+      [
+        1.0,
+        "step-plant"
+      ],
+      [
+        1.125,
+        "teach-step-release"
+      ],
+      [
+        1.2916666666666667,
+        "step-release"
+      ],
+      [
+        1.4583333333333333,
+        "release-flow-4"
+      ],
+      [
+        1.5833333333333333,
+        "release-flow-1"
+      ],
+      [
+        1.75,
+        "teach-dink-prep"
+      ],
+      [
+        1.9166666666666667,
+        "dink-demo"
+      ],
+      [
+        2.0416666666666665,
+        "teach-dink-release"
+      ],
+      [
+        2.2083333333333335,
+        "unwind"
+      ],
+      [
+        2.3333333333333335,
+        "listen-quiet"
+      ]
+    ],
+    "39": [
+      [
+        0.0,
+        "release-flow-1"
+      ],
+      [
+        0.16666666666666666,
+        "teach-dink-prep"
+      ],
+      [
+        0.3333333333333333,
+        "dink-demo"
+      ],
+      [
+        0.4583333333333333,
+        "teach-dink-release"
+      ],
+      [
+        0.625,
+        "unwind"
+      ],
+      [
+        0.7916666666666666,
+        "release-flow-4"
+      ],
+      [
+        1.0833333333333333,
+        "release-flow-1"
+      ],
+      [
+        1.25,
+        "teach-swing-prep"
+      ],
+      [
+        1.4166666666666667,
+        "pivot"
+      ],
+      [
+        1.5416666666666667,
+        "teach-swing-release"
+      ],
+      [
+        1.7083333333333333,
+        "release-flow-1"
+      ],
+      [
+        1.875,
+        "teach-drive-prep"
+      ],
+      [
+        2.0416666666666665,
+        "drive-load"
+      ],
+      [
+        2.1666666666666665,
+        "teach-drive-release"
+      ],
+      [
+        2.2916666666666665,
+        "listen-quiet"
+      ]
+    ],
+    "41": [
+      [
+        0.0,
+        "teach-step-prep"
+      ],
+      [
+        0.08333333333333333,
+        "step-plant"
+      ],
+      [
+        0.20833333333333334,
+        "teach-step-release"
+      ],
+      [
+        0.375,
+        "release-flow-1"
+      ],
+      [
+        0.5416666666666666,
+        "teach-step-prep"
+      ],
+      [
+        0.7083333333333334,
+        "step-plant"
+      ],
+      [
+        0.8333333333333334,
+        "teach-step-release"
+      ],
+      [
+        1.0,
+        "step-release"
+      ],
+      [
+        1.1666666666666667,
+        "release-flow-4"
+      ],
+      [
+        1.375,
+        "release-flow-1"
+      ],
+      [
+        1.5416666666666667,
+        "teach-drive-prep"
+      ],
+      [
+        1.7083333333333333,
+        "drive-load"
+      ],
+      [
+        1.8333333333333333,
+        "teach-drive-release"
+      ],
+      [
+        2.0,
+        "gather"
+      ],
+      [
+        2.1666666666666665,
+        "release-flow-2"
+      ],
+      [
+        2.2916666666666665,
+        "listen-quiet"
+      ]
+    ],
+    "43": [
+      [
+        0.0,
+        "teach-dink-prep"
+      ],
+      [
+        0.041666666666666664,
+        "dink-demo"
+      ],
+      [
+        0.16666666666666666,
+        "teach-dink-release"
+      ],
+      [
+        0.3333333333333333,
+        "unwind"
+      ],
+      [
+        0.5,
+        "release-flow-4"
+      ],
+      [
+        0.7916666666666666,
+        "release-flow-1"
+      ],
+      [
+        0.9583333333333334,
+        "teach-swing-prep"
+      ],
+      [
+        1.125,
+        "pivot"
+      ],
+      [
+        1.25,
+        "teach-swing-release"
+      ],
+      [
+        1.2916666666666667,
+        "release-flow-1"
+      ],
+      [
+        1.4166666666666667,
+        "unwind"
+      ],
+      [
+        1.4583333333333333,
+        "teach-step-prep"
+      ],
+      [
+        1.625,
+        "step-plant"
+      ],
+      [
+        1.75,
+        "teach-step-release"
+      ],
+      [
+        1.9166666666666667,
+        "step-release"
+      ],
+      [
+        2.0833333333333335,
+        "release-flow-4"
+      ],
+      [
+        2.2083333333333335,
+        "listen-quiet"
+      ]
+    ],
+    "45": [
+      [
+        0.0,
+        "teach-swing-prep"
+      ],
+      [
+        0.16666666666666666,
+        "pivot"
+      ],
+      [
+        0.2916666666666667,
+        "teach-swing-release"
+      ],
+      [
+        0.4583333333333333,
+        "unwind"
+      ],
+      [
+        0.625,
+        "release-flow-2"
+      ],
+      [
+        1.0833333333333333,
+        "release-flow-1"
+      ],
+      [
+        1.25,
+        "teach-drive-prep"
+      ],
+      [
+        1.4166666666666667,
+        "drive-load"
+      ],
+      [
+        1.5416666666666667,
+        "teach-drive-release"
+      ],
+      [
+        1.5833333333333333,
+        "release-flow-1"
+      ],
+      [
+        1.7083333333333333,
+        "gather"
+      ],
+      [
+        1.75,
+        "teach-dink-prep"
+      ],
+      [
+        1.9166666666666667,
+        "dink-demo"
+      ],
+      [
+        2.0416666666666665,
+        "teach-dink-release"
+      ],
+      [
+        2.2083333333333335,
+        "unwind"
+      ],
+      [
+        2.3333333333333335,
+        "listen-quiet"
+      ]
+    ],
+    "51": [
+      [
+        0.0,
+        "teach-step-prep"
+      ],
+      [
+        0.08333333333333333,
+        "step-plant"
+      ],
+      [
+        0.20833333333333334,
+        "teach-step-release"
+      ],
+      [
+        0.375,
+        "step-release"
+      ],
+      [
+        0.5416666666666666,
+        "release-flow-4"
+      ],
+      [
+        0.625,
+        "release-flow-1"
+      ],
+      [
+        0.7916666666666666,
+        "teach-dink-prep"
+      ],
+      [
+        0.9583333333333334,
+        "dink-demo"
+      ],
+      [
+        1.0833333333333333,
+        "teach-dink-release"
+      ],
+      [
+        1.25,
+        "unwind"
+      ],
+      [
+        1.4166666666666667,
+        "release-flow-4"
+      ],
+      [
+        1.7083333333333333,
+        "release-flow-1"
+      ],
+      [
+        1.875,
+        "teach-swing-prep"
+      ],
+      [
+        2.0416666666666665,
+        "pivot"
+      ],
+      [
+        2.1666666666666665,
+        "teach-swing-release"
+      ],
+      [
+        2.2916666666666665,
+        "listen-quiet"
+      ]
+    ],
+    "53": [
+      [
+        0.0,
+        "teach-swing-prep"
+      ],
+      [
+        0.16666666666666666,
+        "pivot"
+      ],
+      [
+        0.2916666666666667,
+        "teach-swing-release"
+      ],
+      [
+        0.3333333333333333,
+        "release-flow-1"
+      ],
+      [
+        0.4583333333333333,
+        "unwind"
+      ],
+      [
+        0.5,
+        "teach-dink-prep"
+      ],
+      [
+        0.6666666666666666,
+        "dink-demo"
+      ],
+      [
+        0.7916666666666666,
+        "teach-dink-release"
+      ],
+      [
+        0.9583333333333334,
+        "unwind"
+      ],
+      [
+        1.125,
+        "release-flow-4"
+      ],
+      [
+        1.375,
+        "release-flow-1"
+      ],
+      [
+        1.5416666666666667,
+        "teach-drive-prep"
+      ],
+      [
+        1.7083333333333333,
+        "drive-load"
+      ],
+      [
+        1.8333333333333333,
+        "teach-drive-release"
+      ],
+      [
+        2.0,
+        "gather"
+      ],
+      [
+        2.1666666666666665,
+        "release-flow-2"
+      ],
+      [
+        2.2916666666666665,
+        "listen-quiet"
+      ]
+    ],
+    "55": [
+      [
+        0.0,
+        "dial-between"
+      ],
+      [
+        0.041666666666666664,
+        "release-flow-1"
+      ],
+      [
+        0.20833333333333334,
+        "teach-step-prep"
+      ],
+      [
+        0.375,
+        "step-plant"
+      ],
+      [
+        0.5,
+        "teach-step-release"
+      ],
+      [
+        0.625,
+        "release-flow-1"
+      ],
+      [
+        0.6666666666666666,
+        "step-release"
+      ],
+      [
+        0.7916666666666666,
+        "teach-dink-prep"
+      ],
+      [
+        0.9583333333333334,
+        "dink-demo"
+      ],
+      [
+        1.0833333333333333,
+        "teach-dink-release"
+      ],
+      [
+        1.25,
+        "unwind"
+      ],
+      [
+        1.4166666666666667,
+        "release-flow-1"
+      ],
+      [
+        1.5833333333333333,
+        "teach-swing-prep"
+      ],
+      [
+        1.75,
+        "pivot"
+      ],
+      [
+        1.875,
+        "teach-swing-release"
+      ],
+      [
+        1.9166666666666667,
+        "release-flow-1"
+      ],
+      [
+        2.0416666666666665,
+        "unwind"
+      ],
+      [
+        2.0833333333333335,
+        "teach-drive-prep"
+      ],
+      [
+        2.25,
+        "drive-load"
+      ],
+      [
+        2.375,
+        "teach-drive-release"
+      ]
+    ],
+    "57": [
+      [
+        0.0,
+        "teach-step-prep"
+      ],
+      [
+        0.08333333333333333,
+        "step-plant"
+      ],
+      [
+        0.20833333333333334,
+        "teach-step-release"
+      ],
+      [
+        0.3333333333333333,
+        "release-flow-1"
+      ],
+      [
+        0.375,
+        "step-release"
+      ],
+      [
+        0.5,
+        "teach-dink-prep"
+      ],
+      [
+        0.6666666666666666,
+        "dink-demo"
+      ],
+      [
+        0.7916666666666666,
+        "teach-dink-release"
+      ],
+      [
+        0.9583333333333334,
+        "unwind"
+      ],
+      [
+        1.0833333333333333,
+        "release-flow-1"
+      ],
+      [
+        1.125,
+        "release-flow-4"
+      ],
+      [
+        1.25,
+        "teach-swing-prep"
+      ],
+      [
+        1.4166666666666667,
+        "pivot"
+      ],
+      [
+        1.5416666666666667,
+        "teach-swing-release"
+      ],
+      [
+        1.7083333333333333,
+        "release-flow-1"
+      ],
+      [
+        1.875,
+        "teach-drive-prep"
+      ],
+      [
+        2.0416666666666665,
+        "drive-load"
+      ],
+      [
+        2.1666666666666665,
+        "teach-drive-release"
+      ],
+      [
+        2.2916666666666665,
+        "listen-quiet"
+      ]
+    ],
+    "8": [
+      [
+        0.0,
+        "release-flow-4"
+      ],
+      [
+        0.16666666666666666,
+        "listen-quiet"
+      ],
+      [
+        0.3333333333333333,
+        "listen-lower"
+      ],
+      [
+        0.5416666666666666,
+        "listen-rise"
+      ],
+      [
+        0.75,
+        "listen-quiet"
+      ],
+      [
+        1.4583333333333333,
+        "listen-ear"
+      ],
+      [
+        1.9583333333333333,
+        "listen-quiet"
+      ]
+    ],
+    "10": [
+      [
+        0.0,
+        "release-flow-4"
+      ],
+      [
+        0.16666666666666666,
+        "listen-quiet"
+      ],
+      [
+        0.3333333333333333,
+        "listen-lower"
+      ],
+      [
+        0.5416666666666666,
+        "listen-rise"
+      ],
+      [
+        0.75,
+        "listen-quiet"
+      ],
+      [
+        1.4583333333333333,
+        "listen-ear"
+      ],
+      [
+        1.9583333333333333,
+        "listen-quiet"
+      ]
+    ],
+    "12": [
+      [
+        0.0,
+        "release-flow-4"
+      ],
+      [
+        0.16666666666666666,
+        "listen-quiet"
+      ],
+      [
+        0.3333333333333333,
+        "listen-lower"
+      ],
+      [
+        0.5416666666666666,
+        "listen-rise"
+      ],
+      [
+        0.75,
+        "listen-quiet"
+      ],
+      [
+        1.4583333333333333,
+        "listen-ear"
+      ],
+      [
+        1.9583333333333333,
+        "listen-quiet"
+      ]
+    ],
+    "14": [
+      [
+        0.0,
+        "release-flow-4"
+      ],
+      [
+        0.16666666666666666,
+        "listen-quiet"
+      ],
+      [
+        0.3333333333333333,
+        "listen-lower"
+      ],
+      [
+        0.5416666666666666,
+        "listen-rise"
+      ],
+      [
+        0.75,
+        "listen-quiet"
+      ],
+      [
+        1.4583333333333333,
+        "listen-ear"
+      ],
+      [
+        1.9583333333333333,
+        "listen-quiet"
+      ]
+    ],
+    "16": [
+      [
+        0.0,
+        "release-flow-4"
+      ],
+      [
+        0.16666666666666666,
+        "listen-quiet"
+      ],
+      [
+        0.3333333333333333,
+        "listen-lower"
+      ],
+      [
+        0.5416666666666666,
+        "listen-rise"
+      ],
+      [
+        0.75,
+        "listen-quiet"
+      ],
+      [
+        1.4583333333333333,
+        "listen-ear"
+      ],
+      [
+        1.9583333333333333,
+        "listen-quiet"
+      ]
+    ],
+    "18": [
+      [
+        0.0,
+        "release-flow-4"
+      ],
+      [
+        0.16666666666666666,
+        "listen-quiet"
+      ],
+      [
+        0.3333333333333333,
+        "listen-lower"
+      ],
+      [
+        0.5416666666666666,
+        "listen-rise"
+      ],
+      [
+        0.75,
+        "listen-quiet"
+      ],
+      [
+        1.4583333333333333,
+        "listen-ear"
+      ],
+      [
+        1.9583333333333333,
+        "listen-quiet"
+      ]
+    ],
+    "22": [
+      [
+        0.0,
+        "release-flow-2"
+      ],
+      [
+        0.16666666666666666,
+        "release-flow-3"
+      ],
+      [
+        0.2916666666666667,
+        "release-flow-4"
+      ],
+      [
+        0.7083333333333334,
+        "listen-quiet"
+      ],
+      [
+        1.3333333333333333,
+        "listen-lower"
+      ],
+      [
+        1.5833333333333333,
+        "listen-rise"
+      ],
+      [
+        1.9583333333333333,
+        "listen-quiet"
+      ]
+    ],
+    "24": [
+      [
+        0.0,
+        "release-flow-2"
+      ],
+      [
+        0.16666666666666666,
+        "release-flow-3"
+      ],
+      [
+        0.2916666666666667,
+        "release-flow-4"
+      ],
+      [
+        0.7083333333333334,
+        "listen-quiet"
+      ],
+      [
+        1.3333333333333333,
+        "listen-lower"
+      ],
+      [
+        1.5833333333333333,
+        "listen-rise"
+      ],
+      [
+        1.9583333333333333,
+        "listen-quiet"
+      ]
+    ],
+    "26": [
+      [
+        0.0,
+        "release-flow-2"
+      ],
+      [
+        0.16666666666666666,
+        "release-flow-3"
+      ],
+      [
+        0.2916666666666667,
+        "release-flow-4"
+      ],
+      [
+        0.7083333333333334,
+        "listen-quiet"
+      ],
+      [
+        1.3333333333333333,
+        "listen-lower"
+      ],
+      [
+        1.5833333333333333,
+        "listen-rise"
+      ],
+      [
+        1.9583333333333333,
+        "listen-quiet"
+      ]
+    ],
+    "28": [
+      [
+        0.0,
+        "release-flow-2"
+      ],
+      [
+        0.16666666666666666,
+        "release-flow-3"
+      ],
+      [
+        0.2916666666666667,
+        "release-flow-4"
+      ],
+      [
+        0.7083333333333334,
+        "listen-quiet"
+      ],
+      [
+        1.3333333333333333,
+        "listen-lower"
+      ],
+      [
+        1.5833333333333333,
+        "listen-rise"
+      ],
+      [
+        1.9583333333333333,
+        "listen-quiet"
+      ]
+    ],
+    "30": [
+      [
+        0.0,
+        "release-flow-2"
+      ],
+      [
+        0.16666666666666666,
+        "release-flow-3"
+      ],
+      [
+        0.2916666666666667,
+        "release-flow-4"
+      ],
+      [
+        0.7083333333333334,
+        "listen-quiet"
+      ],
+      [
+        1.3333333333333333,
+        "listen-lower"
+      ],
+      [
+        1.5833333333333333,
+        "listen-rise"
+      ],
+      [
+        1.9583333333333333,
+        "listen-quiet"
+      ]
+    ],
+    "32": [
+      [
+        0.0,
+        "release-flow-2"
+      ],
+      [
+        0.16666666666666666,
+        "release-flow-3"
+      ],
+      [
+        0.2916666666666667,
+        "release-flow-4"
+      ],
+      [
+        0.7083333333333334,
+        "listen-quiet"
+      ],
+      [
+        1.3333333333333333,
+        "listen-lower"
+      ],
+      [
+        1.5833333333333333,
+        "listen-rise"
+      ],
+      [
+        1.9583333333333333,
+        "listen-quiet"
+      ]
+    ],
+    "36": [
+      [
+        0.0,
+        "release-flow-2"
+      ],
+      [
+        0.16666666666666666,
+        "listen-lower"
+      ],
+      [
+        0.3333333333333333,
+        "listen-rise"
+      ],
+      [
+        0.5833333333333334,
+        "listen-quiet"
+      ],
+      [
+        1.2916666666666667,
+        "listen-ear"
+      ],
+      [
+        1.7083333333333333,
+        "listen-quiet"
+      ],
+      [
+        2.2083333333333335,
+        "release-flow-1"
+      ]
+    ],
+    "38": [
+      [
+        0.0,
+        "release-flow-2"
+      ],
+      [
+        0.16666666666666666,
+        "listen-lower"
+      ],
+      [
+        0.3333333333333333,
+        "listen-rise"
+      ],
+      [
+        0.5833333333333334,
+        "listen-quiet"
+      ],
+      [
+        1.2916666666666667,
+        "listen-ear"
+      ],
+      [
+        1.7083333333333333,
+        "listen-quiet"
+      ],
+      [
+        2.2083333333333335,
+        "release-flow-1"
+      ]
+    ],
+    "40": [
+      [
+        0.0,
+        "release-flow-2"
+      ],
+      [
+        0.16666666666666666,
+        "listen-lower"
+      ],
+      [
+        0.3333333333333333,
+        "listen-rise"
+      ],
+      [
+        0.5833333333333334,
+        "listen-quiet"
+      ],
+      [
+        1.2916666666666667,
+        "listen-ear"
+      ],
+      [
+        1.7083333333333333,
+        "listen-quiet"
+      ],
+      [
+        2.2083333333333335,
+        "release-flow-1"
+      ]
+    ],
+    "42": [
+      [
+        0.0,
+        "release-flow-2"
+      ],
+      [
+        0.16666666666666666,
+        "listen-lower"
+      ],
+      [
+        0.3333333333333333,
+        "listen-rise"
+      ],
+      [
+        0.5833333333333334,
+        "listen-quiet"
+      ],
+      [
+        1.2916666666666667,
+        "listen-ear"
+      ],
+      [
+        1.7083333333333333,
+        "listen-quiet"
+      ],
+      [
+        2.2083333333333335,
+        "release-flow-1"
+      ]
+    ],
+    "44": [
+      [
+        0.0,
+        "release-flow-2"
+      ],
+      [
+        0.16666666666666666,
+        "listen-lower"
+      ],
+      [
+        0.3333333333333333,
+        "listen-rise"
+      ],
+      [
+        0.5833333333333334,
+        "listen-quiet"
+      ],
+      [
+        1.2916666666666667,
+        "listen-ear"
+      ],
+      [
+        1.7083333333333333,
+        "listen-quiet"
+      ],
+      [
+        2.2083333333333335,
+        "release-flow-1"
+      ]
+    ],
+    "46": [
+      [
+        0.0,
+        "release-flow-2"
+      ],
+      [
+        0.16666666666666666,
+        "listen-lower"
+      ],
+      [
+        0.3333333333333333,
+        "listen-rise"
+      ],
+      [
+        0.5833333333333334,
+        "listen-quiet"
+      ],
+      [
+        1.2916666666666667,
+        "listen-ear"
+      ],
+      [
+        1.7083333333333333,
+        "listen-quiet"
+      ],
+      [
+        2.2083333333333335,
+        "release-flow-1"
+      ]
+    ],
+    "52": [
+      [
+        0.0,
+        "release-flow-2"
+      ],
+      [
+        0.16666666666666666,
+        "listen-lower"
+      ],
+      [
+        0.3333333333333333,
+        "listen-rise"
+      ],
+      [
+        0.5833333333333334,
+        "listen-quiet"
+      ],
+      [
+        1.2916666666666667,
+        "listen-ear"
+      ],
+      [
+        1.7083333333333333,
+        "listen-quiet"
+      ],
+      [
+        2.2083333333333335,
+        "release-flow-1"
+      ]
+    ],
+    "54": [
+      [
+        0.0,
+        "release-flow-2"
+      ],
+      [
+        0.16666666666666666,
+        "listen-lower"
+      ],
+      [
+        0.3333333333333333,
+        "listen-rise"
+      ],
+      [
+        0.5833333333333334,
+        "listen-quiet"
+      ],
+      [
+        1.2916666666666667,
+        "listen-ear"
+      ],
+      [
+        1.7083333333333333,
+        "listen-quiet"
+      ],
+      [
+        2.2083333333333335,
+        "release-flow-1"
+      ]
+    ],
+    "56": [
+      [
+        0.0,
+        "release-flow-2"
+      ],
+      [
+        0.16666666666666666,
+        "listen-lower"
+      ],
+      [
+        0.3333333333333333,
+        "listen-rise"
+      ],
+      [
+        0.5833333333333334,
+        "listen-quiet"
+      ],
+      [
+        1.2916666666666667,
+        "listen-ear"
+      ],
+      [
+        1.7083333333333333,
+        "listen-quiet"
+      ],
+      [
+        2.2083333333333335,
+        "release-flow-1"
+      ]
+    ],
+    "58": [
+      [
+        0.0,
+        "release-flow-2"
+      ],
+      [
+        0.16666666666666666,
+        "listen-lower"
+      ],
+      [
+        0.3333333333333333,
+        "listen-rise"
+      ],
+      [
+        0.5833333333333334,
+        "listen-quiet"
+      ],
+      [
+        1.2916666666666667,
+        "listen-ear"
+      ],
+      [
+        1.7083333333333333,
+        "listen-quiet"
+      ],
+      [
+        2.2083333333333335,
+        "release-flow-1"
+      ]
+    ]
+  },
+  "bodyContinuations": {
+    "2": 1,
+    "4": 3,
+    "6": 5,
+    "20": 19,
+    "34": 33,
+    "62": 61,
+    "64": 63
+  },
+  "bounce": {
+    "bar": 20,
+    "firstRelease": 48.5,
+    "floorContacts": [
+      48.8125,
+      49.4375
+    ],
+    "catches": [
+      49.125,
+      49.75
+    ],
+    "heldBefore": 0.14,
+    "pose": "ball-flow sequence",
+    "status": "two-bounce review"
+  },
+  "authoredPoses": {
+    "three-count": {
+      "file": "three-count.png",
+      "anchor": 623,
+      "sole": 1267,
+      "standingHeight": 1228,
+      "sheet": "Second Half Generation.png",
+      "mouth": [
+        805,
+        545,
+        57,
+        20
+      ]
+    },
+    "three-chop": {
+      "file": "three-chop.png",
+      "anchor": 624,
+      "sole": 1256,
+      "standingHeight": 1252,
+      "sheet": "Second Half Generation.png",
+      "mouth": [
+        862,
+        594,
+        50,
+        16
+      ]
+    },
+    "four-dial": {
+      "file": "four-dial.png",
+      "anchor": 660,
+      "sole": 1267,
+      "standingHeight": 1265,
+      "sheet": "Second Half Generation.png",
+      "mouth": [
+        683,
+        442,
+        55,
+        20
+      ]
+    },
+    "four-cut": {
+      "file": "four-cut.png",
+      "anchor": 640,
+      "sole": 1267,
+      "standingHeight": 1380,
+      "sheet": "Second Half Generation.png",
+      "mouth": [
+        683,
+        541,
+        54,
+        19
+      ]
+    },
+    "conduct-ready": {
+      "file": "conduct-ready.png",
+      "anchor": 655,
+      "sole": 1273,
+      "standingHeight": 1267,
+      "sheet": "Second Half Generation.png",
+      "mouth": [
+        762,
+        384,
+        52,
+        19
+      ]
+    },
+    "conduct-sweep": {
+      "file": "conduct-sweep.png",
+      "anchor": 640,
+      "sole": 1268,
+      "standingHeight": 1278,
+      "sheet": "Second Half Generation.png",
+      "mouth": [
+        742,
+        563,
+        50,
+        23
+      ]
+    },
+    "outro-mic": {
+      "file": "outro-mic.png",
+      "anchor": 628,
+      "sole": 1279,
+      "standingHeight": 1271,
+      "sheet": "Second Half Generation.png"
+    },
+    "outro-bow": {
+      "file": "outro-bow.png",
+      "anchor": 667,
+      "sole": 1273,
+      "standingHeight": 1329,
+      "sheet": "Second Half Generation.png",
+      "mouth": [
+        674,
+        530,
+        51,
+        17
+      ]
+    },
+    "whistle-set": {
+      "file": "whistle-set.png",
+      "anchor": 617,
+      "sole": 1387,
+      "standingHeight": 1376,
+      "sheet": "First Half Generation.png",
+      "mouth": [
+        696,
+        536,
+        58,
+        20
+      ]
+    },
+    "whistle-retch": {
+      "file": "whistle-retch.png",
+      "anchor": 554,
+      "sole": 1364,
+      "standingHeight": 1328,
+      "sheet": "First Half Generation.png",
+      "mouth": [
+        526,
+        469,
+        47,
+        17
+      ]
+    },
+    "line-point": {
+      "file": "line-point.png",
+      "anchor": 439,
+      "sole": 1364,
+      "standingHeight": 1322,
+      "sheet": "First Half Generation.png",
+      "mouth": [
+        654,
+        654,
+        43,
+        23
+      ]
+    },
+    "line-palm": {
+      "file": "line-palm.png",
+      "anchor": 526,
+      "sole": 1378,
+      "standingHeight": 1345,
+      "sheet": "First Half Generation.png",
+      "mouth": [
+        514,
+        474,
+        48,
+        15
+      ]
+    },
+    "teach-finger": {
+      "file": "teach-finger.png",
+      "anchor": 608,
+      "sole": 1511,
+      "standingHeight": 1472,
+      "sheet": "First Half Generation.png",
+      "mouth": [
+        612,
+        486,
+        52,
+        16
+      ]
+    },
+    "teach-soft": {
+      "file": "teach-soft.png",
+      "anchor": 476,
+      "sole": 1469,
+      "standingHeight": 1420,
+      "sheet": "First Half Generation.png",
+      "mouth": [
+        558,
+        523,
+        54,
+        19
+      ]
+    },
+    "pair-push": {
+      "file": "pair-push.png",
+      "anchor": 497,
+      "sole": 1483,
+      "standingHeight": 1501,
+      "sheet": "First Half Generation.png",
+      "mouth": [
+        589,
+        652,
+        45,
+        16
+      ],
+      "hand": [
+        944,
+        962
+      ]
+    },
+    "pair-catch": {
+      "file": "pair-catch.png",
+      "anchor": 527,
+      "sole": 1506,
+      "standingHeight": 1461,
+      "sheet": "First Half Generation.png",
+      "mouth": [
+        564,
+        486,
+        54,
+        20
+      ],
+      "hand": [
+        955,
+        681
+      ]
+    },
+    "whistle-between": {
+      "file": "whistle-between.png",
+      "anchor": 697,
+      "sole": 1267,
+      "standingHeight": 1237,
+      "sheet": "Rap Through Generation.png",
+      "mouth": [
+        750,
+        428,
+        43,
+        14
+      ]
+    },
+    "line-between": {
+      "file": "line-between.png",
+      "anchor": 595,
+      "sole": 1261,
+      "standingHeight": 1240,
+      "sheet": "Rap Through Generation.png",
+      "mouth": [
+        717,
+        519,
+        43,
+        14
+      ]
+    },
+    "teach-between": {
+      "file": "teach-between.png",
+      "anchor": 623,
+      "sole": 1256,
+      "standingHeight": 1217,
+      "sheet": "Rap Through Generation.png",
+      "mouth": [
+        683,
+        441,
+        44,
+        15
+      ]
+    },
+    "bounce-between": {
+      "file": "bounce-between.png",
+      "anchor": 624,
+      "sole": 1267,
+      "standingHeight": 1268,
+      "sheet": "Rap Through Generation.png",
+      "mouth": [
+        677,
+        498,
+        45,
+        14
+      ]
+    },
+    "count-between": {
+      "file": "count-between.png",
+      "anchor": 692,
+      "sole": 1263,
+      "standingHeight": 1230,
+      "sheet": "Rap Through Generation.png",
+      "mouth": [
+        697,
+        433,
+        45,
+        14
+      ]
+    },
+    "dial-between": {
+      "file": "dial-between.png",
+      "anchor": 637,
+      "sole": 1263,
+      "standingHeight": 1246,
+      "sheet": "Rap Through Generation.png",
+      "mouth": [
+        669,
+        442,
+        43,
+        14
+      ]
+    },
+    "conduct-between": {
+      "file": "conduct-between.png",
+      "anchor": 644,
+      "sole": 1273,
+      "standingHeight": 1300,
+      "sheet": "Rap Through Generation.png",
+      "mouth": [
+        622,
+        462,
+        45,
+        17
+      ]
+    },
+    "outro-clear": {
+      "file": "outro-clear.png",
+      "anchor": 576,
+      "sole": 1268,
+      "standingHeight": 1233,
+      "sheet": "Rap Through Generation.png",
+      "mouth": [
+        649,
+        478,
+        47,
+        18
+      ]
+    },
+    "intro-coil": {
+      "file": "intro-coil.png",
+      "anchor": 664,
+      "sole": 1373,
+      "standingHeight": 1355,
+      "sheet": "Motion Generation.png",
+      "mouth": [
+        730,
+        480,
+        43,
+        14
+      ]
+    },
+    "intro-lift": {
+      "file": "intro-lift.png",
+      "anchor": 594,
+      "sole": 1373,
+      "standingHeight": 1347,
+      "sheet": "Motion Generation.png",
+      "mouth": [
+        640,
+        464,
+        42,
+        15
+      ]
+    },
+    "intro-plant": {
+      "file": "intro-plant.png",
+      "anchor": 576,
+      "sole": 1364,
+      "standingHeight": 1301,
+      "sheet": "Motion Generation.png",
+      "mouth": [
+        611,
+        466,
+        43,
+        14
+      ]
+    },
+    "intro-settle": {
+      "file": "intro-settle.png",
+      "anchor": 525,
+      "sole": 1373,
+      "standingHeight": 1365,
+      "sheet": "Motion Generation.png",
+      "mouth": [
+        662,
+        546,
+        44,
+        15
+      ]
+    },
+    "listen-lower": {
+      "file": "listen-lower.png",
+      "anchor": 631,
+      "sole": 1358,
+      "standingHeight": 1329,
+      "sheet": "Motion Generation.png",
+      "mouth": [
+        734,
+        554,
+        44,
+        15
+      ]
+    },
+    "listen-rise": {
+      "file": "listen-rise.png",
+      "anchor": 581,
+      "sole": 1372,
+      "standingHeight": 1337,
+      "sheet": "Motion Generation.png",
+      "mouth": [
+        689,
+        464,
+        42,
+        16
+      ]
+    },
+    "listen-ear": {
+      "file": "listen-ear.png",
+      "anchor": 571,
+      "sole": 1376,
+      "standingHeight": 1326,
+      "sheet": "Motion Generation.png",
+      "mouth": [
+        657,
+        451,
+        42,
+        16
+      ]
+    },
+    "listen-quiet": {
+      "file": "listen-quiet.png",
+      "anchor": 576,
+      "sole": 1376,
+      "standingHeight": 1340,
+      "sheet": "Motion Generation.png",
+      "mouth": [
+        606,
+        456,
+        62,
+        23
+      ]
+    },
+    "settle-whistle": {
+      "file": "settle-whistle.png",
+      "anchor": 613,
+      "sole": 1359,
+      "standingHeight": 1318,
+      "sheet": "Handoff Generation.png",
+      "mouth": [
+        686,
+        530,
+        43,
+        15
+      ]
+    },
+    "settle-weight": {
+      "file": "settle-weight.png",
+      "anchor": 548,
+      "sole": 1355,
+      "standingHeight": 1306,
+      "sheet": "Handoff Generation.png",
+      "mouth": [
+        626,
+        514,
+        44,
+        15
+      ]
+    },
+    "lesson-rise": {
+      "file": "lesson-rise.png",
+      "anchor": 562,
+      "sole": 1350,
+      "standingHeight": 1301,
+      "sheet": "Handoff Generation.png",
+      "mouth": [
+        618,
+        478,
+        44,
+        14
+      ]
+    },
+    "lesson-unfold": {
+      "file": "lesson-unfold.png",
+      "anchor": 530,
+      "sole": 1350,
+      "standingHeight": 1287,
+      "sheet": "Handoff Generation.png",
+      "mouth": [
+        567,
+        468,
+        44,
+        14
+      ]
+    },
+    "combo-fold": {
+      "file": "combo-fold.png",
+      "anchor": 552,
+      "sole": 1290,
+      "standingHeight": 1297,
+      "sheet": "Combo Hand Correction Source.png",
+      "mouth": [
+        646,
+        506,
+        42,
+        18
+      ]
+    },
+    "combo-release": {
+      "file": "combo-release.png",
+      "anchor": 604,
+      "sole": 1362,
+      "standingHeight": 1352,
+      "sheet": "Handoff Generation.png",
+      "mouth": [
+        661,
+        494,
+        45,
+        15
+      ]
+    },
+    "bow-down": {
+      "file": "bow-down.png",
+      "anchor": 562,
+      "sole": 1367,
+      "standingHeight": 1357,
+      "sheet": "Handoff Generation.png",
+      "mouth": [
+        604,
+        534,
+        42,
+        16
+      ]
+    },
+    "bow-up": {
+      "file": "bow-up.png",
+      "anchor": 558,
+      "sole": 1362,
+      "standingHeight": 1319,
+      "sheet": "Handoff Generation.png",
+      "mouth": [
+        589,
+        488,
+        45,
+        15
+      ]
+    },
+    "count-ready": {
+      "file": "count-ready.png",
+      "anchor": 668,
+      "sole": 1369,
+      "standingHeight": 1383,
+      "sheet": "Count Generation.png",
+      "mouth": [
+        684,
+        518,
+        47,
+        15
+      ]
+    },
+    "count-load": {
+      "file": "count-load.png",
+      "anchor": 562,
+      "sole": 1369,
+      "standingHeight": 1377,
+      "sheet": "Count Generation.png",
+      "mouth": [
+        664,
+        506,
+        46,
+        17
+      ]
+    },
+    "count-closed": {
+      "file": "count-closed.png",
+      "anchor": 562,
+      "sole": 1369,
+      "standingHeight": 1401,
+      "sheet": "Count Generation.png",
+      "mouth": [
+        621,
+        504,
+        48,
+        16
+      ]
+    },
+    "count-reveal": {
+      "file": "count-reveal.png",
+      "anchor": 525,
+      "sole": 1373,
+      "standingHeight": 1405,
+      "sheet": "Count Generation.png",
+      "mouth": [
+        562,
+        508,
+        47,
+        15
+      ]
+    },
+    "count-hold": {
+      "file": "count-hold.png",
+      "anchor": 636,
+      "sole": 1376,
+      "standingHeight": 1409,
+      "sheet": "Count Generation.png",
+      "mouth": [
+        677,
+        514,
+        47,
+        15
+      ]
+    },
+    "count-fold-closed": {
+      "file": "count-fold-closed.png",
+      "anchor": 576,
+      "sole": 1376,
+      "standingHeight": 1405,
+      "sheet": "Count Generation.png",
+      "mouth": [
+        657,
+        520,
+        45,
+        14
+      ]
+    },
+    "count-chop-finish": {
+      "file": "count-chop-finish.png",
+      "anchor": 609,
+      "sole": 1381,
+      "standingHeight": 1400,
+      "sheet": "Count Generation.png",
+      "mouth": [
+        644,
+        550,
+        46,
+        16
+      ]
+    },
+    "count-settle": {
+      "file": "count-settle.png",
+      "anchor": 571,
+      "sole": 1381,
+      "standingHeight": 1376,
+      "sheet": "Count Generation.png",
+      "mouth": [
+        572,
+        496,
+        47,
+        14
+      ]
+    },
+    "intro-flow-1": {
+      "file": "intro-flow-1.png",
+      "anchor": 608,
+      "sole": 1373,
+      "standingHeight": 1328,
+      "sheet": "Intro Flow Generation.png",
+      "mouth": [
+        609,
+        464,
+        47,
+        13
+      ]
+    },
+    "intro-flow-2": {
+      "file": "intro-flow-2.png",
+      "anchor": 576,
+      "sole": 1373,
+      "standingHeight": 1338,
+      "sheet": "Intro Flow Generation.png",
+      "mouth": [
+        652,
+        518,
+        45,
+        13
+      ]
+    },
+    "intro-flow-3": {
+      "file": "intro-flow-3.png",
+      "anchor": 590,
+      "sole": 1373,
+      "standingHeight": 1344,
+      "sheet": "Intro Flow Generation.png",
+      "mouth": [
+        664,
+        501,
+        39,
+        12
+      ]
+    },
+    "intro-flow-4": {
+      "file": "intro-flow-4.png",
+      "anchor": 590,
+      "sole": 1369,
+      "standingHeight": 1322,
+      "sheet": "Intro Flow Generation.png",
+      "mouth": [
+        595,
+        453,
+        40,
+        13
+      ]
+    },
+    "intro-flow-5": {
+      "file": "intro-flow-5.png",
+      "anchor": 581,
+      "sole": 1372,
+      "standingHeight": 1330,
+      "sheet": "Intro Flow Generation.png",
+      "mouth": [
+        597,
+        444,
+        38,
+        12
+      ]
+    },
+    "intro-flow-6": {
+      "file": "intro-flow-6.png",
+      "anchor": 594,
+      "sole": 1367,
+      "standingHeight": 1343,
+      "sheet": "Intro Flow Generation.png",
+      "mouth": [
+        584,
+        458,
+        40,
+        13
+      ]
+    },
+    "intro-flow-7": {
+      "file": "intro-flow-7.png",
+      "anchor": 613,
+      "sole": 1372,
+      "standingHeight": 1342,
+      "sheet": "Intro Flow Generation.png",
+      "mouth": [
+        606,
+        450,
+        37,
+        13
+      ]
+    },
+    "intro-flow-8": {
+      "file": "intro-flow-8.png",
+      "anchor": 590,
+      "sole": 1372,
+      "standingHeight": 1330,
+      "sheet": "Intro Flow Generation.png",
+      "mouth": [
+        580,
+        452,
+        41,
+        12
+      ]
+    },
+    "ball-flow-1": {
+      "file": "ball-flow-1.png",
+      "anchor": 650,
+      "sole": 1405,
+      "standingHeight": 1342,
+      "sheet": "Bounce Flow Generation.png",
+      "mouth": [
+        662,
+        496,
+        43,
+        14
+      ],
+      "hand": [
+        977,
+        770
+      ]
+    },
+    "ball-flow-2": {
+      "file": "ball-flow-2.png",
+      "anchor": 576,
+      "sole": 1415,
+      "standingHeight": 1347,
+      "sheet": "Bounce Flow Generation.png",
+      "mouth": [
+        643,
+        518,
+        41,
+        15
+      ],
+      "hand": [
+        917,
+        733
+      ]
+    },
+    "ball-flow-3": {
+      "file": "ball-flow-3.png",
+      "anchor": 507,
+      "sole": 1405,
+      "standingHeight": 1349,
+      "sheet": "Bounce Flow Generation.png",
+      "mouth": [
+        611,
+        560,
+        43,
+        16
+      ],
+      "hand": [
+        862,
+        940
+      ]
+    },
+    "ball-flow-4": {
+      "file": "ball-flow-4.png",
+      "anchor": 501,
+      "sole": 1405,
+      "standingHeight": 1338,
+      "sheet": "Bounce Flow Generation.png",
+      "mouth": [
+        625,
+        580,
+        42,
+        17
+      ],
+      "hand": [
+        851,
+        1092
+      ]
+    },
+    "ball-flow-5": {
+      "file": "ball-flow-5.png",
+      "anchor": 613,
+      "sole": 1404,
+      "standingHeight": 1399,
+      "sheet": "Bounce Flow Generation.png",
+      "mouth": [
+        688,
+        509,
+        42,
+        16
+      ],
+      "hand": [
+        963,
+        768
+      ]
+    },
+    "ball-flow-6": {
+      "file": "ball-flow-6.png",
+      "anchor": 585,
+      "sole": 1399,
+      "standingHeight": 1330,
+      "sheet": "Bounce Flow Generation.png",
+      "mouth": [
+        636,
+        499,
+        42,
+        14
+      ],
+      "hand": [
+        908,
+        786
+      ]
+    },
+    "ball-flow-7": {
+      "file": "ball-flow-7.png",
+      "anchor": 502,
+      "sole": 1409,
+      "standingHeight": 1400,
+      "sheet": "Bounce Flow Generation.png",
+      "mouth": [
+        588,
+        533,
+        42,
+        15
+      ],
+      "hand": [
+        829,
+        773
+      ]
+    },
+    "ball-flow-8": {
+      "file": "ball-flow-8.png",
+      "anchor": 581,
+      "sole": 1399,
+      "standingHeight": 1324,
+      "sheet": "Bounce Flow Generation.png",
+      "mouth": [
+        531,
+        500,
+        43,
+        15
+      ],
+      "hand": [
+        760,
+        773
+      ]
+    },
+    "release-flow-1": {
+      "file": "release-flow-1.png",
+      "anchor": 673,
+      "sole": 1355,
+      "standingHeight": 1296,
+      "sheet": "Release Flow Generation.png",
+      "mouth": [
+        764,
+        627,
+        45,
+        16
+      ]
+    },
+    "release-flow-2": {
+      "file": "release-flow-2.png",
+      "anchor": 553,
+      "sole": 1359,
+      "standingHeight": 1365,
+      "sheet": "Release Flow Generation.png",
+      "mouth": [
+        689,
+        532,
+        45,
+        14
+      ]
+    },
+    "release-flow-3": {
+      "file": "release-flow-3.png",
+      "anchor": 548,
+      "sole": 1355,
+      "standingHeight": 1296,
+      "sheet": "Release Flow Generation.png",
+      "mouth": [
+        600,
+        472,
+        44,
+        14
+      ]
+    },
+    "release-flow-4": {
+      "file": "release-flow-4.png",
+      "anchor": 553,
+      "sole": 1355,
+      "standingHeight": 1295,
+      "sheet": "Release Flow Generation.png",
+      "mouth": [
+        550,
+        464,
+        44,
+        15
+      ]
+    },
+    "release-flow-5": {
+      "file": "release-flow-5.png",
+      "anchor": 627,
+      "sole": 1372,
+      "standingHeight": 1345,
+      "sheet": "Release Flow Generation.png",
+      "mouth": [
+        636,
+        448,
+        46,
+        14
+      ]
+    },
+    "release-flow-6": {
+      "file": "release-flow-6.png",
+      "anchor": 590,
+      "sole": 1376,
+      "standingHeight": 1358,
+      "sheet": "Release Flow Generation.png",
+      "mouth": [
+        607,
+        466,
+        46,
+        15
+      ]
+    },
+    "release-flow-7": {
+      "file": "release-flow-7.png",
+      "anchor": 516,
+      "sole": 1367,
+      "standingHeight": 1344,
+      "sheet": "Release Flow Generation.png",
+      "mouth": [
+        582,
+        562,
+        45,
+        16
+      ]
+    },
+    "release-flow-8": {
+      "file": "release-flow-8.png",
+      "anchor": 562,
+      "sole": 1376,
+      "standingHeight": 1349,
+      "sheet": "Release Flow Generation.png",
+      "mouth": [
+        544,
+        452,
+        48,
+        15
+      ]
+    },
+    "teach-step-prep": {
+      "file": "teach-step-prep.png",
+      "anchor": 671,
+      "sole": 1272,
+      "standingHeight": 1312,
+      "sheet": "Teach Flow Generation.png",
+      "mouth": [
+        774,
+        439,
+        41,
+        16
+      ]
+    },
+    "teach-step-release": {
+      "file": "teach-step-release.png",
+      "anchor": 653,
+      "sole": 1272,
+      "standingHeight": 1261,
+      "sheet": "Teach Flow Generation.png",
+      "mouth": [
+        762,
+        405,
+        40,
+        14
+      ]
+    },
+    "teach-dink-prep": {
+      "file": "teach-dink-prep.png",
+      "anchor": 665,
+      "sole": 1272,
+      "standingHeight": 1290,
+      "sheet": "Teach Flow Generation.png",
+      "mouth": [
+        780,
+        464,
+        41,
+        15
+      ]
+    },
+    "teach-dink-release": {
+      "file": "teach-dink-release.png",
+      "anchor": 709,
+      "sole": 1267,
+      "standingHeight": 1256,
+      "sheet": "Teach Flow Generation.png",
+      "mouth": [
+        745,
+        413,
+        41,
+        14
+      ]
+    },
+    "teach-swing-prep": {
+      "file": "teach-swing-prep.png",
+      "anchor": 655,
+      "sole": 1279,
+      "standingHeight": 1253,
+      "sheet": "Teach Flow Generation.png",
+      "mouth": [
+        778,
+        439,
+        40,
+        15
+      ]
+    },
+    "teach-swing-release": {
+      "file": "teach-swing-release.png",
+      "anchor": 637,
+      "sole": 1279,
+      "standingHeight": 1268,
+      "sheet": "Teach Flow Generation.png",
+      "mouth": [
+        726,
+        403,
+        39,
+        14
+      ]
+    },
+    "teach-drive-prep": {
+      "file": "teach-drive-prep.png",
+      "anchor": 639,
+      "sole": 1279,
+      "standingHeight": 1259,
+      "sheet": "Teach Flow Generation.png",
+      "mouth": [
+        861,
+        498,
+        41,
+        14
+      ]
+    },
+    "teach-drive-release": {
+      "file": "teach-drive-release.png",
+      "anchor": 629,
+      "sole": 1279,
+      "standingHeight": 1275,
+      "sheet": "Teach Flow Generation.png",
+      "mouth": [
+        826,
+        487,
+        41,
+        15
+      ]
+    }
+  },
+  "transitions": [
+    {
+      "bar": 1,
+      "frame": 10,
+      "from": "intro-flow-1",
+      "to": "intro-flow-2"
+    },
+    {
+      "bar": 1,
+      "frame": 14,
+      "from": "intro-flow-2",
+      "to": "intro-flow-3"
+    },
+    {
+      "bar": 1,
+      "frame": 18,
+      "from": "intro-flow-3",
+      "to": "intro-flow-4"
+    },
+    {
+      "bar": 1,
+      "frame": 28,
+      "from": "intro-flow-4",
+      "to": "intro-flow-5"
+    },
+    {
+      "bar": 1,
+      "frame": 39,
+      "from": "intro-flow-5",
+      "to": "intro-flow-6"
+    },
+    {
+      "bar": 1,
+      "frame": 48,
+      "from": "intro-flow-6",
+      "to": "intro-flow-7"
+    },
+    {
+      "bar": 1,
+      "frame": 54,
+      "from": "intro-flow-7",
+      "to": "intro-flow-8"
+    },
+    {
+      "bar": 1,
+      "frame": 67,
+      "from": "intro-flow-8",
+      "to": "quarter"
+    },
+    {
+      "bar": 1,
+      "frame": 72,
+      "from": "quarter",
+      "to": "settle-weight"
+    },
+    {
+      "bar": 1,
+      "frame": 83,
+      "from": "settle-weight",
+      "to": "front"
+    },
+    {
+      "bar": 1,
+      "frame": 103,
+      "from": "front",
+      "to": "intro-settle"
+    },
+    {
+      "bar": 3,
+      "frame": 12,
+      "from": "front",
+      "to": "intro-flow-2"
+    },
+    {
+      "bar": 3,
+      "frame": 15,
+      "from": "intro-flow-2",
+      "to": "intro-flow-3"
+    },
+    {
+      "bar": 3,
+      "frame": 19,
+      "from": "intro-flow-3",
+      "to": "intro-flow-4"
+    },
+    {
+      "bar": 3,
+      "frame": 24,
+      "from": "intro-flow-4",
+      "to": "intro-flow-5"
+    },
+    {
+      "bar": 3,
+      "frame": 40,
+      "from": "intro-flow-5",
+      "to": "intro-flow-6"
+    },
+    {
+      "bar": 3,
+      "frame": 47,
+      "from": "intro-flow-6",
+      "to": "intro-flow-7"
+    },
+    {
+      "bar": 3,
+      "frame": 57,
+      "from": "intro-flow-7",
+      "to": "intro-flow-8"
+    },
+    {
+      "bar": 3,
+      "frame": 70,
+      "from": "intro-flow-8",
+      "to": "quarter"
+    },
+    {
+      "bar": 3,
+      "frame": 87,
+      "from": "quarter",
+      "to": "front"
+    },
+    {
+      "bar": 3,
+      "frame": 105,
+      "from": "front",
+      "to": "listen"
+    },
+    {
+      "bar": 5,
+      "frame": 9,
+      "from": "listen",
+      "to": "release-flow-1"
+    },
+    {
+      "bar": 5,
+      "frame": 13,
+      "from": "release-flow-1",
+      "to": "line-between"
+    },
+    {
+      "bar": 5,
+      "frame": 19,
+      "from": "line-between",
+      "to": "line-point"
+    },
+    {
+      "bar": 5,
+      "frame": 27,
+      "from": "line-point",
+      "to": "line-between"
+    },
+    {
+      "bar": 5,
+      "frame": 33,
+      "from": "line-between",
+      "to": "release-flow-2"
+    },
+    {
+      "bar": 5,
+      "frame": 37,
+      "from": "release-flow-2",
+      "to": "lesson-rise"
+    },
+    {
+      "bar": 5,
+      "frame": 43,
+      "from": "lesson-rise",
+      "to": "release-flow-3"
+    },
+    {
+      "bar": 5,
+      "frame": 52,
+      "from": "release-flow-3",
+      "to": "release-flow-4"
+    },
+    {
+      "bar": 5,
+      "frame": 66,
+      "from": "release-flow-4",
+      "to": "line-palm"
+    },
+    {
+      "bar": 5,
+      "frame": 94,
+      "from": "line-palm",
+      "to": "teach-between"
+    },
+    {
+      "bar": 5,
+      "frame": 107,
+      "from": "teach-between",
+      "to": "listen"
+    },
+    {
+      "bar": 19,
+      "frame": 11,
+      "from": "quarter",
+      "to": "teach-between"
+    },
+    {
+      "bar": 19,
+      "frame": 16,
+      "from": "teach-between",
+      "to": "line-palm"
+    },
+    {
+      "bar": 19,
+      "frame": 28,
+      "from": "line-palm",
+      "to": "release-flow-4"
+    },
+    {
+      "bar": 19,
+      "frame": 44,
+      "from": "release-flow-4",
+      "to": "front"
+    },
+    {
+      "bar": 19,
+      "frame": 59,
+      "from": "front",
+      "to": "listen"
+    },
+    {
+      "bar": 19,
+      "frame": 94,
+      "from": "listen",
+      "to": "ball-flow-1"
+    },
+    {
+      "bar": 19,
+      "frame": 113,
+      "from": "ball-flow-1",
+      "to": "ball-flow-8"
+    },
+    {
+      "bar": 19,
+      "frame": 117,
+      "from": "ball-flow-8",
+      "to": "teach-between"
+    },
+    {
+      "bar": 19,
+      "frame": 119,
+      "from": "teach-between",
+      "to": "listen"
+    },
+    {
+      "bar": 33,
+      "frame": 11,
+      "from": "quarter",
+      "to": "count-ready"
+    },
+    {
+      "bar": 33,
+      "frame": 19,
+      "from": "count-ready",
+      "to": "count-load"
+    },
+    {
+      "bar": 33,
+      "frame": 33,
+      "from": "count-load",
+      "to": "count-ready"
+    },
+    {
+      "bar": 33,
+      "frame": 47,
+      "from": "count-ready",
+      "to": "count-load"
+    },
+    {
+      "bar": 33,
+      "frame": 54,
+      "from": "count-load",
+      "to": "count-closed"
+    },
+    {
+      "bar": 33,
+      "frame": 59,
+      "from": "count-closed",
+      "to": "count-reveal"
+    },
+    {
+      "bar": 33,
+      "frame": 63,
+      "from": "count-reveal",
+      "to": "count-hold"
+    },
+    {
+      "bar": 33,
+      "frame": 67,
+      "from": "count-hold",
+      "to": "count-fold-closed"
+    },
+    {
+      "bar": 33,
+      "frame": 72,
+      "from": "count-fold-closed",
+      "to": "count-chop-finish"
+    },
+    {
+      "bar": 33,
+      "frame": 80,
+      "from": "count-chop-finish",
+      "to": "combo-release"
+    },
+    {
+      "bar": 33,
+      "frame": 92,
+      "from": "combo-release",
+      "to": "count-settle"
+    },
+    {
+      "bar": 33,
+      "frame": 107,
+      "from": "count-settle",
+      "to": "listen"
+    },
+    {
+      "bar": 59,
+      "frame": 8,
+      "from": "conduct-ready",
+      "to": "conduct-between"
+    },
+    {
+      "bar": 59,
+      "frame": 14,
+      "from": "conduct-between",
+      "to": "conduct-sweep"
+    },
+    {
+      "bar": 59,
+      "frame": 24,
+      "from": "conduct-sweep",
+      "to": "release-flow-2"
+    },
+    {
+      "bar": 59,
+      "frame": 32,
+      "from": "release-flow-2",
+      "to": "release-flow-3"
+    },
+    {
+      "bar": 59,
+      "frame": 38,
+      "from": "release-flow-3",
+      "to": "release-flow-4"
+    },
+    {
+      "bar": 59,
+      "frame": 48,
+      "from": "release-flow-4",
+      "to": "listen"
+    },
+    {
+      "bar": 60,
+      "frame": 10,
+      "from": "listen",
+      "to": "listen-lower"
+    },
+    {
+      "bar": 60,
+      "frame": 15,
+      "from": "listen-lower",
+      "to": "listen-rise"
+    },
+    {
+      "bar": 60,
+      "frame": 22,
+      "from": "listen-rise",
+      "to": "listen-quiet"
+    },
+    {
+      "bar": 60,
+      "frame": 37,
+      "from": "listen-quiet",
+      "to": "listen"
+    },
+    {
+      "bar": 61,
+      "frame": 7,
+      "from": "quarter",
+      "to": "release-flow-5"
+    },
+    {
+      "bar": 61,
+      "frame": 13,
+      "from": "release-flow-5",
+      "to": "outro-clear"
+    },
+    {
+      "bar": 61,
+      "frame": 30,
+      "from": "outro-clear",
+      "to": "release-flow-5"
+    },
+    {
+      "bar": 61,
+      "frame": 42,
+      "from": "release-flow-5",
+      "to": "release-flow-6"
+    },
+    {
+      "bar": 61,
+      "frame": 51,
+      "from": "release-flow-6",
+      "to": "release-flow-7"
+    },
+    {
+      "bar": 61,
+      "frame": 58,
+      "from": "release-flow-7",
+      "to": "release-flow-8"
+    },
+    {
+      "bar": 61,
+      "frame": 72,
+      "from": "release-flow-8",
+      "to": "front"
+    },
+    {
+      "bar": 61,
+      "frame": 79,
+      "from": "front",
+      "to": "release-flow-5"
+    },
+    {
+      "bar": 61,
+      "frame": 87,
+      "from": "release-flow-5",
+      "to": "outro-clear"
+    },
+    {
+      "bar": 61,
+      "frame": 104,
+      "from": "outro-clear",
+      "to": "front"
+    },
+    {
+      "bar": 63,
+      "frame": 8,
+      "from": "front",
+      "to": "release-flow-5"
+    },
+    {
+      "bar": 63,
+      "frame": 16,
+      "from": "release-flow-5",
+      "to": "outro-clear"
+    },
+    {
+      "bar": 63,
+      "frame": 34,
+      "from": "outro-clear",
+      "to": "release-flow-5"
+    },
+    {
+      "bar": 63,
+      "frame": 43,
+      "from": "release-flow-5",
+      "to": "release-flow-6"
+    },
+    {
+      "bar": 63,
+      "frame": 49,
+      "from": "release-flow-6",
+      "to": "release-flow-7"
+    },
+    {
+      "bar": 63,
+      "frame": 53,
+      "from": "release-flow-7",
+      "to": "release-flow-8"
+    },
+    {
+      "bar": 63,
+      "frame": 63,
+      "from": "release-flow-8",
+      "to": "release-flow-5"
+    },
+    {
+      "bar": 63,
+      "frame": 76,
+      "from": "release-flow-5",
+      "to": "release-flow-6"
+    },
+    {
+      "bar": 63,
+      "frame": 82,
+      "from": "release-flow-6",
+      "to": "release-flow-7"
+    },
+    {
+      "bar": 63,
+      "frame": 90,
+      "from": "release-flow-7",
+      "to": "outro-bow"
+    },
+    {
+      "bar": 63,
+      "frame": 99,
+      "from": "outro-bow",
+      "to": "release-flow-8"
+    },
+    {
+      "bar": 63,
+      "frame": 110,
+      "from": "release-flow-8",
+      "to": "listen"
+    },
+    {
+      "bar": 7,
+      "frame": 13,
+      "from": "teach-between",
+      "to": "listen-lower"
+    },
+    {
+      "bar": 7,
+      "frame": 17,
+      "from": "listen-lower",
+      "to": "teach-step-prep"
+    },
+    {
+      "bar": 7,
+      "frame": 21,
+      "from": "teach-step-prep",
+      "to": "step-plant"
+    },
+    {
+      "bar": 7,
+      "frame": 24,
+      "from": "step-plant",
+      "to": "teach-step-release"
+    },
+    {
+      "bar": 7,
+      "frame": 28,
+      "from": "teach-step-release",
+      "to": "step-release"
+    },
+    {
+      "bar": 7,
+      "frame": 32,
+      "from": "step-release",
+      "to": "release-flow-4"
+    },
+    {
+      "bar": 7,
+      "frame": 35,
+      "from": "release-flow-4",
+      "to": "listen-quiet"
+    },
+    {
+      "bar": 9,
+      "frame": 29,
+      "from": "teach-between",
+      "to": "listen-lower"
+    },
+    {
+      "bar": 9,
+      "frame": 33,
+      "from": "listen-lower",
+      "to": "teach-dink-prep"
+    },
+    {
+      "bar": 9,
+      "frame": 37,
+      "from": "teach-dink-prep",
+      "to": "dink-demo"
+    },
+    {
+      "bar": 9,
+      "frame": 40,
+      "from": "dink-demo",
+      "to": "teach-dink-release"
+    },
+    {
+      "bar": 9,
+      "frame": 44,
+      "from": "teach-dink-release",
+      "to": "unwind"
+    },
+    {
+      "bar": 9,
+      "frame": 48,
+      "from": "unwind",
+      "to": "release-flow-4"
+    },
+    {
+      "bar": 9,
+      "frame": 51,
+      "from": "release-flow-4",
+      "to": "listen-quiet"
+    },
+    {
+      "bar": 11,
+      "frame": 20,
+      "from": "teach-between",
+      "to": "listen-lower"
+    },
+    {
+      "bar": 11,
+      "frame": 24,
+      "from": "listen-lower",
+      "to": "teach-swing-prep"
+    },
+    {
+      "bar": 11,
+      "frame": 28,
+      "from": "teach-swing-prep",
+      "to": "pivot"
+    },
+    {
+      "bar": 11,
+      "frame": 31,
+      "from": "pivot",
+      "to": "teach-swing-release"
+    },
+    {
+      "bar": 11,
+      "frame": 35,
+      "from": "teach-swing-release",
+      "to": "unwind"
+    },
+    {
+      "bar": 11,
+      "frame": 39,
+      "from": "unwind",
+      "to": "release-flow-2"
+    },
+    {
+      "bar": 11,
+      "frame": 42,
+      "from": "release-flow-2",
+      "to": "listen-quiet"
+    },
+    {
+      "bar": 13,
+      "frame": 22,
+      "from": "teach-between",
+      "to": "listen-lower"
+    },
+    {
+      "bar": 13,
+      "frame": 26,
+      "from": "listen-lower",
+      "to": "teach-drive-prep"
+    },
+    {
+      "bar": 13,
+      "frame": 30,
+      "from": "teach-drive-prep",
+      "to": "drive-load"
+    },
+    {
+      "bar": 13,
+      "frame": 33,
+      "from": "drive-load",
+      "to": "teach-drive-release"
+    },
+    {
+      "bar": 13,
+      "frame": 37,
+      "from": "teach-drive-release",
+      "to": "gather"
+    },
+    {
+      "bar": 13,
+      "frame": 41,
+      "from": "gather",
+      "to": "release-flow-2"
+    },
+    {
+      "bar": 13,
+      "frame": 44,
+      "from": "release-flow-2",
+      "to": "listen-quiet"
+    },
+    {
+      "bar": 15,
+      "frame": 37,
+      "from": "teach-between",
+      "to": "listen-lower"
+    },
+    {
+      "bar": 15,
+      "frame": 41,
+      "from": "listen-lower",
+      "to": "teach-dink-prep"
+    },
+    {
+      "bar": 15,
+      "frame": 45,
+      "from": "teach-dink-prep",
+      "to": "dink-demo"
+    },
+    {
+      "bar": 15,
+      "frame": 48,
+      "from": "dink-demo",
+      "to": "teach-dink-release"
+    },
+    {
+      "bar": 15,
+      "frame": 52,
+      "from": "teach-dink-release",
+      "to": "unwind"
+    },
+    {
+      "bar": 15,
+      "frame": 55,
+      "from": "unwind",
+      "to": "listen-quiet"
+    },
+    {
+      "bar": 17,
+      "frame": 22,
+      "from": "teach-between",
+      "to": "listen-lower"
+    },
+    {
+      "bar": 17,
+      "frame": 26,
+      "from": "listen-lower",
+      "to": "teach-step-prep"
+    },
+    {
+      "bar": 17,
+      "frame": 30,
+      "from": "teach-step-prep",
+      "to": "step-plant"
+    },
+    {
+      "bar": 17,
+      "frame": 33,
+      "from": "step-plant",
+      "to": "teach-step-release"
+    },
+    {
+      "bar": 17,
+      "frame": 37,
+      "from": "teach-step-release",
+      "to": "step-release"
+    },
+    {
+      "bar": 17,
+      "frame": 41,
+      "from": "step-release",
+      "to": "release-flow-4"
+    },
+    {
+      "bar": 17,
+      "frame": 44,
+      "from": "release-flow-4",
+      "to": "listen-quiet"
+    },
+    {
+      "bar": 21,
+      "frame": 9,
+      "from": "release-flow-1",
+      "to": "release-flow-1"
+    },
+    {
+      "bar": 21,
+      "frame": 13,
+      "from": "release-flow-1",
+      "to": "teach-step-prep"
+    },
+    {
+      "bar": 21,
+      "frame": 17,
+      "from": "teach-step-prep",
+      "to": "step-plant"
+    },
+    {
+      "bar": 21,
+      "frame": 20,
+      "from": "step-plant",
+      "to": "teach-step-release"
+    },
+    {
+      "bar": 21,
+      "frame": 24,
+      "from": "teach-step-release",
+      "to": "step-release"
+    },
+    {
+      "bar": 21,
+      "frame": 25,
+      "from": "step-release",
+      "to": "release-flow-1"
+    },
+    {
+      "bar": 21,
+      "frame": 29,
+      "from": "release-flow-1",
+      "to": "teach-dink-prep"
+    },
+    {
+      "bar": 21,
+      "frame": 33,
+      "from": "teach-dink-prep",
+      "to": "dink-demo"
+    },
+    {
+      "bar": 21,
+      "frame": 36,
+      "from": "dink-demo",
+      "to": "teach-dink-release"
+    },
+    {
+      "bar": 21,
+      "frame": 40,
+      "from": "teach-dink-release",
+      "to": "unwind"
+    },
+    {
+      "bar": 21,
+      "frame": 44,
+      "from": "unwind",
+      "to": "release-flow-4"
+    },
+    {
+      "bar": 21,
+      "frame": 47,
+      "from": "release-flow-4",
+      "to": "listen-quiet"
+    },
+    {
+      "bar": 23,
+      "frame": 13,
+      "from": "release-flow-1",
+      "to": "release-flow-1"
+    },
+    {
+      "bar": 23,
+      "frame": 17,
+      "from": "release-flow-1",
+      "to": "teach-swing-prep"
+    },
+    {
+      "bar": 23,
+      "frame": 21,
+      "from": "teach-swing-prep",
+      "to": "pivot"
+    },
+    {
+      "bar": 23,
+      "frame": 24,
+      "from": "pivot",
+      "to": "teach-swing-release"
+    },
+    {
+      "bar": 23,
+      "frame": 28,
+      "from": "teach-swing-release",
+      "to": "unwind"
+    },
+    {
+      "bar": 23,
+      "frame": 32,
+      "from": "unwind",
+      "to": "release-flow-2"
+    },
+    {
+      "bar": 23,
+      "frame": 33,
+      "from": "release-flow-2",
+      "to": "release-flow-1"
+    },
+    {
+      "bar": 23,
+      "frame": 37,
+      "from": "release-flow-1",
+      "to": "teach-drive-prep"
+    },
+    {
+      "bar": 23,
+      "frame": 41,
+      "from": "teach-drive-prep",
+      "to": "drive-load"
+    },
+    {
+      "bar": 23,
+      "frame": 44,
+      "from": "drive-load",
+      "to": "teach-drive-release"
+    },
+    {
+      "bar": 23,
+      "frame": 48,
+      "from": "teach-drive-release",
+      "to": "gather"
+    },
+    {
+      "bar": 23,
+      "frame": 52,
+      "from": "gather",
+      "to": "release-flow-2"
+    },
+    {
+      "bar": 23,
+      "frame": 55,
+      "from": "release-flow-2",
+      "to": "listen-quiet"
+    },
+    {
+      "bar": 25,
+      "frame": 17,
+      "from": "release-flow-1",
+      "to": "release-flow-1"
+    },
+    {
+      "bar": 25,
+      "frame": 21,
+      "from": "release-flow-1",
+      "to": "teach-step-prep"
+    },
+    {
+      "bar": 25,
+      "frame": 25,
+      "from": "teach-step-prep",
+      "to": "step-plant"
+    },
+    {
+      "bar": 25,
+      "frame": 28,
+      "from": "step-plant",
+      "to": "teach-swing-prep"
+    },
+    {
+      "bar": 25,
+      "frame": 32,
+      "from": "teach-swing-prep",
+      "to": "pivot"
+    },
+    {
+      "bar": 25,
+      "frame": 35,
+      "from": "pivot",
+      "to": "teach-swing-release"
+    },
+    {
+      "bar": 25,
+      "frame": 39,
+      "from": "teach-swing-release",
+      "to": "unwind"
+    },
+    {
+      "bar": 25,
+      "frame": 43,
+      "from": "unwind",
+      "to": "release-flow-2"
+    },
+    {
+      "bar": 25,
+      "frame": 46,
+      "from": "release-flow-2",
+      "to": "listen-quiet"
+    },
+    {
+      "bar": 27,
+      "frame": 13,
+      "from": "release-flow-1",
+      "to": "release-flow-1"
+    },
+    {
+      "bar": 27,
+      "frame": 17,
+      "from": "release-flow-1",
+      "to": "teach-drive-prep"
+    },
+    {
+      "bar": 27,
+      "frame": 21,
+      "from": "teach-drive-prep",
+      "to": "drive-load"
+    },
+    {
+      "bar": 27,
+      "frame": 24,
+      "from": "drive-load",
+      "to": "teach-drive-release"
+    },
+    {
+      "bar": 27,
+      "frame": 25,
+      "from": "teach-drive-release",
+      "to": "release-flow-1"
+    },
+    {
+      "bar": 27,
+      "frame": 28,
+      "from": "release-flow-1",
+      "to": "gather"
+    },
+    {
+      "bar": 27,
+      "frame": 29,
+      "from": "gather",
+      "to": "teach-dink-prep"
+    },
+    {
+      "bar": 27,
+      "frame": 33,
+      "from": "teach-dink-prep",
+      "to": "dink-demo"
+    },
+    {
+      "bar": 27,
+      "frame": 36,
+      "from": "dink-demo",
+      "to": "teach-dink-release"
+    },
+    {
+      "bar": 27,
+      "frame": 40,
+      "from": "teach-dink-release",
+      "to": "unwind"
+    },
+    {
+      "bar": 27,
+      "frame": 44,
+      "from": "unwind",
+      "to": "release-flow-4"
+    },
+    {
+      "bar": 27,
+      "frame": 47,
+      "from": "release-flow-4",
+      "to": "listen-quiet"
+    },
+    {
+      "bar": 29,
+      "frame": 9,
+      "from": "release-flow-1",
+      "to": "release-flow-1"
+    },
+    {
+      "bar": 29,
+      "frame": 13,
+      "from": "release-flow-1",
+      "to": "teach-dink-prep"
+    },
+    {
+      "bar": 29,
+      "frame": 17,
+      "from": "teach-dink-prep",
+      "to": "dink-demo"
+    },
+    {
+      "bar": 29,
+      "frame": 20,
+      "from": "dink-demo",
+      "to": "teach-dink-release"
+    },
+    {
+      "bar": 29,
+      "frame": 24,
+      "from": "teach-dink-release",
+      "to": "release-flow-1"
+    },
+    {
+      "bar": 29,
+      "frame": 28,
+      "from": "release-flow-1",
+      "to": "teach-step-prep"
+    },
+    {
+      "bar": 29,
+      "frame": 32,
+      "from": "teach-step-prep",
+      "to": "step-plant"
+    },
+    {
+      "bar": 29,
+      "frame": 35,
+      "from": "step-plant",
+      "to": "teach-step-release"
+    },
+    {
+      "bar": 29,
+      "frame": 39,
+      "from": "teach-step-release",
+      "to": "step-release"
+    },
+    {
+      "bar": 29,
+      "frame": 43,
+      "from": "step-release",
+      "to": "release-flow-4"
+    },
+    {
+      "bar": 29,
+      "frame": 46,
+      "from": "release-flow-4",
+      "to": "listen-quiet"
+    },
+    {
+      "bar": 31,
+      "frame": 15,
+      "from": "release-flow-1",
+      "to": "release-flow-1"
+    },
+    {
+      "bar": 31,
+      "frame": 19,
+      "from": "release-flow-1",
+      "to": "teach-swing-prep"
+    },
+    {
+      "bar": 31,
+      "frame": 23,
+      "from": "teach-swing-prep",
+      "to": "pivot"
+    },
+    {
+      "bar": 31,
+      "frame": 24,
+      "from": "pivot",
+      "to": "release-flow-1"
+    },
+    {
+      "bar": 31,
+      "frame": 26,
+      "from": "release-flow-1",
+      "to": "teach-swing-release"
+    },
+    {
+      "bar": 31,
+      "frame": 28,
+      "from": "teach-swing-release",
+      "to": "teach-dink-prep"
+    },
+    {
+      "bar": 31,
+      "frame": 32,
+      "from": "teach-dink-prep",
+      "to": "dink-demo"
+    },
+    {
+      "bar": 31,
+      "frame": 35,
+      "from": "dink-demo",
+      "to": "teach-dink-release"
+    },
+    {
+      "bar": 31,
+      "frame": 39,
+      "from": "teach-dink-release",
+      "to": "unwind"
+    },
+    {
+      "bar": 31,
+      "frame": 43,
+      "from": "unwind",
+      "to": "release-flow-4"
+    },
+    {
+      "bar": 31,
+      "frame": 46,
+      "from": "release-flow-4",
+      "to": "listen-quiet"
+    },
+    {
+      "bar": 35,
+      "frame": 2,
+      "from": "teach-step-prep",
+      "to": "step-plant"
+    },
+    {
+      "bar": 35,
+      "frame": 5,
+      "from": "step-plant",
+      "to": "teach-step-release"
+    },
+    {
+      "bar": 35,
+      "frame": 9,
+      "from": "teach-step-release",
+      "to": "step-release"
+    },
+    {
+      "bar": 35,
+      "frame": 13,
+      "from": "step-release",
+      "to": "release-flow-4"
+    },
+    {
+      "bar": 35,
+      "frame": 15,
+      "from": "release-flow-4",
+      "to": "release-flow-1"
+    },
+    {
+      "bar": 35,
+      "frame": 19,
+      "from": "release-flow-1",
+      "to": "teach-dink-prep"
+    },
+    {
+      "bar": 35,
+      "frame": 23,
+      "from": "teach-dink-prep",
+      "to": "dink-demo"
+    },
+    {
+      "bar": 35,
+      "frame": 26,
+      "from": "dink-demo",
+      "to": "teach-dink-release"
+    },
+    {
+      "bar": 35,
+      "frame": 30,
+      "from": "teach-dink-release",
+      "to": "unwind"
+    },
+    {
+      "bar": 35,
+      "frame": 34,
+      "from": "unwind",
+      "to": "release-flow-4"
+    },
+    {
+      "bar": 35,
+      "frame": 41,
+      "from": "release-flow-4",
+      "to": "release-flow-1"
+    },
+    {
+      "bar": 35,
+      "frame": 45,
+      "from": "release-flow-1",
+      "to": "teach-drive-prep"
+    },
+    {
+      "bar": 35,
+      "frame": 49,
+      "from": "teach-drive-prep",
+      "to": "drive-load"
+    },
+    {
+      "bar": 35,
+      "frame": 52,
+      "from": "drive-load",
+      "to": "teach-drive-release"
+    },
+    {
+      "bar": 35,
+      "frame": 55,
+      "from": "teach-drive-release",
+      "to": "listen-quiet"
+    },
+    {
+      "bar": 37,
+      "frame": 4,
+      "from": "teach-swing-prep",
+      "to": "pivot"
+    },
+    {
+      "bar": 37,
+      "frame": 7,
+      "from": "pivot",
+      "to": "teach-swing-release"
+    },
+    {
+      "bar": 37,
+      "frame": 11,
+      "from": "teach-swing-release",
+      "to": "unwind"
+    },
+    {
+      "bar": 37,
+      "frame": 15,
+      "from": "unwind",
+      "to": "release-flow-2"
+    },
+    {
+      "bar": 37,
+      "frame": 16,
+      "from": "release-flow-2",
+      "to": "release-flow-1"
+    },
+    {
+      "bar": 37,
+      "frame": 20,
+      "from": "release-flow-1",
+      "to": "teach-step-prep"
+    },
+    {
+      "bar": 37,
+      "frame": 24,
+      "from": "teach-step-prep",
+      "to": "step-plant"
+    },
+    {
+      "bar": 37,
+      "frame": 27,
+      "from": "step-plant",
+      "to": "teach-step-release"
+    },
+    {
+      "bar": 37,
+      "frame": 31,
+      "from": "teach-step-release",
+      "to": "step-release"
+    },
+    {
+      "bar": 37,
+      "frame": 35,
+      "from": "step-release",
+      "to": "release-flow-4"
+    },
+    {
+      "bar": 37,
+      "frame": 38,
+      "from": "release-flow-4",
+      "to": "release-flow-1"
+    },
+    {
+      "bar": 37,
+      "frame": 42,
+      "from": "release-flow-1",
+      "to": "teach-dink-prep"
+    },
+    {
+      "bar": 37,
+      "frame": 46,
+      "from": "teach-dink-prep",
+      "to": "dink-demo"
+    },
+    {
+      "bar": 37,
+      "frame": 49,
+      "from": "dink-demo",
+      "to": "teach-dink-release"
+    },
+    {
+      "bar": 37,
+      "frame": 53,
+      "from": "teach-dink-release",
+      "to": "unwind"
+    },
+    {
+      "bar": 37,
+      "frame": 56,
+      "from": "unwind",
+      "to": "listen-quiet"
+    },
+    {
+      "bar": 39,
+      "frame": 4,
+      "from": "release-flow-1",
+      "to": "teach-dink-prep"
+    },
+    {
+      "bar": 39,
+      "frame": 8,
+      "from": "teach-dink-prep",
+      "to": "dink-demo"
+    },
+    {
+      "bar": 39,
+      "frame": 11,
+      "from": "dink-demo",
+      "to": "teach-dink-release"
+    },
+    {
+      "bar": 39,
+      "frame": 15,
+      "from": "teach-dink-release",
+      "to": "unwind"
+    },
+    {
+      "bar": 39,
+      "frame": 19,
+      "from": "unwind",
+      "to": "release-flow-4"
+    },
+    {
+      "bar": 39,
+      "frame": 26,
+      "from": "release-flow-4",
+      "to": "release-flow-1"
+    },
+    {
+      "bar": 39,
+      "frame": 30,
+      "from": "release-flow-1",
+      "to": "teach-swing-prep"
+    },
+    {
+      "bar": 39,
+      "frame": 34,
+      "from": "teach-swing-prep",
+      "to": "pivot"
+    },
+    {
+      "bar": 39,
+      "frame": 37,
+      "from": "pivot",
+      "to": "teach-swing-release"
+    },
+    {
+      "bar": 39,
+      "frame": 41,
+      "from": "teach-swing-release",
+      "to": "release-flow-1"
+    },
+    {
+      "bar": 39,
+      "frame": 45,
+      "from": "release-flow-1",
+      "to": "teach-drive-prep"
+    },
+    {
+      "bar": 39,
+      "frame": 49,
+      "from": "teach-drive-prep",
+      "to": "drive-load"
+    },
+    {
+      "bar": 39,
+      "frame": 52,
+      "from": "drive-load",
+      "to": "teach-drive-release"
+    },
+    {
+      "bar": 39,
+      "frame": 55,
+      "from": "teach-drive-release",
+      "to": "listen-quiet"
+    },
+    {
+      "bar": 41,
+      "frame": 2,
+      "from": "teach-step-prep",
+      "to": "step-plant"
+    },
+    {
+      "bar": 41,
+      "frame": 5,
+      "from": "step-plant",
+      "to": "teach-step-release"
+    },
+    {
+      "bar": 41,
+      "frame": 9,
+      "from": "teach-step-release",
+      "to": "release-flow-1"
+    },
+    {
+      "bar": 41,
+      "frame": 13,
+      "from": "release-flow-1",
+      "to": "teach-step-prep"
+    },
+    {
+      "bar": 41,
+      "frame": 17,
+      "from": "teach-step-prep",
+      "to": "step-plant"
+    },
+    {
+      "bar": 41,
+      "frame": 20,
+      "from": "step-plant",
+      "to": "teach-step-release"
+    },
+    {
+      "bar": 41,
+      "frame": 24,
+      "from": "teach-step-release",
+      "to": "step-release"
+    },
+    {
+      "bar": 41,
+      "frame": 28,
+      "from": "step-release",
+      "to": "release-flow-4"
+    },
+    {
+      "bar": 41,
+      "frame": 33,
+      "from": "release-flow-4",
+      "to": "release-flow-1"
+    },
+    {
+      "bar": 41,
+      "frame": 37,
+      "from": "release-flow-1",
+      "to": "teach-drive-prep"
+    },
+    {
+      "bar": 41,
+      "frame": 41,
+      "from": "teach-drive-prep",
+      "to": "drive-load"
+    },
+    {
+      "bar": 41,
+      "frame": 44,
+      "from": "drive-load",
+      "to": "teach-drive-release"
+    },
+    {
+      "bar": 41,
+      "frame": 48,
+      "from": "teach-drive-release",
+      "to": "gather"
+    },
+    {
+      "bar": 41,
+      "frame": 52,
+      "from": "gather",
+      "to": "release-flow-2"
+    },
+    {
+      "bar": 41,
+      "frame": 55,
+      "from": "release-flow-2",
+      "to": "listen-quiet"
+    },
+    {
+      "bar": 43,
+      "frame": 1,
+      "from": "teach-dink-prep",
+      "to": "dink-demo"
+    },
+    {
+      "bar": 43,
+      "frame": 4,
+      "from": "dink-demo",
+      "to": "teach-dink-release"
+    },
+    {
+      "bar": 43,
+      "frame": 8,
+      "from": "teach-dink-release",
+      "to": "unwind"
+    },
+    {
+      "bar": 43,
+      "frame": 12,
+      "from": "unwind",
+      "to": "release-flow-4"
+    },
+    {
+      "bar": 43,
+      "frame": 19,
+      "from": "release-flow-4",
+      "to": "release-flow-1"
+    },
+    {
+      "bar": 43,
+      "frame": 23,
+      "from": "release-flow-1",
+      "to": "teach-swing-prep"
+    },
+    {
+      "bar": 43,
+      "frame": 27,
+      "from": "teach-swing-prep",
+      "to": "pivot"
+    },
+    {
+      "bar": 43,
+      "frame": 30,
+      "from": "pivot",
+      "to": "teach-swing-release"
+    },
+    {
+      "bar": 43,
+      "frame": 31,
+      "from": "teach-swing-release",
+      "to": "release-flow-1"
+    },
+    {
+      "bar": 43,
+      "frame": 34,
+      "from": "release-flow-1",
+      "to": "unwind"
+    },
+    {
+      "bar": 43,
+      "frame": 35,
+      "from": "unwind",
+      "to": "teach-step-prep"
+    },
+    {
+      "bar": 43,
+      "frame": 39,
+      "from": "teach-step-prep",
+      "to": "step-plant"
+    },
+    {
+      "bar": 43,
+      "frame": 42,
+      "from": "step-plant",
+      "to": "teach-step-release"
+    },
+    {
+      "bar": 43,
+      "frame": 46,
+      "from": "teach-step-release",
+      "to": "step-release"
+    },
+    {
+      "bar": 43,
+      "frame": 50,
+      "from": "step-release",
+      "to": "release-flow-4"
+    },
+    {
+      "bar": 43,
+      "frame": 53,
+      "from": "release-flow-4",
+      "to": "listen-quiet"
+    },
+    {
+      "bar": 45,
+      "frame": 4,
+      "from": "teach-swing-prep",
+      "to": "pivot"
+    },
+    {
+      "bar": 45,
+      "frame": 7,
+      "from": "pivot",
+      "to": "teach-swing-release"
+    },
+    {
+      "bar": 45,
+      "frame": 11,
+      "from": "teach-swing-release",
+      "to": "unwind"
+    },
+    {
+      "bar": 45,
+      "frame": 15,
+      "from": "unwind",
+      "to": "release-flow-2"
+    },
+    {
+      "bar": 45,
+      "frame": 26,
+      "from": "release-flow-2",
+      "to": "release-flow-1"
+    },
+    {
+      "bar": 45,
+      "frame": 30,
+      "from": "release-flow-1",
+      "to": "teach-drive-prep"
+    },
+    {
+      "bar": 45,
+      "frame": 34,
+      "from": "teach-drive-prep",
+      "to": "drive-load"
+    },
+    {
+      "bar": 45,
+      "frame": 37,
+      "from": "drive-load",
+      "to": "teach-drive-release"
+    },
+    {
+      "bar": 45,
+      "frame": 38,
+      "from": "teach-drive-release",
+      "to": "release-flow-1"
+    },
+    {
+      "bar": 45,
+      "frame": 41,
+      "from": "release-flow-1",
+      "to": "gather"
+    },
+    {
+      "bar": 45,
+      "frame": 42,
+      "from": "gather",
+      "to": "teach-dink-prep"
+    },
+    {
+      "bar": 45,
+      "frame": 46,
+      "from": "teach-dink-prep",
+      "to": "dink-demo"
+    },
+    {
+      "bar": 45,
+      "frame": 49,
+      "from": "dink-demo",
+      "to": "teach-dink-release"
+    },
+    {
+      "bar": 45,
+      "frame": 53,
+      "from": "teach-dink-release",
+      "to": "unwind"
+    },
+    {
+      "bar": 45,
+      "frame": 56,
+      "from": "unwind",
+      "to": "listen-quiet"
+    },
+    {
+      "bar": 51,
+      "frame": 2,
+      "from": "teach-step-prep",
+      "to": "step-plant"
+    },
+    {
+      "bar": 51,
+      "frame": 5,
+      "from": "step-plant",
+      "to": "teach-step-release"
+    },
+    {
+      "bar": 51,
+      "frame": 9,
+      "from": "teach-step-release",
+      "to": "step-release"
+    },
+    {
+      "bar": 51,
+      "frame": 13,
+      "from": "step-release",
+      "to": "release-flow-4"
+    },
+    {
+      "bar": 51,
+      "frame": 15,
+      "from": "release-flow-4",
+      "to": "release-flow-1"
+    },
+    {
+      "bar": 51,
+      "frame": 19,
+      "from": "release-flow-1",
+      "to": "teach-dink-prep"
+    },
+    {
+      "bar": 51,
+      "frame": 23,
+      "from": "teach-dink-prep",
+      "to": "dink-demo"
+    },
+    {
+      "bar": 51,
+      "frame": 26,
+      "from": "dink-demo",
+      "to": "teach-dink-release"
+    },
+    {
+      "bar": 51,
+      "frame": 30,
+      "from": "teach-dink-release",
+      "to": "unwind"
+    },
+    {
+      "bar": 51,
+      "frame": 34,
+      "from": "unwind",
+      "to": "release-flow-4"
+    },
+    {
+      "bar": 51,
+      "frame": 41,
+      "from": "release-flow-4",
+      "to": "release-flow-1"
+    },
+    {
+      "bar": 51,
+      "frame": 45,
+      "from": "release-flow-1",
+      "to": "teach-swing-prep"
+    },
+    {
+      "bar": 51,
+      "frame": 49,
+      "from": "teach-swing-prep",
+      "to": "pivot"
+    },
+    {
+      "bar": 51,
+      "frame": 52,
+      "from": "pivot",
+      "to": "teach-swing-release"
+    },
+    {
+      "bar": 51,
+      "frame": 55,
+      "from": "teach-swing-release",
+      "to": "listen-quiet"
+    },
+    {
+      "bar": 53,
+      "frame": 4,
+      "from": "teach-swing-prep",
+      "to": "pivot"
+    },
+    {
+      "bar": 53,
+      "frame": 7,
+      "from": "pivot",
+      "to": "teach-swing-release"
+    },
+    {
+      "bar": 53,
+      "frame": 8,
+      "from": "teach-swing-release",
+      "to": "release-flow-1"
+    },
+    {
+      "bar": 53,
+      "frame": 11,
+      "from": "release-flow-1",
+      "to": "unwind"
+    },
+    {
+      "bar": 53,
+      "frame": 12,
+      "from": "unwind",
+      "to": "teach-dink-prep"
+    },
+    {
+      "bar": 53,
+      "frame": 16,
+      "from": "teach-dink-prep",
+      "to": "dink-demo"
+    },
+    {
+      "bar": 53,
+      "frame": 19,
+      "from": "dink-demo",
+      "to": "teach-dink-release"
+    },
+    {
+      "bar": 53,
+      "frame": 23,
+      "from": "teach-dink-release",
+      "to": "unwind"
+    },
+    {
+      "bar": 53,
+      "frame": 27,
+      "from": "unwind",
+      "to": "release-flow-4"
+    },
+    {
+      "bar": 53,
+      "frame": 33,
+      "from": "release-flow-4",
+      "to": "release-flow-1"
+    },
+    {
+      "bar": 53,
+      "frame": 37,
+      "from": "release-flow-1",
+      "to": "teach-drive-prep"
+    },
+    {
+      "bar": 53,
+      "frame": 41,
+      "from": "teach-drive-prep",
+      "to": "drive-load"
+    },
+    {
+      "bar": 53,
+      "frame": 44,
+      "from": "drive-load",
+      "to": "teach-drive-release"
+    },
+    {
+      "bar": 53,
+      "frame": 48,
+      "from": "teach-drive-release",
+      "to": "gather"
+    },
+    {
+      "bar": 53,
+      "frame": 52,
+      "from": "gather",
+      "to": "release-flow-2"
+    },
+    {
+      "bar": 53,
+      "frame": 55,
+      "from": "release-flow-2",
+      "to": "listen-quiet"
+    },
+    {
+      "bar": 55,
+      "frame": 1,
+      "from": "dial-between",
+      "to": "release-flow-1"
+    },
+    {
+      "bar": 55,
+      "frame": 5,
+      "from": "release-flow-1",
+      "to": "teach-step-prep"
+    },
+    {
+      "bar": 55,
+      "frame": 9,
+      "from": "teach-step-prep",
+      "to": "step-plant"
+    },
+    {
+      "bar": 55,
+      "frame": 12,
+      "from": "step-plant",
+      "to": "teach-step-release"
+    },
+    {
+      "bar": 55,
+      "frame": 15,
+      "from": "teach-step-release",
+      "to": "release-flow-1"
+    },
+    {
+      "bar": 55,
+      "frame": 16,
+      "from": "release-flow-1",
+      "to": "step-release"
+    },
+    {
+      "bar": 55,
+      "frame": 19,
+      "from": "step-release",
+      "to": "teach-dink-prep"
+    },
+    {
+      "bar": 55,
+      "frame": 23,
+      "from": "teach-dink-prep",
+      "to": "dink-demo"
+    },
+    {
+      "bar": 55,
+      "frame": 26,
+      "from": "dink-demo",
+      "to": "teach-dink-release"
+    },
+    {
+      "bar": 55,
+      "frame": 30,
+      "from": "teach-dink-release",
+      "to": "unwind"
+    },
+    {
+      "bar": 55,
+      "frame": 34,
+      "from": "unwind",
+      "to": "release-flow-1"
+    },
+    {
+      "bar": 55,
+      "frame": 38,
+      "from": "release-flow-1",
+      "to": "teach-swing-prep"
+    },
+    {
+      "bar": 55,
+      "frame": 42,
+      "from": "teach-swing-prep",
+      "to": "pivot"
+    },
+    {
+      "bar": 55,
+      "frame": 45,
+      "from": "pivot",
+      "to": "teach-swing-release"
+    },
+    {
+      "bar": 55,
+      "frame": 46,
+      "from": "teach-swing-release",
+      "to": "release-flow-1"
+    },
+    {
+      "bar": 55,
+      "frame": 49,
+      "from": "release-flow-1",
+      "to": "unwind"
+    },
+    {
+      "bar": 55,
+      "frame": 50,
+      "from": "unwind",
+      "to": "teach-drive-prep"
+    },
+    {
+      "bar": 55,
+      "frame": 54,
+      "from": "teach-drive-prep",
+      "to": "drive-load"
+    },
+    {
+      "bar": 55,
+      "frame": 57,
+      "from": "drive-load",
+      "to": "teach-drive-release"
+    },
+    {
+      "bar": 57,
+      "frame": 2,
+      "from": "teach-step-prep",
+      "to": "step-plant"
+    },
+    {
+      "bar": 57,
+      "frame": 5,
+      "from": "step-plant",
+      "to": "teach-step-release"
+    },
+    {
+      "bar": 57,
+      "frame": 8,
+      "from": "teach-step-release",
+      "to": "release-flow-1"
+    },
+    {
+      "bar": 57,
+      "frame": 9,
+      "from": "release-flow-1",
+      "to": "step-release"
+    },
+    {
+      "bar": 57,
+      "frame": 12,
+      "from": "step-release",
+      "to": "teach-dink-prep"
+    },
+    {
+      "bar": 57,
+      "frame": 16,
+      "from": "teach-dink-prep",
+      "to": "dink-demo"
+    },
+    {
+      "bar": 57,
+      "frame": 19,
+      "from": "dink-demo",
+      "to": "teach-dink-release"
+    },
+    {
+      "bar": 57,
+      "frame": 23,
+      "from": "teach-dink-release",
+      "to": "unwind"
+    },
+    {
+      "bar": 57,
+      "frame": 26,
+      "from": "unwind",
+      "to": "release-flow-1"
+    },
+    {
+      "bar": 57,
+      "frame": 27,
+      "from": "release-flow-1",
+      "to": "release-flow-4"
+    },
+    {
+      "bar": 57,
+      "frame": 30,
+      "from": "release-flow-4",
+      "to": "teach-swing-prep"
+    },
+    {
+      "bar": 57,
+      "frame": 34,
+      "from": "teach-swing-prep",
+      "to": "pivot"
+    },
+    {
+      "bar": 57,
+      "frame": 37,
+      "from": "pivot",
+      "to": "teach-swing-release"
+    },
+    {
+      "bar": 57,
+      "frame": 41,
+      "from": "teach-swing-release",
+      "to": "release-flow-1"
+    },
+    {
+      "bar": 57,
+      "frame": 45,
+      "from": "release-flow-1",
+      "to": "teach-drive-prep"
+    },
+    {
+      "bar": 57,
+      "frame": 49,
+      "from": "teach-drive-prep",
+      "to": "drive-load"
+    },
+    {
+      "bar": 57,
+      "frame": 52,
+      "from": "drive-load",
+      "to": "teach-drive-release"
+    },
+    {
+      "bar": 57,
+      "frame": 55,
+      "from": "teach-drive-release",
+      "to": "listen-quiet"
+    },
+    {
+      "bar": 8,
+      "frame": 4,
+      "from": "release-flow-4",
+      "to": "listen-quiet"
+    },
+    {
+      "bar": 8,
+      "frame": 8,
+      "from": "listen-quiet",
+      "to": "listen-lower"
+    },
+    {
+      "bar": 8,
+      "frame": 13,
+      "from": "listen-lower",
+      "to": "listen-rise"
+    },
+    {
+      "bar": 8,
+      "frame": 18,
+      "from": "listen-rise",
+      "to": "listen-quiet"
+    },
+    {
+      "bar": 8,
+      "frame": 35,
+      "from": "listen-quiet",
+      "to": "listen-ear"
+    },
+    {
+      "bar": 8,
+      "frame": 47,
+      "from": "listen-ear",
+      "to": "listen-quiet"
+    },
+    {
+      "bar": 10,
+      "frame": 4,
+      "from": "release-flow-4",
+      "to": "listen-quiet"
+    },
+    {
+      "bar": 10,
+      "frame": 8,
+      "from": "listen-quiet",
+      "to": "listen-lower"
+    },
+    {
+      "bar": 10,
+      "frame": 13,
+      "from": "listen-lower",
+      "to": "listen-rise"
+    },
+    {
+      "bar": 10,
+      "frame": 18,
+      "from": "listen-rise",
+      "to": "listen-quiet"
+    },
+    {
+      "bar": 10,
+      "frame": 35,
+      "from": "listen-quiet",
+      "to": "listen-ear"
+    },
+    {
+      "bar": 10,
+      "frame": 47,
+      "from": "listen-ear",
+      "to": "listen-quiet"
+    },
+    {
+      "bar": 12,
+      "frame": 4,
+      "from": "release-flow-4",
+      "to": "listen-quiet"
+    },
+    {
+      "bar": 12,
+      "frame": 8,
+      "from": "listen-quiet",
+      "to": "listen-lower"
+    },
+    {
+      "bar": 12,
+      "frame": 13,
+      "from": "listen-lower",
+      "to": "listen-rise"
+    },
+    {
+      "bar": 12,
+      "frame": 18,
+      "from": "listen-rise",
+      "to": "listen-quiet"
+    },
+    {
+      "bar": 12,
+      "frame": 35,
+      "from": "listen-quiet",
+      "to": "listen-ear"
+    },
+    {
+      "bar": 12,
+      "frame": 47,
+      "from": "listen-ear",
+      "to": "listen-quiet"
+    },
+    {
+      "bar": 14,
+      "frame": 4,
+      "from": "release-flow-4",
+      "to": "listen-quiet"
+    },
+    {
+      "bar": 14,
+      "frame": 8,
+      "from": "listen-quiet",
+      "to": "listen-lower"
+    },
+    {
+      "bar": 14,
+      "frame": 13,
+      "from": "listen-lower",
+      "to": "listen-rise"
+    },
+    {
+      "bar": 14,
+      "frame": 18,
+      "from": "listen-rise",
+      "to": "listen-quiet"
+    },
+    {
+      "bar": 14,
+      "frame": 35,
+      "from": "listen-quiet",
+      "to": "listen-ear"
+    },
+    {
+      "bar": 14,
+      "frame": 47,
+      "from": "listen-ear",
+      "to": "listen-quiet"
+    },
+    {
+      "bar": 16,
+      "frame": 4,
+      "from": "release-flow-4",
+      "to": "listen-quiet"
+    },
+    {
+      "bar": 16,
+      "frame": 8,
+      "from": "listen-quiet",
+      "to": "listen-lower"
+    },
+    {
+      "bar": 16,
+      "frame": 13,
+      "from": "listen-lower",
+      "to": "listen-rise"
+    },
+    {
+      "bar": 16,
+      "frame": 18,
+      "from": "listen-rise",
+      "to": "listen-quiet"
+    },
+    {
+      "bar": 16,
+      "frame": 35,
+      "from": "listen-quiet",
+      "to": "listen-ear"
+    },
+    {
+      "bar": 16,
+      "frame": 47,
+      "from": "listen-ear",
+      "to": "listen-quiet"
+    },
+    {
+      "bar": 18,
+      "frame": 4,
+      "from": "release-flow-4",
+      "to": "listen-quiet"
+    },
+    {
+      "bar": 18,
+      "frame": 8,
+      "from": "listen-quiet",
+      "to": "listen-lower"
+    },
+    {
+      "bar": 18,
+      "frame": 13,
+      "from": "listen-lower",
+      "to": "listen-rise"
+    },
+    {
+      "bar": 18,
+      "frame": 18,
+      "from": "listen-rise",
+      "to": "listen-quiet"
+    },
+    {
+      "bar": 18,
+      "frame": 35,
+      "from": "listen-quiet",
+      "to": "listen-ear"
+    },
+    {
+      "bar": 18,
+      "frame": 47,
+      "from": "listen-ear",
+      "to": "listen-quiet"
+    },
+    {
+      "bar": 22,
+      "frame": 4,
+      "from": "release-flow-2",
+      "to": "release-flow-3"
+    },
+    {
+      "bar": 22,
+      "frame": 7,
+      "from": "release-flow-3",
+      "to": "release-flow-4"
+    },
+    {
+      "bar": 22,
+      "frame": 17,
+      "from": "release-flow-4",
+      "to": "listen-quiet"
+    },
+    {
+      "bar": 22,
+      "frame": 32,
+      "from": "listen-quiet",
+      "to": "listen-lower"
+    },
+    {
+      "bar": 22,
+      "frame": 38,
+      "from": "listen-lower",
+      "to": "listen-rise"
+    },
+    {
+      "bar": 22,
+      "frame": 47,
+      "from": "listen-rise",
+      "to": "listen-quiet"
+    },
+    {
+      "bar": 24,
+      "frame": 4,
+      "from": "release-flow-2",
+      "to": "release-flow-3"
+    },
+    {
+      "bar": 24,
+      "frame": 7,
+      "from": "release-flow-3",
+      "to": "release-flow-4"
+    },
+    {
+      "bar": 24,
+      "frame": 17,
+      "from": "release-flow-4",
+      "to": "listen-quiet"
+    },
+    {
+      "bar": 24,
+      "frame": 32,
+      "from": "listen-quiet",
+      "to": "listen-lower"
+    },
+    {
+      "bar": 24,
+      "frame": 38,
+      "from": "listen-lower",
+      "to": "listen-rise"
+    },
+    {
+      "bar": 24,
+      "frame": 47,
+      "from": "listen-rise",
+      "to": "listen-quiet"
+    },
+    {
+      "bar": 26,
+      "frame": 4,
+      "from": "release-flow-2",
+      "to": "release-flow-3"
+    },
+    {
+      "bar": 26,
+      "frame": 7,
+      "from": "release-flow-3",
+      "to": "release-flow-4"
+    },
+    {
+      "bar": 26,
+      "frame": 17,
+      "from": "release-flow-4",
+      "to": "listen-quiet"
+    },
+    {
+      "bar": 26,
+      "frame": 32,
+      "from": "listen-quiet",
+      "to": "listen-lower"
+    },
+    {
+      "bar": 26,
+      "frame": 38,
+      "from": "listen-lower",
+      "to": "listen-rise"
+    },
+    {
+      "bar": 26,
+      "frame": 47,
+      "from": "listen-rise",
+      "to": "listen-quiet"
+    },
+    {
+      "bar": 28,
+      "frame": 4,
+      "from": "release-flow-2",
+      "to": "release-flow-3"
+    },
+    {
+      "bar": 28,
+      "frame": 7,
+      "from": "release-flow-3",
+      "to": "release-flow-4"
+    },
+    {
+      "bar": 28,
+      "frame": 17,
+      "from": "release-flow-4",
+      "to": "listen-quiet"
+    },
+    {
+      "bar": 28,
+      "frame": 32,
+      "from": "listen-quiet",
+      "to": "listen-lower"
+    },
+    {
+      "bar": 28,
+      "frame": 38,
+      "from": "listen-lower",
+      "to": "listen-rise"
+    },
+    {
+      "bar": 28,
+      "frame": 47,
+      "from": "listen-rise",
+      "to": "listen-quiet"
+    },
+    {
+      "bar": 30,
+      "frame": 4,
+      "from": "release-flow-2",
+      "to": "release-flow-3"
+    },
+    {
+      "bar": 30,
+      "frame": 7,
+      "from": "release-flow-3",
+      "to": "release-flow-4"
+    },
+    {
+      "bar": 30,
+      "frame": 17,
+      "from": "release-flow-4",
+      "to": "listen-quiet"
+    },
+    {
+      "bar": 30,
+      "frame": 32,
+      "from": "listen-quiet",
+      "to": "listen-lower"
+    },
+    {
+      "bar": 30,
+      "frame": 38,
+      "from": "listen-lower",
+      "to": "listen-rise"
+    },
+    {
+      "bar": 30,
+      "frame": 47,
+      "from": "listen-rise",
+      "to": "listen-quiet"
+    },
+    {
+      "bar": 32,
+      "frame": 4,
+      "from": "release-flow-2",
+      "to": "release-flow-3"
+    },
+    {
+      "bar": 32,
+      "frame": 7,
+      "from": "release-flow-3",
+      "to": "release-flow-4"
+    },
+    {
+      "bar": 32,
+      "frame": 17,
+      "from": "release-flow-4",
+      "to": "listen-quiet"
+    },
+    {
+      "bar": 32,
+      "frame": 32,
+      "from": "listen-quiet",
+      "to": "listen-lower"
+    },
+    {
+      "bar": 32,
+      "frame": 38,
+      "from": "listen-lower",
+      "to": "listen-rise"
+    },
+    {
+      "bar": 32,
+      "frame": 47,
+      "from": "listen-rise",
+      "to": "listen-quiet"
+    },
+    {
+      "bar": 36,
+      "frame": 4,
+      "from": "release-flow-2",
+      "to": "listen-lower"
+    },
+    {
+      "bar": 36,
+      "frame": 8,
+      "from": "listen-lower",
+      "to": "listen-rise"
+    },
+    {
+      "bar": 36,
+      "frame": 14,
+      "from": "listen-rise",
+      "to": "listen-quiet"
+    },
+    {
+      "bar": 36,
+      "frame": 31,
+      "from": "listen-quiet",
+      "to": "listen-ear"
+    },
+    {
+      "bar": 36,
+      "frame": 41,
+      "from": "listen-ear",
+      "to": "listen-quiet"
+    },
+    {
+      "bar": 36,
+      "frame": 53,
+      "from": "listen-quiet",
+      "to": "release-flow-1"
+    },
+    {
+      "bar": 38,
+      "frame": 4,
+      "from": "release-flow-2",
+      "to": "listen-lower"
+    },
+    {
+      "bar": 38,
+      "frame": 8,
+      "from": "listen-lower",
+      "to": "listen-rise"
+    },
+    {
+      "bar": 38,
+      "frame": 14,
+      "from": "listen-rise",
+      "to": "listen-quiet"
+    },
+    {
+      "bar": 38,
+      "frame": 31,
+      "from": "listen-quiet",
+      "to": "listen-ear"
+    },
+    {
+      "bar": 38,
+      "frame": 41,
+      "from": "listen-ear",
+      "to": "listen-quiet"
+    },
+    {
+      "bar": 38,
+      "frame": 53,
+      "from": "listen-quiet",
+      "to": "release-flow-1"
+    },
+    {
+      "bar": 40,
+      "frame": 4,
+      "from": "release-flow-2",
+      "to": "listen-lower"
+    },
+    {
+      "bar": 40,
+      "frame": 8,
+      "from": "listen-lower",
+      "to": "listen-rise"
+    },
+    {
+      "bar": 40,
+      "frame": 14,
+      "from": "listen-rise",
+      "to": "listen-quiet"
+    },
+    {
+      "bar": 40,
+      "frame": 31,
+      "from": "listen-quiet",
+      "to": "listen-ear"
+    },
+    {
+      "bar": 40,
+      "frame": 41,
+      "from": "listen-ear",
+      "to": "listen-quiet"
+    },
+    {
+      "bar": 40,
+      "frame": 53,
+      "from": "listen-quiet",
+      "to": "release-flow-1"
+    },
+    {
+      "bar": 42,
+      "frame": 4,
+      "from": "release-flow-2",
+      "to": "listen-lower"
+    },
+    {
+      "bar": 42,
+      "frame": 8,
+      "from": "listen-lower",
+      "to": "listen-rise"
+    },
+    {
+      "bar": 42,
+      "frame": 14,
+      "from": "listen-rise",
+      "to": "listen-quiet"
+    },
+    {
+      "bar": 42,
+      "frame": 31,
+      "from": "listen-quiet",
+      "to": "listen-ear"
+    },
+    {
+      "bar": 42,
+      "frame": 41,
+      "from": "listen-ear",
+      "to": "listen-quiet"
+    },
+    {
+      "bar": 42,
+      "frame": 53,
+      "from": "listen-quiet",
+      "to": "release-flow-1"
+    },
+    {
+      "bar": 44,
+      "frame": 4,
+      "from": "release-flow-2",
+      "to": "listen-lower"
+    },
+    {
+      "bar": 44,
+      "frame": 8,
+      "from": "listen-lower",
+      "to": "listen-rise"
+    },
+    {
+      "bar": 44,
+      "frame": 14,
+      "from": "listen-rise",
+      "to": "listen-quiet"
+    },
+    {
+      "bar": 44,
+      "frame": 31,
+      "from": "listen-quiet",
+      "to": "listen-ear"
+    },
+    {
+      "bar": 44,
+      "frame": 41,
+      "from": "listen-ear",
+      "to": "listen-quiet"
+    },
+    {
+      "bar": 44,
+      "frame": 53,
+      "from": "listen-quiet",
+      "to": "release-flow-1"
+    },
+    {
+      "bar": 46,
+      "frame": 4,
+      "from": "release-flow-2",
+      "to": "listen-lower"
+    },
+    {
+      "bar": 46,
+      "frame": 8,
+      "from": "listen-lower",
+      "to": "listen-rise"
+    },
+    {
+      "bar": 46,
+      "frame": 14,
+      "from": "listen-rise",
+      "to": "listen-quiet"
+    },
+    {
+      "bar": 46,
+      "frame": 31,
+      "from": "listen-quiet",
+      "to": "listen-ear"
+    },
+    {
+      "bar": 46,
+      "frame": 41,
+      "from": "listen-ear",
+      "to": "listen-quiet"
+    },
+    {
+      "bar": 46,
+      "frame": 53,
+      "from": "listen-quiet",
+      "to": "release-flow-1"
+    },
+    {
+      "bar": 52,
+      "frame": 4,
+      "from": "release-flow-2",
+      "to": "listen-lower"
+    },
+    {
+      "bar": 52,
+      "frame": 8,
+      "from": "listen-lower",
+      "to": "listen-rise"
+    },
+    {
+      "bar": 52,
+      "frame": 14,
+      "from": "listen-rise",
+      "to": "listen-quiet"
+    },
+    {
+      "bar": 52,
+      "frame": 31,
+      "from": "listen-quiet",
+      "to": "listen-ear"
+    },
+    {
+      "bar": 52,
+      "frame": 41,
+      "from": "listen-ear",
+      "to": "listen-quiet"
+    },
+    {
+      "bar": 52,
+      "frame": 53,
+      "from": "listen-quiet",
+      "to": "release-flow-1"
+    },
+    {
+      "bar": 54,
+      "frame": 4,
+      "from": "release-flow-2",
+      "to": "listen-lower"
+    },
+    {
+      "bar": 54,
+      "frame": 8,
+      "from": "listen-lower",
+      "to": "listen-rise"
+    },
+    {
+      "bar": 54,
+      "frame": 14,
+      "from": "listen-rise",
+      "to": "listen-quiet"
+    },
+    {
+      "bar": 54,
+      "frame": 31,
+      "from": "listen-quiet",
+      "to": "listen-ear"
+    },
+    {
+      "bar": 54,
+      "frame": 41,
+      "from": "listen-ear",
+      "to": "listen-quiet"
+    },
+    {
+      "bar": 54,
+      "frame": 53,
+      "from": "listen-quiet",
+      "to": "release-flow-1"
+    },
+    {
+      "bar": 56,
+      "frame": 4,
+      "from": "release-flow-2",
+      "to": "listen-lower"
+    },
+    {
+      "bar": 56,
+      "frame": 8,
+      "from": "listen-lower",
+      "to": "listen-rise"
+    },
+    {
+      "bar": 56,
+      "frame": 14,
+      "from": "listen-rise",
+      "to": "listen-quiet"
+    },
+    {
+      "bar": 56,
+      "frame": 31,
+      "from": "listen-quiet",
+      "to": "listen-ear"
+    },
+    {
+      "bar": 56,
+      "frame": 41,
+      "from": "listen-ear",
+      "to": "listen-quiet"
+    },
+    {
+      "bar": 56,
+      "frame": 53,
+      "from": "listen-quiet",
+      "to": "release-flow-1"
+    },
+    {
+      "bar": 58,
+      "frame": 4,
+      "from": "release-flow-2",
+      "to": "listen-lower"
+    },
+    {
+      "bar": 58,
+      "frame": 8,
+      "from": "listen-lower",
+      "to": "listen-rise"
+    },
+    {
+      "bar": 58,
+      "frame": 14,
+      "from": "listen-rise",
+      "to": "listen-quiet"
+    },
+    {
+      "bar": 58,
+      "frame": 31,
+      "from": "listen-quiet",
+      "to": "listen-ear"
+    },
+    {
+      "bar": 58,
+      "frame": 41,
+      "from": "listen-ear",
+      "to": "listen-quiet"
+    },
+    {
+      "bar": 58,
+      "frame": 53,
+      "from": "listen-quiet",
+      "to": "release-flow-1"
+    }
+  ],
+  "bridge": {
+    "time": [
+      115,
+      125
+    ],
+    "reference": "/Users/Matt/Desktop/02-GAME-DEVELOPMENT/02A-RIFFALO/06-Stage Handoffs/Current/Stage 01/Coach Dill Bridge v1/reference/Dill One Catch Bridge.mp4",
+    "method": "reuse approved bridge video; stage vocal schedule remains authority"
+  }
+}

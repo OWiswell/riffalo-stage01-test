@@ -1,0 +1,1076 @@
+{
+  "three-count": {
+    "file": "three-count.png",
+    "anchor": 623,
+    "sole": 1267,
+    "standingHeight": 1228,
+    "sheet": "Second Half Generation.png",
+    "mouth": [
+      805,
+      545,
+      57,
+      20
+    ]
+  },
+  "three-chop": {
+    "file": "three-chop.png",
+    "anchor": 624,
+    "sole": 1256,
+    "standingHeight": 1252,
+    "sheet": "Second Half Generation.png",
+    "mouth": [
+      862,
+      594,
+      50,
+      16
+    ]
+  },
+  "four-dial": {
+    "file": "four-dial.png",
+    "anchor": 660,
+    "sole": 1267,
+    "standingHeight": 1265,
+    "sheet": "Second Half Generation.png",
+    "mouth": [
+      683,
+      442,
+      55,
+      20
+    ]
+  },
+  "four-cut": {
+    "file": "four-cut.png",
+    "anchor": 640,
+    "sole": 1267,
+    "standingHeight": 1380,
+    "sheet": "Second Half Generation.png",
+    "mouth": [
+      683,
+      541,
+      54,
+      19
+    ]
+  },
+  "conduct-ready": {
+    "file": "conduct-ready.png",
+    "anchor": 655,
+    "sole": 1273,
+    "standingHeight": 1267,
+    "sheet": "Second Half Generation.png",
+    "mouth": [
+      762,
+      384,
+      52,
+      19
+    ]
+  },
+  "conduct-sweep": {
+    "file": "conduct-sweep.png",
+    "anchor": 640,
+    "sole": 1268,
+    "standingHeight": 1278,
+    "sheet": "Second Half Generation.png",
+    "mouth": [
+      742,
+      563,
+      50,
+      23
+    ]
+  },
+  "outro-mic": {
+    "file": "outro-mic.png",
+    "anchor": 628,
+    "sole": 1279,
+    "standingHeight": 1271,
+    "sheet": "Second Half Generation.png"
+  },
+  "outro-bow": {
+    "file": "outro-bow.png",
+    "anchor": 667,
+    "sole": 1273,
+    "standingHeight": 1329,
+    "sheet": "Second Half Generation.png",
+    "mouth": [
+      674,
+      530,
+      51,
+      17
+    ]
+  },
+  "whistle-set": {
+    "file": "whistle-set.png",
+    "anchor": 617,
+    "sole": 1387,
+    "standingHeight": 1376,
+    "sheet": "First Half Generation.png",
+    "mouth": [
+      696,
+      536,
+      58,
+      20
+    ]
+  },
+  "whistle-retch": {
+    "file": "whistle-retch.png",
+    "anchor": 554,
+    "sole": 1364,
+    "standingHeight": 1328,
+    "sheet": "First Half Generation.png",
+    "mouth": [
+      526,
+      469,
+      47,
+      17
+    ]
+  },
+  "line-point": {
+    "file": "line-point.png",
+    "anchor": 439,
+    "sole": 1364,
+    "standingHeight": 1322,
+    "sheet": "First Half Generation.png",
+    "mouth": [
+      654,
+      654,
+      43,
+      23
+    ]
+  },
+  "line-palm": {
+    "file": "line-palm.png",
+    "anchor": 526,
+    "sole": 1378,
+    "standingHeight": 1345,
+    "sheet": "First Half Generation.png",
+    "mouth": [
+      514,
+      474,
+      48,
+      15
+    ]
+  },
+  "teach-finger": {
+    "file": "teach-finger.png",
+    "anchor": 608,
+    "sole": 1511,
+    "standingHeight": 1472,
+    "sheet": "First Half Generation.png",
+    "mouth": [
+      612,
+      486,
+      52,
+      16
+    ]
+  },
+  "teach-soft": {
+    "file": "teach-soft.png",
+    "anchor": 476,
+    "sole": 1469,
+    "standingHeight": 1420,
+    "sheet": "First Half Generation.png",
+    "mouth": [
+      558,
+      523,
+      54,
+      19
+    ]
+  },
+  "pair-push": {
+    "file": "pair-push.png",
+    "anchor": 497,
+    "sole": 1483,
+    "standingHeight": 1501,
+    "sheet": "First Half Generation.png",
+    "mouth": [
+      589,
+      652,
+      45,
+      16
+    ],
+    "hand": [
+      944,
+      962
+    ]
+  },
+  "pair-catch": {
+    "file": "pair-catch.png",
+    "anchor": 527,
+    "sole": 1506,
+    "standingHeight": 1461,
+    "sheet": "First Half Generation.png",
+    "mouth": [
+      564,
+      486,
+      54,
+      20
+    ],
+    "hand": [
+      955,
+      681
+    ]
+  },
+  "whistle-between": {
+    "file": "whistle-between.png",
+    "anchor": 697,
+    "sole": 1267,
+    "standingHeight": 1237,
+    "sheet": "Rap Through Generation.png",
+    "mouth": [
+      750,
+      428,
+      43,
+      14
+    ]
+  },
+  "line-between": {
+    "file": "line-between.png",
+    "anchor": 595,
+    "sole": 1261,
+    "standingHeight": 1240,
+    "sheet": "Rap Through Generation.png",
+    "mouth": [
+      717,
+      519,
+      43,
+      14
+    ]
+  },
+  "teach-between": {
+    "file": "teach-between.png",
+    "anchor": 623,
+    "sole": 1256,
+    "standingHeight": 1217,
+    "sheet": "Rap Through Generation.png",
+    "mouth": [
+      683,
+      441,
+      44,
+      15
+    ]
+  },
+  "bounce-between": {
+    "file": "bounce-between.png",
+    "anchor": 624,
+    "sole": 1267,
+    "standingHeight": 1268,
+    "sheet": "Rap Through Generation.png",
+    "mouth": [
+      677,
+      498,
+      45,
+      14
+    ]
+  },
+  "count-between": {
+    "file": "count-between.png",
+    "anchor": 692,
+    "sole": 1263,
+    "standingHeight": 1230,
+    "sheet": "Rap Through Generation.png",
+    "mouth": [
+      697,
+      433,
+      45,
+      14
+    ]
+  },
+  "dial-between": {
+    "file": "dial-between.png",
+    "anchor": 637,
+    "sole": 1263,
+    "standingHeight": 1246,
+    "sheet": "Rap Through Generation.png",
+    "mouth": [
+      669,
+      442,
+      43,
+      14
+    ]
+  },
+  "conduct-between": {
+    "file": "conduct-between.png",
+    "anchor": 644,
+    "sole": 1273,
+    "standingHeight": 1300,
+    "sheet": "Rap Through Generation.png",
+    "mouth": [
+      622,
+      462,
+      45,
+      17
+    ]
+  },
+  "outro-clear": {
+    "file": "outro-clear.png",
+    "anchor": 576,
+    "sole": 1268,
+    "standingHeight": 1233,
+    "sheet": "Rap Through Generation.png",
+    "mouth": [
+      649,
+      478,
+      47,
+      18
+    ]
+  },
+  "intro-coil": {
+    "file": "intro-coil.png",
+    "anchor": 664,
+    "sole": 1373,
+    "standingHeight": 1355,
+    "sheet": "Motion Generation.png",
+    "mouth": [
+      730,
+      480,
+      43,
+      14
+    ]
+  },
+  "intro-lift": {
+    "file": "intro-lift.png",
+    "anchor": 594,
+    "sole": 1373,
+    "standingHeight": 1347,
+    "sheet": "Motion Generation.png",
+    "mouth": [
+      640,
+      464,
+      42,
+      15
+    ]
+  },
+  "intro-plant": {
+    "file": "intro-plant.png",
+    "anchor": 576,
+    "sole": 1364,
+    "standingHeight": 1301,
+    "sheet": "Motion Generation.png",
+    "mouth": [
+      611,
+      466,
+      43,
+      14
+    ]
+  },
+  "intro-settle": {
+    "file": "intro-settle.png",
+    "anchor": 525,
+    "sole": 1373,
+    "standingHeight": 1365,
+    "sheet": "Motion Generation.png",
+    "mouth": [
+      662,
+      546,
+      44,
+      15
+    ]
+  },
+  "listen-lower": {
+    "file": "listen-lower.png",
+    "anchor": 631,
+    "sole": 1358,
+    "standingHeight": 1329,
+    "sheet": "Motion Generation.png",
+    "mouth": [
+      734,
+      554,
+      44,
+      15
+    ]
+  },
+  "listen-rise": {
+    "file": "listen-rise.png",
+    "anchor": 581,
+    "sole": 1372,
+    "standingHeight": 1337,
+    "sheet": "Motion Generation.png",
+    "mouth": [
+      689,
+      464,
+      42,
+      16
+    ]
+  },
+  "listen-ear": {
+    "file": "listen-ear.png",
+    "anchor": 571,
+    "sole": 1376,
+    "standingHeight": 1326,
+    "sheet": "Motion Generation.png",
+    "mouth": [
+      657,
+      451,
+      42,
+      16
+    ]
+  },
+  "listen-quiet": {
+    "file": "listen-quiet.png",
+    "anchor": 576,
+    "sole": 1376,
+    "standingHeight": 1340,
+    "sheet": "Motion Generation.png",
+    "mouth": [
+      606,
+      456,
+      62,
+      23
+    ]
+  },
+  "settle-whistle": {
+    "file": "settle-whistle.png",
+    "anchor": 613,
+    "sole": 1359,
+    "standingHeight": 1318,
+    "sheet": "Handoff Generation.png",
+    "mouth": [
+      686,
+      530,
+      43,
+      15
+    ]
+  },
+  "settle-weight": {
+    "file": "settle-weight.png",
+    "anchor": 548,
+    "sole": 1355,
+    "standingHeight": 1306,
+    "sheet": "Handoff Generation.png",
+    "mouth": [
+      626,
+      514,
+      44,
+      15
+    ]
+  },
+  "lesson-rise": {
+    "file": "lesson-rise.png",
+    "anchor": 562,
+    "sole": 1350,
+    "standingHeight": 1301,
+    "sheet": "Handoff Generation.png",
+    "mouth": [
+      618,
+      478,
+      44,
+      14
+    ]
+  },
+  "lesson-unfold": {
+    "file": "lesson-unfold.png",
+    "anchor": 530,
+    "sole": 1350,
+    "standingHeight": 1287,
+    "sheet": "Handoff Generation.png",
+    "mouth": [
+      567,
+      468,
+      44,
+      14
+    ]
+  },
+  "combo-fold": {
+    "file": "combo-fold.png",
+    "anchor": 552,
+    "sole": 1290,
+    "standingHeight": 1297,
+    "sheet": "Combo Hand Correction Source.png",
+    "mouth": [
+      646,
+      506,
+      42,
+      18
+    ]
+  },
+  "combo-release": {
+    "file": "combo-release.png",
+    "anchor": 604,
+    "sole": 1362,
+    "standingHeight": 1352,
+    "sheet": "Handoff Generation.png",
+    "mouth": [
+      661,
+      494,
+      45,
+      15
+    ]
+  },
+  "bow-down": {
+    "file": "bow-down.png",
+    "anchor": 562,
+    "sole": 1367,
+    "standingHeight": 1357,
+    "sheet": "Handoff Generation.png",
+    "mouth": [
+      604,
+      534,
+      42,
+      16
+    ]
+  },
+  "bow-up": {
+    "file": "bow-up.png",
+    "anchor": 558,
+    "sole": 1362,
+    "standingHeight": 1319,
+    "sheet": "Handoff Generation.png",
+    "mouth": [
+      589,
+      488,
+      45,
+      15
+    ]
+  },
+  "count-ready": {
+    "file": "count-ready.png",
+    "anchor": 668,
+    "sole": 1369,
+    "standingHeight": 1383,
+    "sheet": "Count Generation.png",
+    "mouth": [
+      684,
+      518,
+      47,
+      15
+    ]
+  },
+  "count-load": {
+    "file": "count-load.png",
+    "anchor": 562,
+    "sole": 1369,
+    "standingHeight": 1377,
+    "sheet": "Count Generation.png",
+    "mouth": [
+      664,
+      506,
+      46,
+      17
+    ]
+  },
+  "count-closed": {
+    "file": "count-closed.png",
+    "anchor": 562,
+    "sole": 1369,
+    "standingHeight": 1401,
+    "sheet": "Count Generation.png",
+    "mouth": [
+      621,
+      504,
+      48,
+      16
+    ]
+  },
+  "count-reveal": {
+    "file": "count-reveal.png",
+    "anchor": 525,
+    "sole": 1373,
+    "standingHeight": 1405,
+    "sheet": "Count Generation.png",
+    "mouth": [
+      562,
+      508,
+      47,
+      15
+    ]
+  },
+  "count-hold": {
+    "file": "count-hold.png",
+    "anchor": 636,
+    "sole": 1376,
+    "standingHeight": 1409,
+    "sheet": "Count Generation.png",
+    "mouth": [
+      677,
+      514,
+      47,
+      15
+    ]
+  },
+  "count-fold-closed": {
+    "file": "count-fold-closed.png",
+    "anchor": 576,
+    "sole": 1376,
+    "standingHeight": 1405,
+    "sheet": "Count Generation.png",
+    "mouth": [
+      657,
+      520,
+      45,
+      14
+    ]
+  },
+  "count-chop-finish": {
+    "file": "count-chop-finish.png",
+    "anchor": 609,
+    "sole": 1381,
+    "standingHeight": 1400,
+    "sheet": "Count Generation.png",
+    "mouth": [
+      644,
+      550,
+      46,
+      16
+    ]
+  },
+  "count-settle": {
+    "file": "count-settle.png",
+    "anchor": 571,
+    "sole": 1381,
+    "standingHeight": 1376,
+    "sheet": "Count Generation.png",
+    "mouth": [
+      572,
+      496,
+      47,
+      14
+    ]
+  },
+  "intro-flow-1": {
+    "file": "intro-flow-1.png",
+    "anchor": 608,
+    "sole": 1373,
+    "standingHeight": 1328,
+    "sheet": "Intro Flow Generation.png",
+    "mouth": [
+      609,
+      464,
+      47,
+      13
+    ]
+  },
+  "intro-flow-2": {
+    "file": "intro-flow-2.png",
+    "anchor": 576,
+    "sole": 1373,
+    "standingHeight": 1338,
+    "sheet": "Intro Flow Generation.png",
+    "mouth": [
+      652,
+      518,
+      45,
+      13
+    ]
+  },
+  "intro-flow-3": {
+    "file": "intro-flow-3.png",
+    "anchor": 590,
+    "sole": 1373,
+    "standingHeight": 1344,
+    "sheet": "Intro Flow Generation.png",
+    "mouth": [
+      664,
+      501,
+      39,
+      12
+    ]
+  },
+  "intro-flow-4": {
+    "file": "intro-flow-4.png",
+    "anchor": 590,
+    "sole": 1369,
+    "standingHeight": 1322,
+    "sheet": "Intro Flow Generation.png",
+    "mouth": [
+      595,
+      453,
+      40,
+      13
+    ]
+  },
+  "intro-flow-5": {
+    "file": "intro-flow-5.png",
+    "anchor": 581,
+    "sole": 1372,
+    "standingHeight": 1330,
+    "sheet": "Intro Flow Generation.png",
+    "mouth": [
+      597,
+      444,
+      38,
+      12
+    ]
+  },
+  "intro-flow-6": {
+    "file": "intro-flow-6.png",
+    "anchor": 594,
+    "sole": 1367,
+    "standingHeight": 1343,
+    "sheet": "Intro Flow Generation.png",
+    "mouth": [
+      584,
+      458,
+      40,
+      13
+    ]
+  },
+  "intro-flow-7": {
+    "file": "intro-flow-7.png",
+    "anchor": 613,
+    "sole": 1372,
+    "standingHeight": 1342,
+    "sheet": "Intro Flow Generation.png",
+    "mouth": [
+      606,
+      450,
+      37,
+      13
+    ]
+  },
+  "intro-flow-8": {
+    "file": "intro-flow-8.png",
+    "anchor": 590,
+    "sole": 1372,
+    "standingHeight": 1330,
+    "sheet": "Intro Flow Generation.png",
+    "mouth": [
+      580,
+      452,
+      41,
+      12
+    ]
+  },
+  "ball-flow-1": {
+    "file": "ball-flow-1.png",
+    "anchor": 650,
+    "sole": 1405,
+    "standingHeight": 1342,
+    "sheet": "Bounce Flow Generation.png",
+    "mouth": [
+      662,
+      496,
+      43,
+      14
+    ],
+    "hand": [
+      977,
+      770
+    ]
+  },
+  "ball-flow-2": {
+    "file": "ball-flow-2.png",
+    "anchor": 576,
+    "sole": 1415,
+    "standingHeight": 1347,
+    "sheet": "Bounce Flow Generation.png",
+    "mouth": [
+      643,
+      518,
+      41,
+      15
+    ],
+    "hand": [
+      917,
+      733
+    ]
+  },
+  "ball-flow-3": {
+    "file": "ball-flow-3.png",
+    "anchor": 507,
+    "sole": 1405,
+    "standingHeight": 1349,
+    "sheet": "Bounce Flow Generation.png",
+    "mouth": [
+      611,
+      560,
+      43,
+      16
+    ],
+    "hand": [
+      862,
+      940
+    ]
+  },
+  "ball-flow-4": {
+    "file": "ball-flow-4.png",
+    "anchor": 501,
+    "sole": 1405,
+    "standingHeight": 1338,
+    "sheet": "Bounce Flow Generation.png",
+    "mouth": [
+      625,
+      580,
+      42,
+      17
+    ],
+    "hand": [
+      851,
+      1092
+    ]
+  },
+  "ball-flow-5": {
+    "file": "ball-flow-5.png",
+    "anchor": 613,
+    "sole": 1404,
+    "standingHeight": 1399,
+    "sheet": "Bounce Flow Generation.png",
+    "mouth": [
+      688,
+      509,
+      42,
+      16
+    ],
+    "hand": [
+      963,
+      768
+    ]
+  },
+  "ball-flow-6": {
+    "file": "ball-flow-6.png",
+    "anchor": 585,
+    "sole": 1399,
+    "standingHeight": 1330,
+    "sheet": "Bounce Flow Generation.png",
+    "mouth": [
+      636,
+      499,
+      42,
+      14
+    ],
+    "hand": [
+      908,
+      786
+    ]
+  },
+  "ball-flow-7": {
+    "file": "ball-flow-7.png",
+    "anchor": 502,
+    "sole": 1409,
+    "standingHeight": 1400,
+    "sheet": "Bounce Flow Generation.png",
+    "mouth": [
+      588,
+      533,
+      42,
+      15
+    ],
+    "hand": [
+      829,
+      773
+    ]
+  },
+  "ball-flow-8": {
+    "file": "ball-flow-8.png",
+    "anchor": 581,
+    "sole": 1399,
+    "standingHeight": 1324,
+    "sheet": "Bounce Flow Generation.png",
+    "mouth": [
+      531,
+      500,
+      43,
+      15
+    ],
+    "hand": [
+      760,
+      773
+    ]
+  },
+  "release-flow-1": {
+    "file": "release-flow-1.png",
+    "anchor": 673,
+    "sole": 1355,
+    "standingHeight": 1296,
+    "sheet": "Release Flow Generation.png",
+    "mouth": [
+      764,
+      627,
+      45,
+      16
+    ]
+  },
+  "release-flow-2": {
+    "file": "release-flow-2.png",
+    "anchor": 553,
+    "sole": 1359,
+    "standingHeight": 1365,
+    "sheet": "Release Flow Generation.png",
+    "mouth": [
+      689,
+      532,
+      45,
+      14
+    ]
+  },
+  "release-flow-3": {
+    "file": "release-flow-3.png",
+    "anchor": 548,
+    "sole": 1355,
+    "standingHeight": 1296,
+    "sheet": "Release Flow Generation.png",
+    "mouth": [
+      600,
+      472,
+      44,
+      14
+    ]
+  },
+  "release-flow-4": {
+    "file": "release-flow-4.png",
+    "anchor": 553,
+    "sole": 1355,
+    "standingHeight": 1295,
+    "sheet": "Release Flow Generation.png",
+    "mouth": [
+      550,
+      464,
+      44,
+      15
+    ]
+  },
+  "release-flow-5": {
+    "file": "release-flow-5.png",
+    "anchor": 627,
+    "sole": 1372,
+    "standingHeight": 1345,
+    "sheet": "Release Flow Generation.png",
+    "mouth": [
+      636,
+      448,
+      46,
+      14
+    ]
+  },
+  "release-flow-6": {
+    "file": "release-flow-6.png",
+    "anchor": 590,
+    "sole": 1376,
+    "standingHeight": 1358,
+    "sheet": "Release Flow Generation.png",
+    "mouth": [
+      607,
+      466,
+      46,
+      15
+    ]
+  },
+  "release-flow-7": {
+    "file": "release-flow-7.png",
+    "anchor": 516,
+    "sole": 1367,
+    "standingHeight": 1344,
+    "sheet": "Release Flow Generation.png",
+    "mouth": [
+      582,
+      562,
+      45,
+      16
+    ]
+  },
+  "release-flow-8": {
+    "file": "release-flow-8.png",
+    "anchor": 562,
+    "sole": 1376,
+    "standingHeight": 1349,
+    "sheet": "Release Flow Generation.png",
+    "mouth": [
+      544,
+      452,
+      48,
+      15
+    ]
+  },
+  "teach-step-prep": {
+    "file": "teach-step-prep.png",
+    "anchor": 671,
+    "sole": 1272,
+    "standingHeight": 1312,
+    "sheet": "Teach Flow Generation.png",
+    "mouth": [
+      774,
+      439,
+      41,
+      16
+    ]
+  },
+  "teach-step-release": {
+    "file": "teach-step-release.png",
+    "anchor": 653,
+    "sole": 1272,
+    "standingHeight": 1261,
+    "sheet": "Teach Flow Generation.png",
+    "mouth": [
+      762,
+      405,
+      40,
+      14
+    ]
+  },
+  "teach-dink-prep": {
+    "file": "teach-dink-prep.png",
+    "anchor": 665,
+    "sole": 1272,
+    "standingHeight": 1290,
+    "sheet": "Teach Flow Generation.png",
+    "mouth": [
+      780,
+      464,
+      41,
+      15
+    ]
+  },
+  "teach-dink-release": {
+    "file": "teach-dink-release.png",
+    "anchor": 709,
+    "sole": 1267,
+    "standingHeight": 1256,
+    "sheet": "Teach Flow Generation.png",
+    "mouth": [
+      745,
+      413,
+      41,
+      14
+    ]
+  },
+  "teach-swing-prep": {
+    "file": "teach-swing-prep.png",
+    "anchor": 655,
+    "sole": 1279,
+    "standingHeight": 1253,
+    "sheet": "Teach Flow Generation.png",
+    "mouth": [
+      778,
+      439,
+      40,
+      15
+    ]
+  },
+  "teach-swing-release": {
+    "file": "teach-swing-release.png",
+    "anchor": 637,
+    "sole": 1279,
+    "standingHeight": 1268,
+    "sheet": "Teach Flow Generation.png",
+    "mouth": [
+      726,
+      403,
+      39,
+      14
+    ]
+  },
+  "teach-drive-prep": {
+    "file": "teach-drive-prep.png",
+    "anchor": 639,
+    "sole": 1279,
+    "standingHeight": 1259,
+    "sheet": "Teach Flow Generation.png",
+    "mouth": [
+      861,
+      498,
+      41,
+      14
+    ]
+  },
+  "teach-drive-release": {
+    "file": "teach-drive-release.png",
+    "anchor": 629,
+    "sole": 1279,
+    "standingHeight": 1275,
+    "sheet": "Teach Flow Generation.png",
+    "mouth": [
+      826,
+      487,
+      41,
+      15
+    ]
+  }
+}

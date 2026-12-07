@@ -1,0 +1,33 @@
+{
+  "status": "review",
+  "clock": "continuousSongBeat",
+  "preLandingMs": 55,
+  "tracks": {
+    "groove": {
+      "default": {
+        "beatsPerCycle": 1,
+        "exposures": [
+          {"pose": "compress", "untilMs": 80},
+          {"pose": "rebound", "untilMs": 180},
+          {"pose": "tall", "untilMs": 310}
+        ],
+        "hold": "listen"
+      },
+      "halfTime": {
+        "beatsPerCycle": 2,
+        "exposures": [
+          {"pose": "land", "untilMs": 76},
+          {"pose": "rebound", "untilMs": 177}
+        ],
+        "hold": "listen"
+      }
+    },
+    "speech": {"clock": "acceptedVocalPlayback"},
+    "gesture": {"clock": "acceptedVocalPlayback", "return": "currentSongBeat"}
+  },
+  "stageRecommendations": {
+    "01": "default", "02": "default", "03": "default",
+    "04": "default with half-time as a section-level option",
+    "05": "default, continuous beat through tempo-map boundary", "06": "default"
+  }
+}

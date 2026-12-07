@@ -1,0 +1,113 @@
+{
+  "version": 2,
+  "clock": "continuousSongBeat",
+  "loopBeats": 16,
+  "bpm": 96,
+  "threeQuarterSupport": 680,
+  "labels": {
+    "front": "Front",
+    "quarter": "Front turn breakdown",
+    "threeQuarter": "Three-quarter",
+    "nearSide": "Side turn breakdown",
+    "side": "Side"
+  },
+  "exposures": [
+    {
+      "pose": "front",
+      "until": 1.87
+    },
+    {
+      "pose": "quarter",
+      "until": 2.17
+    },
+    {
+      "pose": "threeQuarter",
+      "until": 5.83
+    },
+    {
+      "pose": "nearSide",
+      "until": 6.2
+    },
+    {
+      "pose": "side",
+      "until": 9.88
+    },
+    {
+      "pose": "nearSide",
+      "until": 10.16
+    },
+    {
+      "pose": "threeQuarter",
+      "until": 13.83
+    },
+    {
+      "pose": "quarter",
+      "until": 14.21
+    },
+    {
+      "pose": "front",
+      "until": 16
+    }
+  ],
+  "poses": {
+    "front": {
+      "file": "front.png",
+      "size": [
+        1145,
+        1374
+      ],
+      "top": 30,
+      "sole": 1309,
+      "feet": [
+        430.5,
+        715.0
+      ],
+      "support": 665,
+      "sha256": "57287cb69be4eda0ec8dbfefdbe3cc58060255cdb4e2a71747b4c158b5b84893"
+    },
+    "quarter": {
+      "file": "quarter.png",
+      "size": [
+        1145,
+        1374
+      ],
+      "top": 30,
+      "sole": 1311,
+      "feet": [
+        439.5,
+        706.5
+      ],
+      "support": 666,
+      "sha256": "85ec669d3c5461fcb0361bb113d108fa5591d801a36ec64777cee4005420f103"
+    },
+    "nearSide": {
+      "file": "nearSide.png",
+      "size": [
+        1144,
+        1375
+      ],
+      "top": 46,
+      "sole": 1266,
+      "feet": [
+        539.5
+      ],
+      "support": 545,
+      "sha256": "aba1858d8c45f9c4ea7be84c9fd7128d527e6df54efb3b218dfc30ac9b21f28b"
+    },
+    "side": {
+      "file": "side.png",
+      "size": [
+        1145,
+        1374
+      ],
+      "top": 42,
+      "sole": 1278,
+      "feet": [
+        539.5
+      ],
+      "support": 609,
+      "sha256": "f60b5785d130737d9e2600e2ec89ceffcd37b7f73b66b2009232675731253d1c"
+    }
+  },
+  "transitionPhase": "enter before the downbeat, finish in rebound; preserve current groove phase"
+}

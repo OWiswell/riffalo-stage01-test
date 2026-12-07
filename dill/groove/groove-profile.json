@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "status": "review",
+  "clock": "continuousSongBeat",
+  "referenceBpm": 96,
+  "beatsPerCycle": 1,
+  "optionalHalfTimeBeatsPerCycle": 2,
+  "exposures": [
+    {
+      "pose": "down",
+      "until": 0.13333333333333333
+    },
+    {
+      "pose": "rebound",
+      "until": 0.3333333333333333
+    },
+    {
+      "pose": "listen",
+      "until": 0.8
+    },
+    {
+      "pose": "gather",
+      "until": 1
+    }
+  ],
+  "poses": {
+    "listen": {
+      "source": "art/listen.png",
+      "canvas": [
+        1145,
+        1374
+      ],
+      "top": 52,
+      "sole": 1270,
+      "feet": [
+        412.0,
+        750.0
+      ],
+      "drop": 0,
+      "sha256": "951a2c9e658ec19f20145319270532cf7934bfe635ad4f8b40b84890c8111be3"
+    },
+    "gather": {
+      "source": "art/gather.png",
+      "canvas": [
+        1083,
+        1453
+      ],
+      "top": 62,
+      "sole": 1316,
+      "feet": [
+        377.0,
+        719.5
+      ],
+      "drop": 21,
+      "sha256": "507b010858f3b0a8b562969723c03d39876f3359e842b67b93bbeda430c80549"
+    },
+    "down": {
+      "source": "art/down.png",
+      "canvas": [
+        1083,
+        1453
+      ],
+      "top": 103,
+      "sole": 1305,
+      "feet": [
+        384.0,
+        717.0
+      ],
+      "drop": 42,
+      "sha256": "3d227fb5ea1ec6c0c17a93d63087da805872fd843a232811c4791730e3c512bb"
+    },
+    "rebound": {
+      "source": "art/rebound.png",
+      "canvas": [
+        1083,
+        1453
+      ],
+      "top": 56,
+      "sole": 1339,
+      "feet": [
+        390.5,
+        741.0
+      ],
+      "drop": 12,
+      "sha256": "86231c231fa10fad7bcb84edff239616cfa08af65b4861890e7213a3a9a8b068"
+    }
+  }
+}

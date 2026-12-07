@@ -19,6 +19,8 @@
   --gold: #ffd21f;
   --pink: #e94d88;
   --teal: #34c6c8;
+  --violet: #7b42bc;
+  --sky: #398dc9;
 }
 
 html, body {
@@ -30,11 +32,17 @@ html, body {
   background: var(--teal);
   font-family: var(--font-ui);
   color: var(--ink);
+  overscroll-behavior: none;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
 }
 #stage-wrap {
   position: relative;
   width: 100vw;
   height: 100vh;
+  height: 100dvh;
+  touch-action: none;
 }
 #webgl {
   display: block;
@@ -48,7 +56,12 @@ html, body {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  padding: 12px 18px 16px;
+  padding:
+    max(12px, env(safe-area-inset-top))
+    max(18px, env(safe-area-inset-right))
+    max(16px, env(safe-area-inset-bottom))
+    max(18px, env(safe-area-inset-left));
+  gap: 8px;
 }
 
 /* Unified Stage 01 Key Art UI: Cream, Plum Ink, Marigold, Magenta & Violet */
@@ -92,7 +105,7 @@ body.solo-bar:not(.in-overlay) #top-bar {
   transform: rotate(-1.5deg);
   transition: background-color 0.28s ease, color 0.28s ease, transform 0.28s cubic-bezier(0.34, 1.56, 0.64, 1);
 }
-#turn-badge.coach { background: #7b42bc; color: var(--cream); transform: rotate(-1.2deg); }
+#turn-badge.coach { background: var(--violet); color: var(--cream); transform: rotate(-1.2deg); }
 #turn-badge.player { background: var(--gold); color: var(--ink); transform: rotate(1.2deg) scale(1.03); }
 
 #beat-bar {
@@ -108,7 +121,7 @@ body.solo-bar:not(.in-overlay) #top-bar {
   display: flex;
   gap: 6px;
   pointer-events: auto;
-  opacity: 0.42;
+  opacity: 0.55;
   transition: opacity 0.25s ease, transform 0.35s ease;
 }
 #mini-actions:hover,
@@ -140,6 +153,7 @@ body.in-overlay #mini-actions {
     -2.5px 2.5px 0 var(--ink),
     2.5px 2.5px 0 var(--ink);
   min-height: 46px;
+  text-align: center;
   opacity: 0;
   transform: translateY(6px) scale(0.86) rotate(-1.5deg);
   transition: opacity 0.28s ease, transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
@@ -254,6 +268,65 @@ body.in-overlay #bottom-hud {
 .rank-step.active[data-rank="BAD"]  { background: #ff7b1c; color: var(--cream); }
 .rank-step.active[data-rank="AWFUL"]{ background: var(--pink); color: var(--cream); }
 
+/* Option 1 Comic Zine Touch Deck (Mobile & Tablet/Foldable) */
+#touch-deck {
+  display: none;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 12px;
+  pointer-events: none;
+  padding-top: 4px;
+}
+.touch-cluster {
+  display: flex;
+  gap: 10px;
+  pointer-events: auto;
+}
+.touch-pad {
+  width: 78px;
+  height: 78px;
+  border-radius: 20px;
+  border: 3.5px solid var(--ink);
+  box-shadow: 0 6px 0 var(--ink);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  padding: 4px;
+  color: var(--cream);
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  transition: transform 0.08s ease, box-shadow 0.08s ease;
+}
+.touch-pad .pad-arrow {
+  font-family: var(--font-display);
+  font-size: 28px;
+  line-height: 1;
+  text-shadow: 0 2px 0 rgba(59, 28, 82, 0.55);
+}
+.touch-pad .pad-name {
+  font-family: var(--font-display);
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  line-height: 1;
+}
+.pad-square { background: var(--violet); transform: rotate(-2deg); }
+.pad-cross  { background: var(--sky); transform: rotate(1.5deg); }
+.pad-triangle { background: #2ea89c; transform: rotate(-1.5deg); }
+.pad-circle { background: var(--pink); transform: rotate(2deg); }
+
+.touch-pad.pressed,
+.touch-pad:active {
+  transform: translateY(4px) scale(0.96);
+  box-shadow: 0 2px 0 var(--ink);
+}
+
+body.in-overlay #touch-deck,
+body[data-opening="on"] #touch-deck {
+  display: none !important;
+}
+
 button {
   font-family: var(--font-ui);
   font-weight: 700;
@@ -287,6 +360,7 @@ button.primary {
   align-items: center;
   justify-content: center;
   z-index: 10;
+  padding: max(12px, env(safe-area-inset-top)) 12px max(12px, env(safe-area-inset-bottom));
   opacity: 1;
   visibility: visible;
   transition: opacity 0.38s ease, visibility 0.38s ease;
@@ -298,12 +372,14 @@ button.primary {
 }
 #overlay-card {
   max-width: 490px;
-  width: 92%;
+  width: 94%;
+  max-height: 90dvh;
+  overflow-y: auto;
   background: var(--cream);
   color: var(--ink);
   border: 5px solid var(--ink);
   border-radius: 24px;
-  padding: 26px 28px;
+  padding: 24px 24px;
   box-shadow: 0 10px 0 var(--ink);
   text-align: center;
   transform: scale(1) rotate(-0.6deg);
@@ -338,7 +414,7 @@ button.primary {
     -2px 2px 0 var(--ink),
     2px 2px 0 var(--ink);
 }
-.subtitle { margin: 0 0 10px; font-weight: 700; font-size: 16px; color: #7b42bc; }
+.subtitle { margin: 0 0 10px; font-weight: 700; font-size: 16px; color: var(--violet); }
 .desc { margin: 0 0 14px; line-height: 1.45; font-weight: 600; font-size: 15px; }
 .keys-grid {
   display: grid;
@@ -366,3 +442,112 @@ button.primary {
 }
 body[data-opening="on"] #top-bar, body[data-opening="on"] #bottom-hud { visibility: hidden; }
 body[data-opening="on"] #mini-actions { margin-left: auto; }
+
+/* Show Touch Deck automatically on touch devices & narrow screens */
+@media (hover: none), (pointer: coarse), (max-width: 960px) {
+  #touch-deck {
+    display: flex;
+  }
+  #hud {
+    padding:
+      max(8px, env(safe-area-inset-top))
+      max(10px, env(safe-area-inset-right))
+      max(10px, env(safe-area-inset-bottom))
+      max(10px, env(safe-area-inset-left));
+  }
+  #top-row {
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  #top-bar {
+    padding: 4px 8px;
+    border-radius: 16px;
+  }
+  #turn-badge {
+    min-width: 76px;
+    font-size: 13px;
+    padding: 6px 8px 4px;
+  }
+  #beat-bar {
+    height: 56px;
+  }
+  #mini-actions {
+    width: 100%;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    opacity: 0.88;
+  }
+  #mini-actions button {
+    font-size: 11.5px;
+    padding: 5px 9px;
+    border-width: 2.5px;
+  }
+  #btn-groove { min-width: auto; }
+  #feedback-banner { font-size: 28px; min-height: 34px; }
+  #bottom-hud { gap: 8px; align-items: center; }
+  #score-box { min-width: 96px; padding: 4px 10px; }
+  #score-val { font-size: 21px; }
+  #lyric-bar { font-size: 14px; padding: 7px 14px; }
+  #rap-meter { padding: 4px 7px; }
+  #rap-label { font-size: 11px; }
+  .rank-step { font-size: 10.5px; padding: 2px 6px 1px; }
+}
+
+/* Portrait phone layout: chunky 2x2 arcade deck at bottom */
+@media (max-width: 720px) and (orientation: portrait) {
+  #touch-deck {
+    justify-content: center;
+    gap: 12px;
+  }
+  .touch-pad {
+    width: 76px;
+    height: 76px;
+  }
+  #bottom-hud {
+    flex-wrap: wrap;
+  }
+  #lyric-bar {
+    order: -1;
+    flex: 1 1 100%;
+    max-width: none;
+  }
+}
+
+/* Landscape phone layout: compact thumb clusters in bottom corners */
+@media (max-height: 500px) and (orientation: landscape) {
+  #beat-bar { height: 48px; }
+  #bottom-hud { gap: 8px; }
+  #lyric-bar { font-size: 13px; padding: 5px 12px; }
+  #score-box { min-width: 88px; padding: 3px 8px; }
+  #score-val { font-size: 18px; }
+  #rap-meter { display: none; }
+  .touch-pad {
+    width: 68px;
+    height: 68px;
+    border-radius: 17px;
+  }
+  .touch-pad .pad-arrow { font-size: 24px; }
+  .touch-pad .pad-name { font-size: 10px; }
+}
+
+/* Foldable Tabletop / Dual-Screen Split (Android Chrome vertical-viewport-segments) */
+@media (vertical-viewport-segments: 2) {
+  #touch-deck {
+    position: fixed;
+    left: 16px;
+    right: 16px;
+    top: calc(env(viewport-segment-top 0 1, 55vh) + 14px);
+    bottom: max(16px, env(safe-area-inset-bottom));
+    align-items: center;
+    justify-content: space-around;
+    background: rgba(255, 245, 228, 0.92);
+    border: 4px solid var(--ink);
+    border-radius: 24px;
+    box-shadow: 0 8px 0 var(--ink);
+    padding: 12px 18px;
+  }
+  .touch-pad {
+    width: 92px;
+    height: 92px;
+  }
+}

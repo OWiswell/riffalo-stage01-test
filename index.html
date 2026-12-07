@@ -2,10 +2,14 @@
 <html lang="en">
 <head>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1, user-scalable=no" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="theme-color" content="#3b1c52" />
   <meta http-equiv="Cache-Control" content="no-store" />
   <title>Kitchen Rules! — Stage 01</title>
-  <link rel="stylesheet" href="style.css?v=20261206ui2" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="stylesheet" href="style.css?v=20261207ui3" />
 </head>
 <body class="in-overlay">
   <div id="stage-wrap">
@@ -49,6 +53,29 @@
           </div>
         </div>
       </div>
+
+      <div id="touch-deck" aria-label="Rhythm touch controls">
+        <div class="touch-cluster touch-left">
+          <button type="button" class="touch-pad pad-square" data-btn="SQUARE" aria-label="Drive (Left)">
+            <span class="pad-arrow">←</span>
+            <span class="pad-name">DRIVE</span>
+          </button>
+          <button type="button" class="touch-pad pad-cross" data-btn="CROSS" aria-label="Dink (Down)">
+            <span class="pad-arrow">↓</span>
+            <span class="pad-name">DINK</span>
+          </button>
+        </div>
+        <div class="touch-cluster touch-right">
+          <button type="button" class="touch-pad pad-triangle" data-btn="TRIANGLE" aria-label="Step (Up)">
+            <span class="pad-arrow">↑</span>
+            <span class="pad-name">STEP</span>
+          </button>
+          <button type="button" class="touch-pad pad-circle" data-btn="CIRCLE" aria-label="Swing (Right)">
+            <span class="pad-arrow">→</span>
+            <span class="pad-name">SWING</span>
+          </button>
+        </div>
+      </div>
     </div>
 
     <div id="overlay">
@@ -56,7 +83,7 @@
         <div class="stage-tag">STAGE 01 · 96 BPM</div>
         <h1>Kitchen Rules!</h1>
         <p class="subtitle">Stage 01 paddle groove review</p>
-        <p class="desc">Watch Coach Dill demonstrate each move, then echo the rhythm on your turn using the Arrow Keys!</p>
+        <p class="desc">Watch Coach Dill demonstrate each move, then echo the rhythm on your turn using the Arrow Keys or touch pads!</p>
         <div class="keys-grid">
           <span><b>↑</b> Split-Step / High</span>
           <span><b>→</b> Swing</span>

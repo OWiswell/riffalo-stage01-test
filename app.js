@@ -68,11 +68,13 @@
   const camLookTarget = new THREE.Vector3(0, 1.25, 1.8);
   camera.lookAt(camLookTarget);
 
-  window.addEventListener("resize", () => {
+  function handleViewportResize() {
     camera.aspect = window.innerWidth / window.innerHeight;
     camera.updateProjectionMatrix();
     renderer.setSize(window.innerWidth, window.innerHeight);
-  });
+  }
+  window.addEventListener("resize", handleViewportResize);
+  window.addEventListener("orientationchange", () => setTimeout(handleViewportResize, 120));
 
   const registration = window.reviewContactRegistration;
   const courtContactY = 0.018;
@@ -834,6 +836,14 @@
     if (starting) return;
     starting = true;
     try {
+      if (!audioCtx) {
+        audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+        coachAnalyser = audioCtx.createAnalyser();
+        coachAnalyser.fftSize = 256;
+        coachAnalyserData = new Uint8Array(coachAnalyser.frequencyBinCount);
+        coachAnalyser.connect(audioCtx.destination);
+      }
+      if (audioCtx.state === "suspended") audioCtx.resume().catch(() => {});
       const withOpening = startBar === 1;
       if (playing) stopStage();
       await initAssets((msg) => { $("load-status").textContent = msg; });
@@ -1268,6 +1278,20 @@
       e.preventDefault();
       handlePlayerButton(map[e.code]);
     }
+  });
+
+  document.querySelectorAll(".touch-pad[data-btn]").forEach((pad) => {
+    const btn = pad.dataset.btn;
+    pad.addEventListener("pointerdown", (e) => {
+      e.preventDefault();
+      pad.classList.add("pressed");
+      if (navigator.vibrate) navigator.vibrate(12);
+      handlePlayerButton(btn);
+    });
+    const clearPad = () => pad.classList.remove("pressed");
+    pad.addEventListener("pointerup", clearPad);
+    pad.addEventListener("pointercancel", clearPad);
+    pad.addEventListener("pointerleave", clearPad);
   });
 
   const urlStartBar = parseInt(new URLSearchParams(window.location.search).get("bar") || "1", 10);

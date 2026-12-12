@@ -69,9 +69,11 @@
   camera.lookAt(camLookTarget);
 
   function handleViewportResize() {
-    camera.aspect = window.innerWidth / window.innerHeight;
+    const w = canvas.clientWidth || window.innerWidth;
+    const h = canvas.clientHeight || window.innerHeight;
+    camera.aspect = w / Math.max(1, h);
     camera.updateProjectionMatrix();
-    renderer.setSize(window.innerWidth, window.innerHeight);
+    renderer.setSize(w, h, false);
   }
   window.addEventListener("resize", handleViewportResize);
   window.addEventListener("orientationchange", () => setTimeout(handleViewportResize, 120));
@@ -1299,6 +1301,28 @@
   $("overlay-drill").onclick = () => startStage(9);
   $("overlay-combos").onclick = () => startStage(21);
   $("overlay-watch-opening").onclick = () => startStage(1, true);
+  let duoDeckMode = (() => {
+    try {
+      return localStorage.getItem("riffalo_duo_deck") === "on";
+    } catch { return false; }
+  })();
+  function syncDuoDeckUI() {
+    document.body.dataset.duo = duoDeckMode ? "on" : "auto";
+    const btn = $("btn-duo-deck");
+    if (btn) {
+      btn.textContent = duoDeckMode ? "Duo Deck: On" : "Duo Deck: Auto";
+      btn.setAttribute("aria-pressed", String(duoDeckMode));
+    }
+    requestAnimationFrame(handleViewportResize);
+  }
+  syncDuoDeckUI();
+  if ($("btn-duo-deck")) {
+    $("btn-duo-deck").onclick = () => {
+      duoDeckMode = !duoDeckMode;
+      try { localStorage.setItem("riffalo_duo_deck", duoDeckMode ? "on" : "auto"); } catch {}
+      syncDuoDeckUI();
+    };
+  }
   $("btn-groove").onclick = () => {
     useDrawnGroove = !useDrawnGroove;
     $("btn-groove").textContent = useDrawnGroove ? "Groove: New" : "Groove: Previous";

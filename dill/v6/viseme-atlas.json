@@ -4422,5 +4422,1270 @@
         ]
       }
     }
+  },
+  "step-01": {
+    "body": "step-01.png",
+    "visemes": {
+      "rest": null,
+      "closed": {
+        "file": "face/step-01-closed.png",
+        "origin": [
+          672,
+          383
+        ]
+      },
+      "narrow": {
+        "file": "face/step-01-narrow.png",
+        "origin": [
+          672,
+          383
+        ]
+      },
+      "round": {
+        "file": "face/step-01-round.png",
+        "origin": [
+          672,
+          383
+        ]
+      },
+      "open": {
+        "file": "face/step-01-open.png",
+        "origin": [
+          672,
+          383
+        ]
+      },
+      "wide": {
+        "file": "face/step-01-wide.png",
+        "origin": [
+          672,
+          383
+        ]
+      },
+      "teeth": {
+        "file": "face/step-01-teeth.png",
+        "origin": [
+          672,
+          383
+        ]
+      },
+      "bite": {
+        "file": "face/step-01-bite.png",
+        "origin": [
+          672,
+          383
+        ]
+      }
+    }
+  },
+  "step-02": {
+    "body": "step-02.png",
+    "visemes": {
+      "rest": null,
+      "closed": {
+        "file": "face/step-02-closed.png",
+        "origin": [
+          674,
+          389
+        ]
+      },
+      "narrow": {
+        "file": "face/step-02-narrow.png",
+        "origin": [
+          674,
+          389
+        ]
+      },
+      "round": {
+        "file": "face/step-02-round.png",
+        "origin": [
+          674,
+          389
+        ]
+      },
+      "open": {
+        "file": "face/step-02-open.png",
+        "origin": [
+          674,
+          389
+        ]
+      },
+      "wide": {
+        "file": "face/step-02-wide.png",
+        "origin": [
+          674,
+          389
+        ]
+      },
+      "teeth": {
+        "file": "face/step-02-teeth.png",
+        "origin": [
+          674,
+          389
+        ]
+      },
+      "bite": {
+        "file": "face/step-02-bite.png",
+        "origin": [
+          674,
+          389
+        ]
+      }
+    }
+  },
+  "step-03": {
+    "body": "step-03.png",
+    "visemes": {
+      "rest": null,
+      "closed": {
+        "file": "face/step-03-closed.png",
+        "origin": [
+          667,
+          423
+        ]
+      },
+      "narrow": {
+        "file": "face/step-03-narrow.png",
+        "origin": [
+          667,
+          423
+        ]
+      },
+      "round": {
+        "file": "face/step-03-round.png",
+        "origin": [
+          667,
+          423
+        ]
+      },
+      "open": {
+        "file": "face/step-03-open.png",
+        "origin": [
+          667,
+          423
+        ]
+      },
+      "wide": {
+        "file": "face/step-03-wide.png",
+        "origin": [
+          667,
+          423
+        ]
+      },
+      "teeth": {
+        "file": "face/step-03-teeth.png",
+        "origin": [
+          667,
+          423
+        ]
+      },
+      "bite": {
+        "file": "face/step-03-bite.png",
+        "origin": [
+          667,
+          423
+        ]
+      }
+    }
+  },
+  "step-04": {
+    "body": "step-04.png",
+    "visemes": {
+      "rest": null,
+      "closed": {
+        "file": "face/step-04-closed.png",
+        "origin": [
+          669,
+          445
+        ]
+      },
+      "narrow": {
+        "file": "face/step-04-narrow.png",
+        "origin": [
+          669,
+          445
+        ]
+      },
+      "round": {
+        "file": "face/step-04-round.png",
+        "origin": [
+          669,
+          445
+        ]
+      },
+      "open": {
+        "file": "face/step-04-open.png",
+        "origin": [
+          669,
+          445
+        ]
+      },
+      "wide": {
+        "file": "face/step-04-wide.png",
+        "origin": [
+          669,
+          445
+        ]
+      },
+      "teeth": {
+        "file": "face/step-04-teeth.png",
+        "origin": [
+          669,
+          445
+        ]
+      },
+      "bite": {
+        "file": "face/step-04-bite.png",
+        "origin": [
+          669,
+          445
+        ]
+      }
+    }
+  },
+  "step-05": {
+    "body": "step-05.png",
+    "visemes": {
+      "rest": null,
+      "closed": {
+        "file": "face/step-05-closed.png",
+        "origin": [
+          687,
+          434
+        ]
+      },
+      "narrow": {
+        "file": "face/step-05-narrow.png",
+        "origin": [
+          687,
+          434
+        ]
+      },
+      "round": {
+        "file": "face/step-05-round.png",
+        "origin": [
+          687,
+          434
+        ]
+      },
+      "open": {
+        "file": "face/step-05-open.png",
+        "origin": [
+          687,
+          434
+        ]
+      },
+      "wide": {
+        "file": "face/step-05-wide.png",
+        "origin": [
+          687,
+          434
+        ]
+      },
+      "teeth": {
+        "file": "face/step-05-teeth.png",
+        "origin": [
+          687,
+          434
+        ]
+      },
+      "bite": {
+        "file": "face/step-05-bite.png",
+        "origin": [
+          687,
+          434
+        ]
+      }
+    }
+  },
+  "step-06": {
+    "body": "step-06.png",
+    "visemes": {
+      "rest": null,
+      "closed": {
+        "file": "face/step-06-closed.png",
+        "origin": [
+          689,
+          444
+        ]
+      },
+      "narrow": {
+        "file": "face/step-06-narrow.png",
+        "origin": [
+          689,
+          444
+        ]
+      },
+      "round": {
+        "file": "face/step-06-round.png",
+        "origin": [
+          689,
+          444
+        ]
+      },
+      "open": {
+        "file": "face/step-06-open.png",
+        "origin": [
+          689,
+          444
+        ]
+      },
+      "wide": {
+        "file": "face/step-06-wide.png",
+        "origin": [
+          689,
+          444
+        ]
+      },
+      "teeth": {
+        "file": "face/step-06-teeth.png",
+        "origin": [
+          689,
+          444
+        ]
+      },
+      "bite": {
+        "file": "face/step-06-bite.png",
+        "origin": [
+          689,
+          444
+        ]
+      }
+    }
+  },
+  "step-07": {
+    "body": "step-07.png",
+    "visemes": {
+      "rest": null,
+      "closed": {
+        "file": "face/step-07-closed.png",
+        "origin": [
+          687,
+          427
+        ]
+      },
+      "narrow": {
+        "file": "face/step-07-narrow.png",
+        "origin": [
+          687,
+          427
+        ]
+      },
+      "round": {
+        "file": "face/step-07-round.png",
+        "origin": [
+          687,
+          427
+        ]
+      },
+      "open": {
+        "file": "face/step-07-open.png",
+        "origin": [
+          687,
+          427
+        ]
+      },
+      "wide": {
+        "file": "face/step-07-wide.png",
+        "origin": [
+          687,
+          427
+        ]
+      },
+      "teeth": {
+        "file": "face/step-07-teeth.png",
+        "origin": [
+          687,
+          427
+        ]
+      },
+      "bite": {
+        "file": "face/step-07-bite.png",
+        "origin": [
+          687,
+          427
+        ]
+      }
+    }
+  },
+  "drive-01": {
+    "body": "drive-01.png",
+    "visemes": {
+      "rest": null,
+      "closed": {
+        "file": "face/drive-01-closed.png",
+        "origin": [
+          742,
+          380
+        ]
+      },
+      "narrow": {
+        "file": "face/drive-01-narrow.png",
+        "origin": [
+          742,
+          380
+        ]
+      },
+      "round": {
+        "file": "face/drive-01-round.png",
+        "origin": [
+          742,
+          380
+        ]
+      },
+      "open": {
+        "file": "face/drive-01-open.png",
+        "origin": [
+          742,
+          380
+        ]
+      },
+      "wide": {
+        "file": "face/drive-01-wide.png",
+        "origin": [
+          742,
+          380
+        ]
+      },
+      "teeth": {
+        "file": "face/drive-01-teeth.png",
+        "origin": [
+          742,
+          380
+        ]
+      },
+      "bite": {
+        "file": "face/drive-01-bite.png",
+        "origin": [
+          742,
+          380
+        ]
+      }
+    }
+  },
+  "drive-02": {
+    "body": "drive-02.png",
+    "visemes": {
+      "rest": null,
+      "closed": {
+        "file": "face/drive-02-closed.png",
+        "origin": [
+          730,
+          371
+        ]
+      },
+      "narrow": {
+        "file": "face/drive-02-narrow.png",
+        "origin": [
+          730,
+          371
+        ]
+      },
+      "round": {
+        "file": "face/drive-02-round.png",
+        "origin": [
+          730,
+          371
+        ]
+      },
+      "open": {
+        "file": "face/drive-02-open.png",
+        "origin": [
+          730,
+          371
+        ]
+      },
+      "wide": {
+        "file": "face/drive-02-wide.png",
+        "origin": [
+          730,
+          371
+        ]
+      },
+      "teeth": {
+        "file": "face/drive-02-teeth.png",
+        "origin": [
+          730,
+          371
+        ]
+      },
+      "bite": {
+        "file": "face/drive-02-bite.png",
+        "origin": [
+          730,
+          371
+        ]
+      }
+    }
+  },
+  "drive-03": {
+    "body": "drive-03.png",
+    "visemes": {
+      "rest": null,
+      "closed": {
+        "file": "face/drive-03-closed.png",
+        "origin": [
+          750,
+          381
+        ]
+      },
+      "narrow": {
+        "file": "face/drive-03-narrow.png",
+        "origin": [
+          750,
+          381
+        ]
+      },
+      "round": {
+        "file": "face/drive-03-round.png",
+        "origin": [
+          750,
+          381
+        ]
+      },
+      "open": {
+        "file": "face/drive-03-open.png",
+        "origin": [
+          750,
+          381
+        ]
+      },
+      "wide": {
+        "file": "face/drive-03-wide.png",
+        "origin": [
+          750,
+          381
+        ]
+      },
+      "teeth": {
+        "file": "face/drive-03-teeth.png",
+        "origin": [
+          750,
+          381
+        ]
+      },
+      "bite": {
+        "file": "face/drive-03-bite.png",
+        "origin": [
+          750,
+          381
+        ]
+      }
+    }
+  },
+  "drive-04": {
+    "body": "drive-04.png",
+    "visemes": {
+      "rest": null,
+      "closed": {
+        "file": "face/drive-04-closed.png",
+        "origin": [
+          733,
+          373
+        ]
+      },
+      "narrow": {
+        "file": "face/drive-04-narrow.png",
+        "origin": [
+          733,
+          373
+        ]
+      },
+      "round": {
+        "file": "face/drive-04-round.png",
+        "origin": [
+          733,
+          373
+        ]
+      },
+      "open": {
+        "file": "face/drive-04-open.png",
+        "origin": [
+          733,
+          373
+        ]
+      },
+      "wide": {
+        "file": "face/drive-04-wide.png",
+        "origin": [
+          733,
+          373
+        ]
+      },
+      "teeth": {
+        "file": "face/drive-04-teeth.png",
+        "origin": [
+          733,
+          373
+        ]
+      },
+      "bite": {
+        "file": "face/drive-04-bite.png",
+        "origin": [
+          733,
+          373
+        ]
+      }
+    }
+  },
+  "drive-05": {
+    "body": "drive-05.png",
+    "visemes": {
+      "rest": null,
+      "closed": {
+        "file": "face/drive-05-closed.png",
+        "origin": [
+          784,
+          385
+        ]
+      },
+      "narrow": {
+        "file": "face/drive-05-narrow.png",
+        "origin": [
+          784,
+          385
+        ]
+      },
+      "round": {
+        "file": "face/drive-05-round.png",
+        "origin": [
+          784,
+          385
+        ]
+      },
+      "open": {
+        "file": "face/drive-05-open.png",
+        "origin": [
+          784,
+          385
+        ]
+      },
+      "wide": {
+        "file": "face/drive-05-wide.png",
+        "origin": [
+          784,
+          385
+        ]
+      },
+      "teeth": {
+        "file": "face/drive-05-teeth.png",
+        "origin": [
+          784,
+          385
+        ]
+      },
+      "bite": {
+        "file": "face/drive-05-bite.png",
+        "origin": [
+          784,
+          385
+        ]
+      }
+    }
+  },
+  "drive-06": {
+    "body": "drive-06.png",
+    "visemes": {
+      "rest": null,
+      "closed": {
+        "file": "face/drive-06-closed.png",
+        "origin": [
+          742,
+          370
+        ]
+      },
+      "narrow": {
+        "file": "face/drive-06-narrow.png",
+        "origin": [
+          742,
+          370
+        ]
+      },
+      "round": {
+        "file": "face/drive-06-round.png",
+        "origin": [
+          742,
+          370
+        ]
+      },
+      "open": {
+        "file": "face/drive-06-open.png",
+        "origin": [
+          742,
+          370
+        ]
+      },
+      "wide": {
+        "file": "face/drive-06-wide.png",
+        "origin": [
+          742,
+          370
+        ]
+      },
+      "teeth": {
+        "file": "face/drive-06-teeth.png",
+        "origin": [
+          742,
+          370
+        ]
+      },
+      "bite": {
+        "file": "face/drive-06-bite.png",
+        "origin": [
+          742,
+          370
+        ]
+      }
+    }
+  },
+  "drive-07": {
+    "body": "drive-07.png",
+    "visemes": {
+      "rest": null,
+      "closed": {
+        "file": "face/drive-07-closed.png",
+        "origin": [
+          747,
+          387
+        ]
+      },
+      "narrow": {
+        "file": "face/drive-07-narrow.png",
+        "origin": [
+          747,
+          387
+        ]
+      },
+      "round": {
+        "file": "face/drive-07-round.png",
+        "origin": [
+          747,
+          387
+        ]
+      },
+      "open": {
+        "file": "face/drive-07-open.png",
+        "origin": [
+          747,
+          387
+        ]
+      },
+      "wide": {
+        "file": "face/drive-07-wide.png",
+        "origin": [
+          747,
+          387
+        ]
+      },
+      "teeth": {
+        "file": "face/drive-07-teeth.png",
+        "origin": [
+          747,
+          387
+        ]
+      },
+      "bite": {
+        "file": "face/drive-07-bite.png",
+        "origin": [
+          747,
+          387
+        ]
+      }
+    }
+  },
+  "drive-08": {
+    "body": "drive-08.png",
+    "visemes": {
+      "rest": null,
+      "closed": {
+        "file": "face/drive-08-closed.png",
+        "origin": [
+          730,
+          371
+        ]
+      },
+      "narrow": {
+        "file": "face/drive-08-narrow.png",
+        "origin": [
+          730,
+          371
+        ]
+      },
+      "round": {
+        "file": "face/drive-08-round.png",
+        "origin": [
+          730,
+          371
+        ]
+      },
+      "open": {
+        "file": "face/drive-08-open.png",
+        "origin": [
+          730,
+          371
+        ]
+      },
+      "wide": {
+        "file": "face/drive-08-wide.png",
+        "origin": [
+          730,
+          371
+        ]
+      },
+      "teeth": {
+        "file": "face/drive-08-teeth.png",
+        "origin": [
+          730,
+          371
+        ]
+      },
+      "bite": {
+        "file": "face/drive-08-bite.png",
+        "origin": [
+          730,
+          371
+        ]
+      }
+    }
+  },
+  "react-01": {
+    "body": "react-01.png",
+    "visemes": {
+      "rest": null,
+      "closed": {
+        "file": "face/react-01-closed.png",
+        "origin": [
+          680,
+          341
+        ]
+      },
+      "narrow": {
+        "file": "face/react-01-narrow.png",
+        "origin": [
+          680,
+          341
+        ]
+      },
+      "round": {
+        "file": "face/react-01-round.png",
+        "origin": [
+          680,
+          341
+        ]
+      },
+      "open": {
+        "file": "face/react-01-open.png",
+        "origin": [
+          680,
+          341
+        ]
+      },
+      "wide": {
+        "file": "face/react-01-wide.png",
+        "origin": [
+          680,
+          341
+        ]
+      },
+      "teeth": {
+        "file": "face/react-01-teeth.png",
+        "origin": [
+          680,
+          341
+        ]
+      },
+      "bite": {
+        "file": "face/react-01-bite.png",
+        "origin": [
+          680,
+          341
+        ]
+      }
+    }
+  },
+  "react-02": {
+    "body": "react-02.png",
+    "visemes": {
+      "rest": null,
+      "closed": {
+        "file": "face/react-02-closed.png",
+        "origin": [
+          671,
+          339
+        ]
+      },
+      "narrow": {
+        "file": "face/react-02-narrow.png",
+        "origin": [
+          671,
+          339
+        ]
+      },
+      "round": {
+        "file": "face/react-02-round.png",
+        "origin": [
+          671,
+          339
+        ]
+      },
+      "open": {
+        "file": "face/react-02-open.png",
+        "origin": [
+          671,
+          339
+        ]
+      },
+      "wide": {
+        "file": "face/react-02-wide.png",
+        "origin": [
+          671,
+          339
+        ]
+      },
+      "teeth": {
+        "file": "face/react-02-teeth.png",
+        "origin": [
+          671,
+          339
+        ]
+      },
+      "bite": {
+        "file": "face/react-02-bite.png",
+        "origin": [
+          671,
+          339
+        ]
+      }
+    }
+  },
+  "react-03": {
+    "body": "react-03.png",
+    "visemes": {
+      "rest": null,
+      "closed": {
+        "file": "face/react-03-closed.png",
+        "origin": [
+          707,
+          389
+        ]
+      },
+      "narrow": {
+        "file": "face/react-03-narrow.png",
+        "origin": [
+          707,
+          389
+        ]
+      },
+      "round": {
+        "file": "face/react-03-round.png",
+        "origin": [
+          707,
+          389
+        ]
+      },
+      "open": {
+        "file": "face/react-03-open.png",
+        "origin": [
+          707,
+          389
+        ]
+      },
+      "wide": {
+        "file": "face/react-03-wide.png",
+        "origin": [
+          707,
+          389
+        ]
+      },
+      "teeth": {
+        "file": "face/react-03-teeth.png",
+        "origin": [
+          707,
+          389
+        ]
+      },
+      "bite": {
+        "file": "face/react-03-bite.png",
+        "origin": [
+          707,
+          389
+        ]
+      }
+    }
+  },
+  "react-04": {
+    "body": "react-04.png",
+    "visemes": {
+      "rest": null,
+      "closed": {
+        "file": "face/react-04-closed.png",
+        "origin": [
+          691,
+          437
+        ]
+      },
+      "narrow": {
+        "file": "face/react-04-narrow.png",
+        "origin": [
+          691,
+          437
+        ]
+      },
+      "round": {
+        "file": "face/react-04-round.png",
+        "origin": [
+          691,
+          437
+        ]
+      },
+      "open": {
+        "file": "face/react-04-open.png",
+        "origin": [
+          691,
+          437
+        ]
+      },
+      "wide": {
+        "file": "face/react-04-wide.png",
+        "origin": [
+          691,
+          437
+        ]
+      },
+      "teeth": {
+        "file": "face/react-04-teeth.png",
+        "origin": [
+          691,
+          437
+        ]
+      },
+      "bite": {
+        "file": "face/react-04-bite.png",
+        "origin": [
+          691,
+          437
+        ]
+      }
+    }
+  },
+  "react-05": {
+    "body": "react-05.png",
+    "visemes": {
+      "rest": null,
+      "closed": {
+        "file": "face/react-05-closed.png",
+        "origin": [
+          700,
+          385
+        ]
+      },
+      "narrow": {
+        "file": "face/react-05-narrow.png",
+        "origin": [
+          700,
+          385
+        ]
+      },
+      "round": {
+        "file": "face/react-05-round.png",
+        "origin": [
+          700,
+          385
+        ]
+      },
+      "open": {
+        "file": "face/react-05-open.png",
+        "origin": [
+          700,
+          385
+        ]
+      },
+      "wide": {
+        "file": "face/react-05-wide.png",
+        "origin": [
+          700,
+          385
+        ]
+      },
+      "teeth": {
+        "file": "face/react-05-teeth.png",
+        "origin": [
+          700,
+          385
+        ]
+      },
+      "bite": {
+        "file": "face/react-05-bite.png",
+        "origin": [
+          700,
+          385
+        ]
+      }
+    }
+  },
+  "react-06": {
+    "body": "react-06.png",
+    "visemes": {
+      "rest": null,
+      "closed": {
+        "file": "face/react-06-closed.png",
+        "origin": [
+          682,
+          389
+        ]
+      },
+      "narrow": {
+        "file": "face/react-06-narrow.png",
+        "origin": [
+          682,
+          389
+        ]
+      },
+      "round": {
+        "file": "face/react-06-round.png",
+        "origin": [
+          682,
+          389
+        ]
+      },
+      "open": {
+        "file": "face/react-06-open.png",
+        "origin": [
+          682,
+          389
+        ]
+      },
+      "wide": {
+        "file": "face/react-06-wide.png",
+        "origin": [
+          682,
+          389
+        ]
+      },
+      "teeth": {
+        "file": "face/react-06-teeth.png",
+        "origin": [
+          682,
+          389
+        ]
+      },
+      "bite": {
+        "file": "face/react-06-bite.png",
+        "origin": [
+          682,
+          389
+        ]
+      }
+    }
+  },
+  "react-07": {
+    "body": "react-07.png",
+    "visemes": {
+      "rest": null,
+      "closed": {
+        "file": "face/react-07-closed.png",
+        "origin": [
+          673,
+          379
+        ]
+      },
+      "narrow": {
+        "file": "face/react-07-narrow.png",
+        "origin": [
+          673,
+          379
+        ]
+      },
+      "round": {
+        "file": "face/react-07-round.png",
+        "origin": [
+          673,
+          379
+        ]
+      },
+      "open": {
+        "file": "face/react-07-open.png",
+        "origin": [
+          673,
+          379
+        ]
+      },
+      "wide": {
+        "file": "face/react-07-wide.png",
+        "origin": [
+          673,
+          379
+        ]
+      },
+      "teeth": {
+        "file": "face/react-07-teeth.png",
+        "origin": [
+          673,
+          379
+        ]
+      },
+      "bite": {
+        "file": "face/react-07-bite.png",
+        "origin": [
+          673,
+          379
+        ]
+      }
+    }
+  },
+  "react-08": {
+    "body": "react-08.png",
+    "visemes": {
+      "rest": null,
+      "closed": {
+        "file": "face/react-08-closed.png",
+        "origin": [
+          663,
+          365
+        ]
+      },
+      "narrow": {
+        "file": "face/react-08-narrow.png",
+        "origin": [
+          663,
+          365
+        ]
+      },
+      "round": {
+        "file": "face/react-08-round.png",
+        "origin": [
+          663,
+          365
+        ]
+      },
+      "open": {
+        "file": "face/react-08-open.png",
+        "origin": [
+          663,
+          365
+        ]
+      },
+      "wide": {
+        "file": "face/react-08-wide.png",
+        "origin": [
+          663,
+          365
+        ]
+      },
+      "teeth": {
+        "file": "face/react-08-teeth.png",
+        "origin": [
+          663,
+          365
+        ]
+      },
+      "bite": {
+        "file": "face/react-08-bite.png",
+        "origin": [
+          663,
+          365
+        ]
+      }
+    }
   }
 }

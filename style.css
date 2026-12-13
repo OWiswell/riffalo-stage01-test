@@ -607,3 +607,82 @@ body[data-duo="on"]:not(.in-overlay):not([data-opening="on"]) .touch-pad { width
   }
   body:not(.in-overlay):not([data-opening="on"]) .touch-pad { width: 86px; height: 86px; }
 }
+
+/* Stage 01 · paper flyer */
+#overlay { background:linear-gradient(#37115355,transparent 35%,transparent 67%,#32103d55); flex-direction:column; justify-content:space-between; text-align:center; padding-block:max(5dvh,env(safe-area-inset-top)) max(4dvh,env(safe-area-inset-bottom)); }
+.flyer { transform:rotate(-5deg); font-family:var(--font-display); filter:drop-shadow(0 5px 0 var(--ink)); }
+.flyer div { display:inline-block; background:var(--pink); color:white; letter-spacing:.08em; font-size:clamp(13px,2.4vmin,22px); padding:.42em 1em .24em; border:3px solid var(--ink); transform:rotate(2deg); }
+.flyer h1 { margin:.1em 0 0; color:var(--cream); font:inherit; font-size:min(11.8vw,14dvh); line-height:.94; -webkit-text-stroke:.105em var(--ink); paint-order:stroke fill; text-shadow:0 .065em var(--ink); }
+.flyer span {color:var(--gold)}
+.launch {display:grid;justify-items:center;gap:12px}
+#overlay-play {font-size:clamp(26px,5.6vmin,54px);border:4px solid var(--ink);border-radius:46% 42% 44% 37% / 25% 29% 21% 24%; padding:.36em 1em .18em; transform:rotate(-3deg); box-shadow:0 5px var(--ink),inset 0 4px #fff9; }
+#overlay-play span {font:700 .6em system-ui;vertical-align:16%}
+#overlay-play:hover {transform:rotate(1deg) scale(1.06)}
+#load-status {margin:0; background:var(--ink); color:var(--cream); padding:4px 14px; font-size:clamp(13px,2.2vmin,19px); font-weight:600; border-radius:20px}
+#whistle {position:absolute;top:max(13px,env(safe-area-inset-top));right:max(14px,env(safe-area-inset-right));z-index:15; width:clamp(46px,8vmin,68px);aspect-ratio:1;padding:5px;border-radius:50%;display:grid;place-items:center}
+#whistle svg{width:100%;height:100%}
+#stage-menu {width:min(400px,94vw);max-height:90dvh;overflow:auto;background:var(--cream);border:4px solid var(--ink);border-radius:18px;color:var(--ink);padding:18px;box-shadow:0 7px var(--ink);touch-action:pan-y}
+#stage-menu::backdrop{background:#210d3a99}
+#stage-menu header {display:flex;justify-content:space-between;align-items:center}
+#stage-menu h2,#stage-menu h3{font-family:var(--font-display);font-weight:400;margin:0;letter-spacing:.04em}
+#stage-menu h2{font-size:30px} #stage-menu h3{margin-top:20px}
+#stage-menu p{text-align:center;margin:20px 0 0;font-weight:600}
+.menu-grid:not([hidden]) {display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:9px}
+#transport:not([hidden]){grid-template-columns:repeat(3,1fr)}
+#stage-menu button{min-height:42px;padding:6px;min-width:0}
+#menu-close{width:42px;font-size:22px}
+#overlay-watch-opening,#btn-reduce-motion{grid-column:1/-1}
+#btn-pause,#btn-duo-deck[aria-pressed=true]{background:var(--gold)}
+#top-row{padding-right:clamp(52px,9vmin,80px)}
+#top-bar{border-radius:6px 14px 5px 10px;transform:rotate(-.45deg);box-shadow:0 4px var(--ink),-4px 6px var(--pink)}
+#turn-badge{border-radius:4px;line-height:1.1;clip-path:polygon(2% 4%,100% 0,97% 95%,0 100%)}
+#lyric-bar{position:relative}
+#lyric-bar::before{content:"";position:absolute;top:-13px;right:18%;width:17px;height:17px;background:var(--cream);border:3px solid var(--ink);border-width:3px 3px 0 0;transform:skewX(-22deg) rotate(-45deg)}
+#hud:has(.player) #lyric-bar::before{right:auto;left:18%;transform:skewX(22deg) rotate(-45deg)}
+#score-box{border-radius:6px;background:var(--gold);transform:rotate(-3deg);box-shadow:0 4px var(--ink),-4px 6px var(--pink)}
+#score-box .hud-label{color:var(--ink)}
+#rap-meter{border-radius:5px 5px 16px 5px;transform:rotate(2deg);box-shadow:0 4px var(--ink),4px 6px var(--pink)}
+@media(max-width:560px){.flyer h1{font-size:17vw}.flyer span{display:block}#lyric-bar{overflow:visible}#score-box{min-width:0}#rap-label{display:none}#stage-menu p{font-size:13px}}
+@media(max-height:460px){#overlay{padding-block:4dvh}.launch{gap:7px}#overlay-play{font-size:22px}#load-status{font-size:12px}.flyer h1{font-size:12dvh}}
+#stage-wrap{background:radial-gradient(#fff3 1.4px,transparent 1.6px) 0 0/10px 10px,var(--violet)}
+@media(orientation:portrait) and (max-width:720px) {
+  #webgl,body[data-duo=on]:not(.in-overlay):not([data-opening=on]) #webgl {position:absolute;top:19%;height:min(78vw,44dvh);border-block:4px solid var(--ink)}
+  .in-overlay #webgl{top:32%;height:45dvh;max-height:89vw}
+  #bottom-hud {margin-top:auto}
+  #touch-deck{margin-bottom:1dvh}
+  .touch-pad{width:min(20vw,76px);height:min(20vw,76px)}
+  #top-bar{gap:3px;padding:3px}
+  #turn-badge{min-width:58px;max-width:62px;font-size:12px}
+  #beat-bar{height:64px}
+  .flyer h1{font-size:min(17vw,9dvh)}
+}
+@media(max-height:500px) and (orientation:landscape){
+  body:not([data-duo=on]) #bottom-hud{position:absolute;inset:auto 0 3dvh;justify-content:center}
+  #lyric-bar{max-width:calc(100vw - 355px);font-size:14px}
+  #beat-bar{height:58px}
+  #score-box{position:absolute;left:14px;bottom:78px}
+  #rap-meter{display:flex;position:absolute;right:14px;bottom:78px;padding:4px}
+  #rank-ladder .rank-step:not(.active),#rap-label{display:none}
+  #rank-ladder .rank-step.active{font-size:14px}
+  #touch-deck{margin-top:auto}
+  #feedback-banner{position:absolute;top:32%;left:50%;transform:translateX(-50%)}
+}
+#stage-menu:has(#transport:not([hidden])) #overlay-finale {display:none}
+#stage-menu:has(#transport:not([hidden])) #overlay-watch-opening{grid-column:auto}
+#stage-menu button:focus-visible,#overlay-play:focus-visible,#whistle:focus-visible{outline:4px solid var(--teal);outline-offset:3px}
+@media(orientation:portrait) and (max-width:720px) {
+  #hud #touch-deck .touch-pad {width:min(20vw,76px);height:min(20vw,76px)}
+  #touch-deck,.touch-cluster{gap:6px}
+  #hud #bottom-hud{padding-inline:5px}
+  #hud #feedback-banner{position:absolute;top:54%;width:96%;text-align:center}
+}
+@media(max-height:500px) and (orientation:landscape) {
+  #top-row #top-bar{padding-block:1px}
+  #top-row #beat-bar{height:53px}
+}
+@media(min-height:501px) and (orientation:landscape){
+  body:not([data-duo=on]) #bottom-hud{margin-top:auto}
+  body:not([data-duo=on]) #feedback-banner{position:absolute;top:25%;width:92%;text-align:center}
+}
+body[data-remix="demo"] #touch-deck{visibility:hidden}
+body[data-remix="demo"] #bottom-hud{position:absolute;bottom:5%;left:3%;right:3%}

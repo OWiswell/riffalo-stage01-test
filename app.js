@@ -58,7 +58,7 @@
   const canvas = document.getElementById("webgl");
   const renderer = new THREE.WebGLRenderer({ canvas, antialias: true });
   renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
-  renderer.setSize(window.innerWidth, window.innerHeight);
+  renderer.setSize(window.innerWidth, window.innerHeight, false);
 
   const scene = new THREE.Scene();
   scene.background = new THREE.Color(0x34c6c8);
@@ -75,6 +75,7 @@
     camera.updateProjectionMatrix();
     renderer.setSize(w, h, false);
   }
+  new ResizeObserver(handleViewportResize).observe(canvas);
   window.addEventListener("resize", handleViewportResize);
   window.addEventListener("orientationchange", () => setTimeout(handleViewportResize, 120));
 
@@ -205,6 +206,36 @@
   backdropPlane.material.transparent = false;
   backdropPlane.material.alphaTest = 0;
   courtEnv.add(backdropPlane);
+  const ensemble = window.CourtEnsemble.attach(THREE,backdropPlane);
+
+  // Two musical paper cutouts launch from the painted bin on a completed fill.
+  const accents = ['#ffd21f','#34c6c8'].map(color=>{
+    const paper=document.createElement("canvas");
+    paper.width=paper.height=96;
+    const ctx=paper.getContext("2d");
+    const note=new Path2D("M38 63 V20 L78 9 Q87 33 51 39 V70 C51 87 10 94 10 75 Q10 57 38 63Z");
+    ctx.lineJoin="round";
+    ctx.strokeStyle="#fff5e4";ctx.lineWidth=15;ctx.stroke(note);
+    ctx.strokeStyle="#3b1c52";ctx.lineWidth=9;ctx.stroke(note);
+    ctx.fillStyle=color;ctx.fill(note);
+    const texture=new THREE.CanvasTexture(paper);
+    texture.encoding=renderer.outputEncoding;
+    const mesh=new THREE.Mesh(new THREE.PlaneGeometry(1,1),new THREE.MeshBasicMaterial({map:texture,transparent:true,depthWrite:false}));
+    mesh.visible=false;
+    backdropPlane.add(mesh);
+    return mesh;
+  });
+  function binBeat(age) {
+    accents.forEach((note,i)=>{
+      const u=(age-i*.10)/.42;
+      note.visible=!reduceMotion && u>=0 && u<1;
+      if(!note.visible)return;
+      note.position.set(-2.19+(i?1:-1)*u*.95,-1.38+1.8*u,.12);
+      note.rotation.z=(i?1:-1)*(.45-u);
+      note.scale.setScalar(.62+.52*Math.sin(Math.PI*u));
+      note.material.opacity=Math.min(1,4*(1-u));
+    });
+  }
 
   // Real Perforated Pickleball Prop!
   const ballMesh = makeCutoutPlane("art/sprites/pickleball_prop.png", 0.36, 0.36, 0, 1.4, 2.15, 1, 1);
@@ -493,6 +524,14 @@
   const comboCalls = [21, 23].map(bar => "audio/coach/" + COACH_CALLS[bar]);
   const lessonCue = /^(?:[1-6]_0|[78]_[01])$/;
   let watchOpening = false;
+  const fullWatch = new URLSearchParams(location.search).get("court")==="watch";
+  const trial = window.RiffTrial();
+  function resetTrial(mode='') {
+    trial.reset(mode);
+    document.body.dataset.remix = mode;
+    document.body.dataset.fills = '0';
+    binBeat(-1);
+  }
   const watchedInputs = new Set();
   let lastLessonInput = null;
   let lastLessonContact = null;
@@ -772,6 +811,7 @@
   }
 
   function clearOpening() {
+    ensemble.reset();
     openingActive = false;
     if (openingSource) {
       try { openingSource.stop(); } catch {}
@@ -793,6 +833,7 @@
   }
 
   function stopStage() {
+    resetTrial();
     clearOpening();
     showLessonBall(null);
     playing = false;
@@ -834,9 +875,10 @@
     }
   }
 
-  async function startStage(startBar = 1, watch = false) {
+  async function startStage(startBar = 1, watch = false, trialMode = '') {
     if (starting) return;
     starting = true;
+    $("overlay-play").disabled = true;
     try {
       if (!audioCtx) {
         audioCtx = new (window.AudioContext || window.webkitAudioContext)();
@@ -863,6 +905,7 @@
       $("overlay").classList.add("hidden");
       document.body.classList.remove("in-overlay");
 
+      resetTrial(trialMode);
       watchOpening = watch;
       watchedInputs.clear();
       rank = "GOOD";
@@ -937,6 +980,7 @@
       $("overlay").classList.remove("hidden");
     } finally {
       starting = false;
+      $("overlay-play").disabled = false;
     }
   }
 
@@ -947,6 +991,7 @@
 
   function seekToBar(targetBar) {
     if (!playing || !audioCtx || !chartData) return;
+    resetTrial();
     const clampedBar = Math.max(1, Math.min(64, Math.floor(targetBar)));
     clearOpening();
     stopCoachAudio();
@@ -1003,7 +1048,7 @@
     $("feedback-banner").textContent = `DEV SKIP → BAR ${clampedBar}`;
   }
 
-  function playOneShot(url, rate = 1.0, throughCoachBus = false, delaySec = 0) {
+  function playOneShot(url, rate = 1.0, throughCoachBus = false, delaySec = 0, limit = 0) {
     const buf = audioBuffers[url];
     if (!buf) return null;
     const src = audioCtx.createBufferSource();
@@ -1015,7 +1060,8 @@
       activeOneShots.delete(src);
     };
     const scheduledAt = audioCtx.currentTime + Math.max(0, delaySec);
-    src.start(scheduledAt);
+    if (limit) src.start(scheduledAt, 0, limit);
+    else src.start(scheduledAt);
     return scheduledAt;
   }
 
@@ -1096,7 +1142,8 @@
     dillReaction = {name: bothAccepted ? "acknowledge" : "encourage", start};
   }
 
-  function handlePlayerButton(btn) {
+  function handlePlayerButton(btn, demoInput=false) {
+    if (trial.mode==="demo" && !demoInput) return;
     if (!playing || paused || !chartData || openingActive) return;
     const t = songTime();
     const barNum = Math.floor(t / BAR_SECONDS) + 1;
@@ -1123,6 +1170,22 @@
       }
     }
 
+    if (!closest) {
+      const fill = trial.accept(barNum, t, btn, correctCues);
+      if (fill) {
+        const cueId = 'voc_' + fill.word;
+        const start = playOneShot('audio/' + eventMap.events[cueId].wav, 1, false, 0, .40);
+        if (start === null) return;
+        activeVocalAnim = { startCtxTime:start, cueId, durationMs:400 };
+        activeCelAction = { startCtxTime:start, mode:fill.word==='step'?'paddle-step':fill.word,
+          durationMs:410, lateOffsetMs:0, pose:btn };
+        document.body.dataset.fills = String(trial.fills.size);
+        const double = Boolean(trial.answer(t));
+
+        showFeedback(double ? 'DOUBLE!' : fill.word.toUpperCase()+'!', {durationMs:350});
+        return;
+      }
+    }
     if (closest) {
       judgedCues.add(closest.key);
       if (lessonCue.test(closest.key)) {
@@ -1147,7 +1210,7 @@
         if (isPaddleHit && !resolvedContactCues.has(closest.key)) {
           resolvedContactCues.add(closest.key);
           playOneShot("audio/clips/sfx_paddle_pop.wav", 1.0, false, contactDelaySec);
-          window.Stage01Env?.onBallHit(mode === "drive" ? 1.0 : 0.75, 0);
+          // Paddle contact has its own burst. The net stays planted.
           ballLaunch = {
             id: "riffalo-" + closest.key,
             kind: mode,
@@ -1248,11 +1311,42 @@
     }
   }
 
+  const menu = $("stage-menu");
+  const whistle = $("whistle");
+  $("transport").append($("btn-pause"), $("btn-restart"), $("btn-skip-end"));
+  let resumeOnClose = false;
+  async function openMenu() {
+    if (starting || menu.open || whistle.disabled) return;
+    resumeOnClose = playing && !paused;
+    whistle.disabled = true;
+    try {
+      if (resumeOnClose) await togglePause();
+      $("menu-title").textContent = playing ? "Paused" : "Stage menu";
+      $("transport").hidden = !playing;
+      menu.showModal();
+    } finally { whistle.disabled = false; }
+  }
+  function closeMenu(resume = resumeOnClose) {
+    menu.close();
+    whistle.focus();
+    if (resume && playing && paused) togglePause();
+    resumeOnClose = false;
+  }
+  whistle.onclick = openMenu;
+  $("menu-close").onclick = () => closeMenu();
+  menu.oncancel = e => { e.preventDefault(); closeMenu(); };
+  menu.addEventListener("click", e => {
+    if (e.target.closest("#transport button, [id^='overlay-']")) closeMenu(false);
+  }, true);
   window.addEventListener("keydown", (e) => {
+    if (menu.open) {
+      if (e.code === "KeyP" && !e.repeat) closeMenu(true);
+      return;
+    }
     if (e.repeat) return;
     if (e.code === "KeyP" || e.code === "Escape") {
       e.preventDefault();
-      togglePause();
+      if (playing) openMenu();
       return;
     }
     if (playing && ((e.shiftKey && e.code === "KeyE") || e.code === "Digit0")) {
@@ -1297,7 +1391,25 @@
   });
 
   const urlStartBar = parseInt(new URLSearchParams(window.location.search).get("bar") || "1", 10);
-  $("overlay-play").onclick = () => startStage(Number.isFinite(urlStartBar) && urlStartBar >= 1 ? urlStartBar : 1);
+  const selected = new URLSearchParams(location.search).get('riff');
+  const trialNames = {A:'Echo', B:'Remix', demo:'Watch remix'};
+  const trialLink = Object.hasOwn(trialNames,selected);
+  function launchTrial(mode) {
+    $("load-status").textContent = 'Loading the court…';
+    return startStage(13,false,mode);
+  }
+  if (trialLink) {
+    $("overlay-play").textContent = trialNames[selected]+' ▶';
+    $("load-status").textContent = selected==='A'?'Echo Dill with ← Drive, ↓ Dink, ↑ Step.': 'Echo ← ↓ ↑ on your turns. Add any arrows on the rings!';
+  }
+  $("overlay-play").onclick = () => trialLink ? launchTrial(selected) : startStage(Number.isFinite(urlStartBar) && urlStartBar >= 1 ? urlStartBar : 1);
+  if(fullWatch && !trialLink){
+    $("overlay-play").textContent="Watch full song ▶";
+    $("overlay-play").onclick=()=>startStage(1,true);
+  }
+  $("overlay-original").onclick=()=>launchTrial('A');
+  $("overlay-remix").onclick=()=>launchTrial('B');
+  $("overlay-demo").onclick=()=>launchTrial('demo');
   $("overlay-drill").onclick = () => startStage(9);
   $("overlay-combos").onclick = () => startStage(21);
   $("overlay-watch-opening").onclick = () => startStage(1, true);
@@ -1352,7 +1464,7 @@
   if ($("overlay-bridge")) $("overlay-bridge").onclick = () => startStage(46);
   if ($("overlay-finale")) $("overlay-finale").onclick = () => startStage(57);
   $("btn-pause").onclick = togglePause;
-  $("btn-restart").onclick = () => startStage(1, watchOpening);
+  $("btn-restart").onclick = () => trial.mode ? launchTrial(trial.mode) : startStage(1, watchOpening);
   if ($("btn-skip-end")) $("btn-skip-end").onclick = () => seekToBar(57);
 
   function getActivePhrase(barNum) {
@@ -1380,9 +1492,9 @@
     beatCtx.clearRect(0, 0, w, h);
 
     // 20 total slots: slots 0..3 are the 1-beat lead-in runway; slots 4..19 are cells 0..15
-    const padX = 36;
+    const padX = w < 420 ? 20 : 36;
     const spanW = w - padX * 2;
-    const slotX = (slot) => padX + (slot / 19) * spanW;
+    const slotX = (slot) => padX + (slot / 20) * spanW;
     const barProgress = playing ? ((t % BAR_SECONDS) / BAR_SECONDS) : 0;
 
     // Subtle divider between Lead-In Runway and Beat 1 (slot 4)
@@ -1421,7 +1533,7 @@
         beatCtx.strokeStyle = "#3b1f6b";
         beatCtx.lineWidth = 2.5;
         beatCtx.beginPath();
-        beatCtx.arc(x, 24, 15, 0, Math.PI * 2);
+        beatCtx.arc(x, 24, w < 360 ? 11 : 15, 0, Math.PI * 2);
         beatCtx.fill();
         beatCtx.stroke();
         beatCtx.fillStyle = "#fff5e4";
@@ -1433,11 +1545,28 @@
         beatCtx.fillStyle = hit ? "#4c9f50" : (judged ? "#d9534f" : "#f4c430");
         beatCtx.font = "900 12px system-ui, sans-serif";
         beatCtx.textAlign = "center";
-        beatCtx.fillText(cue.syllable || BTN_KEY_HINT[cue.button] || "", x, 58);
+        beatCtx.fillText(cue.syllable || BTN_KEY_HINT[cue.button] || "", x, Math.min(58, h - 4), Math.min(84, spanW / 5));
       });
     }
 
     if (playing) {
+      if (trial.unlocked(barNum,correctCues)) {
+        for (const slot of trial.slots) {
+          const x=slotX(4+slot*4), used=trial.fills.get(barNum+'-'+slot);
+          const passed=t-(barNum-1)*BAR_SECONDS > slot*.625+.175;
+          beatCtx.save();
+          beatCtx.strokeStyle=used?'#ffd21f':'#34c6c8';
+          if (!used && passed) beatCtx.globalAlpha=.28;
+          beatCtx.lineWidth=3;
+          beatCtx.beginPath();beatCtx.arc(x,24,w<360?11:15,0,Math.PI*2);beatCtx.stroke();
+          beatCtx.fillStyle=used?'#ffd21f':'#fff5e4';
+          beatCtx.textAlign='center';beatCtx.font='bold 16px system-ui';
+          beatCtx.fillText(used?BTN_KEY_HINT[used.btn]:'+',x,29);
+          beatCtx.font='bold 11px system-ui';
+          beatCtx.fillText(used?used.word.toUpperCase():'FILL',x,Math.min(58,h-4),spanW/5);
+          beatCtx.restore();
+        }
+      }
       // Main sliding head across slots 4..19
       const headX = slotX(4 + barProgress * 16);
       beatCtx.strokeStyle = playerTurn ? "#f4c430" : "#2ea89c";
@@ -1460,7 +1589,7 @@
         beatCtx.fillStyle = "#f4c430";
         beatCtx.font = "900 11px system-ui, sans-serif";
         beatCtx.textAlign = "center";
-        beatCtx.fillText("READY!", preX, 56);
+        beatCtx.fillText("READY!", preX, Math.min(56, h - 4));
         if (heroIconImg && heroIconImg.complete) {
           beatCtx.drawImage(heroIconImg, preX - 15, 2, 30, 30);
         }
@@ -1531,6 +1660,7 @@
       const t = songTime();
       if (openingActive && t < OPENING_END) {
         showOpening(t);
+        ensemble.intro(openingVideo.currentTime,reduceMotion);
         const openingBar = Math.floor(t / BAR_SECONDS) + 1;
         document.body.dataset.bar = openingBar;
         $("turn-badge").textContent = "INTRO";
@@ -1549,9 +1679,26 @@
       coachActionTimer = Math.max(0, coachActionTimer - delta);
       if (coachActionTimer <= 0) coachActionPose = "IDLE";
 
+      if (trial.mode && t>=45) {
+        const label=trialNames[trial.mode], hits=correctCues.size, count=trial.fills.size, extra=trial.mode!=='A';
+        stopStage();
+        $("load-status").textContent=label+' · '+hits+'/3 echoes'+(extra?' · '+count+' fills':'')+' · Whistle to switch';
+        requestAnimationFrame(animate);
+        return;
+      }
+      if (trial.mode==='demo') {
+        const demo=[[32.5,'SQUARE'],[37.5,'CROSS'],[38.125,'CROSS'],[39.375,'TRIANGLE'],
+          [42.5,'TRIANGLE'],[43.125,'CIRCLE'],[44.375,'SQUARE']];
+        for (const [at,btn] of demo) {
+          if (t>=at && !watchedInputs.has(at)) {
+            watchedInputs.add(at);
+            if (t-at<=TOLERANCE_S) handlePlayerButton(btn,true);
+          }
+        }
+      }
       if (watchOpening) {
         for (const lesson of chartData.phrases) {
-          if (lesson.player_bar !== barNum || lesson.phrase_id > 8) continue;
+          if (lesson.player_bar !== barNum || (!fullWatch && lesson.phrase_id > 8)) continue;
           lesson.cues.forEach((cue, index) => {
             const key = lesson.phrase_id + "_" + index;
             if (t < cue.target_sample / SAMPLE_RATE || watchedInputs.has(key)) return;
@@ -1560,6 +1707,9 @@
           });
         }
       }
+      const doubleBar = t < 40.5 ? 16 : 18;
+      const second = trial.fills.get(doubleBar+'-3');
+      binBeat(second && trial.fills.has(doubleBar+'-1') ? t-second.time : -1);
       const playerTurn = isPlayerBar(barNum);
       const coachTurn = !playerTurn;
       const phrase = getActivePhrase(barNum);
@@ -1829,7 +1979,7 @@
       const bridgeUsesCel = Boolean(bridgePose && bridgeMeshes[bridgePose]);
       const keepActionPose = frame && ["step-load", "step-release", "step-plant", "dink-demo", "swing-load", "swing-strike", "swing-arc", "pivot", "unwind", "drive-load", "drive-strike", "drive-finish"].includes(frame.pose);
       const isFailRoute = rank === "BAD" || rank === "AWFUL";
-      const v3Pose = (!bridgeSample && !keepActionPose && dillV3) ? dillV3.poseAt(barNum, t, isFailRoute) : null;
+      const v3Pose = trial.answer(t) || (!bridgeSample && !keepActionPose && dillV3) ? dillV3.poseAt(barNum, t, isFailRoute) : null;
       const useV3Pose = Boolean(v3Pose && dillV3Meshes[v3Pose]);
       for (const [name, mesh] of Object.entries(dillMeshes)) {
         mesh.visible = bridgeSample ? (bridgeUsesRuntime && name === bridgePose) : (!useV3Pose && Boolean(frame && frame.pose === name));
@@ -2059,10 +2209,9 @@
         }
       }
 
-      // Subtle paper-sway on unified backdrop
-      bendPaperMesh(backdropPlane, 0.06 * Math.sin(t * 1.1), 0);
+      ensemble.update(t,reduceMotion,isFailRoute);
 
-      if (!triggeredBars.has(barNum) && (!watchOpening || t < 60)) {
+      if (!triggeredBars.has(barNum) && (!watchOpening || fullWatch || t < 60)) {
         triggeredBars.add(barNum);
         if (barNum === 19) {
           $("feedback-banner").className = "";
@@ -2111,6 +2260,7 @@
         if (barNum > ph.player_bar && !evaluatedPhrases.has(ph.phrase_id)) {
           evaluatedPhrases.add(ph.phrase_id);
           const allHit = (ph.cues || []).every((_, idx) => correctCues.has(`${ph.phrase_id}_${idx}`));
+          ensemble.react(t,allHit);
           if (allHit) {
             const phraseText = (ph.cues || []).map((c) => c.syllable).join(" ").trim();
             if (phraseText) {
@@ -2177,7 +2327,8 @@
 
       document.body.classList.toggle("solo-bar", !phrase && !playerTurn && !isPlayerBar(barNum + 1));
       $("score-val").textContent = String(score).padStart(5, "0");
-      $("lyric-bar").textContent = updateLyricText(barNum, phrase);
+      $("lyric-bar").textContent = trial.unlocked(barNum,correctCues)
+        ? "Any arrow on +  ·  Make it yours!" : updateLyricText(barNum, phrase);
       $("turn-badge").textContent = playerTurn ? "YOUR TURN" : "COACH";
       $("turn-badge").className = playerTurn ? "player" : "coach";
 
@@ -2202,15 +2353,15 @@
       }
 
       const isBridgeStop = Boolean(bridgeSample && String(bridgeSample.coachPose || "").startsWith("stop-"));
-      window.Stage01Env?.update(delta, t, beatPhase, Math.floor(t / (BAR_SECONDS / 4)), isBridgeStop);
+      window.Stage01Env?.update(delta, t, beatPhase, Math.floor(t / (BAR_SECONDS / 4)), isBridgeStop,reduceMotion);
       drawBeatBar(t, barNum, playerTurn);
-      if (watchOpening && t >= 60) {
+      if (watchOpening && !fullWatch && t >= 60) {
         const result = score;
         stopStage();
         $("load-status").textContent = `Opening review complete · ${result} / 1000 points`;
       } else if (t >= 160.2) stopStage();
     } else if (!playing) {
-      window.Stage01Env?.update(delta, nowMs / 1000, 0, 0);
+      window.Stage01Env?.update(delta, 0, 0, 0,false,true);
       drawBeatBar(0, 0, false);
     }
 

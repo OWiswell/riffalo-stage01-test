@@ -854,6 +854,8 @@
     }
     $("btn-restart").disabled = true;
     $("btn-pause").disabled = true;
+    shotPauseActive = false;
+    syncShotPauseButton();
     if ($("btn-skip-end")) $("btn-skip-end").disabled = true;
     $("btn-pause").textContent = "Pause";
     $("turn-badge").textContent = "READY";
@@ -865,20 +867,33 @@
     clearBridgeVisuals();
   }
 
-  async function togglePause() {
+  let shotPauseActive = false;
+  function syncShotPauseButton() {
+    const btn = $("btn-shot-pause");
+    if (!btn) return;
+    btn.disabled = !playing;
+    btn.setAttribute("aria-pressed", paused ? "true" : "false");
+    btn.setAttribute("aria-label", paused ? "Resume game" : "Pause for screenshot");
+    btn.title = paused ? "Resume (P)" : "Pause / clean screenshot (P)";
+  }
+
+  async function togglePause({ clean = false } = {}) {
     if (!playing || !audioCtx) return;
     if (!paused) {
       await audioCtx.suspend();
       if (openingVideo) openingVideo.pause();
       paused = true;
+      shotPauseActive = clean;
       $("btn-pause").textContent = "Resume";
-      showFeedback("PAUSED — Press P to Resume", { persist: true, paused: true });
+      showFeedback(clean ? "" : "PAUSED — Press P to Resume", clean ? {} : { persist: true, paused: true });
     } else {
       await audioCtx.resume();
       paused = false;
+      shotPauseActive = false;
       $("btn-pause").textContent = "Pause";
       showFeedback("");
     }
+    syncShotPauseButton();
   }
 
   async function startStage(startBar = 1, watch = false, trialMode = '') {
@@ -973,6 +988,7 @@
       playing = true;
       $("btn-restart").disabled = false;
       $("btn-pause").disabled = false;
+      syncShotPauseButton();
       if ($("btn-skip-end")) $("btn-skip-end").disabled = false;
       $("btn-pause").textContent = "Pause";
       $("feedback-banner").className = "";
@@ -1357,9 +1373,15 @@
       return;
     }
     if (e.repeat) return;
-    if (e.code === "KeyP" || e.code === "Escape") {
+    if (e.code === "KeyP") {
       e.preventDefault();
-      if (playing) openMenu();
+      if (playing) togglePause({ clean: true });
+      return;
+    }
+    if (e.code === "Escape") {
+      e.preventDefault();
+      if (playing && paused && shotPauseActive) togglePause({ clean: true });
+      else if (playing) openMenu();
       return;
     }
     if (playing && ((e.shiftKey && e.code === "KeyE") || e.code === "Digit0")) {
@@ -1476,7 +1498,8 @@
   }
   if ($("overlay-bridge")) $("overlay-bridge").onclick = () => startStage(46);
   if ($("overlay-finale")) $("overlay-finale").onclick = () => startStage(57);
-  $("btn-pause").onclick = togglePause;
+  $("btn-pause").onclick = () => togglePause({ clean: false });
+  if ($("btn-shot-pause")) $("btn-shot-pause").onclick = () => togglePause({ clean: true });
   $("btn-restart").onclick = () => trial.mode ? launchTrial(trial.mode) : startStage(1, watchOpening);
   if ($("btn-skip-end")) $("btn-skip-end").onclick = () => seekToBar(57);
 

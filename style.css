@@ -621,6 +621,15 @@ body[data-duo="on"]:not(.in-overlay):not([data-opening="on"]) .touch-pad { width
 #load-status {margin:0; background:var(--ink); color:var(--cream); padding:4px 14px; font-size:clamp(13px,2.2vmin,19px); font-weight:600; border-radius:20px}
 #whistle {position:absolute;top:max(13px,env(safe-area-inset-top));right:max(14px,env(safe-area-inset-right));z-index:15; width:clamp(46px,8vmin,68px);aspect-ratio:1;padding:5px;border-radius:50%;display:grid;place-items:center}
 #whistle svg{width:100%;height:100%}
+#btn-shot-pause{position:absolute;top:max(13px,env(safe-area-inset-top));right:calc(max(14px,env(safe-area-inset-right)) + clamp(46px,8vmin,68px) + 10px);z-index:15;width:clamp(46px,8vmin,68px);aspect-ratio:1;padding:10px;border-radius:50%;display:grid;place-items:center;background:#fff5e4;color:#2b0043;border:3px solid #2b0043;box-shadow:0 3px 0 #2b0043;cursor:pointer;transition:opacity .15s,transform .08s}
+#btn-shot-pause svg{width:100%;height:100%}
+#btn-shot-pause .icon-play{display:none}
+#btn-shot-pause[aria-pressed="true"]{background:#ffd21f;opacity:.38}
+#btn-shot-pause[aria-pressed="true"]:hover,#btn-shot-pause[aria-pressed="true"]:focus-visible{opacity:1}
+#btn-shot-pause[aria-pressed="true"] .icon-pause{display:none}
+#btn-shot-pause[aria-pressed="true"] .icon-play{display:block}
+#btn-shot-pause:disabled{opacity:.35;cursor:default}
+#btn-shot-pause:focus-visible{outline:4px solid var(--teal);outline-offset:3px}
 #stage-menu {width:min(400px,94vw);max-height:90dvh;overflow:auto;background:var(--cream);border:4px solid var(--ink);border-radius:18px;color:var(--ink);padding:18px;box-shadow:0 7px var(--ink);touch-action:pan-y}
 #stage-menu::backdrop{background:#210d3a99}
 #stage-menu header {display:flex;justify-content:space-between;align-items:center}

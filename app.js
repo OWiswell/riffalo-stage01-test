@@ -759,7 +759,13 @@
     const introClips = [1, 3, 5].map(bar => "audio/coach/" + COACH_SOLO[bar]);
     const replyClips = ["step", "dink", "swing", "drive"].map(kind => "audio/" + eventMap.events["voc_" + kind].wav);
     const requiredAudio = [...introClips, ...lessonClips, ...comboCalls, LessonBridge.setupClip, ...replyClips, "audio/clips/sfx_paddle_pop.wav"];
-    const requiredBuffers = await Promise.all(requiredAudio.map(url => fetchAudioBuffer(url)));
+    // A cold non-opening start can play the whistle immediately after initAssets.
+    const contactAudio = ["dill_intro_whistle_pickup.wav", "dill_court_pock_hard.wav", "dill_court_pat_precise.wav"];
+    const [requiredBuffers, [whistle]] = await Promise.all([
+      Promise.all(requiredAudio.map(url => fetchAudioBuffer(url))),
+      Promise.all(contactAudio.map(name => fetchAudioBuffer("audio/clips/" + name)))
+    ]);
+    if (!whistle) await fetchAudioBuffer("audio/clips/sfx_whistle_start.wav");
     if (requiredBuffers.some(buffer => !buffer)) throw new Error("Intro or lesson audio could not load");
     Object.values(COACH_SOLO).forEach((f) => fetchAudioBuffer(`audio/coach/${f}`));
     Object.values(COACH_CALLS).forEach((f) => fetchAudioBuffer(`audio/coach/${f}`));

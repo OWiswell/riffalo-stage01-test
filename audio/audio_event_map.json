@@ -2,16 +2,60 @@
   "stage_id": "stage01_pickleball_kitchen_v2",
   "sample_rate": 48000,
   "events": {
-    "voc_step":  { "wav": "clips/voc_step.wav",  "text": "Step!" },
-    "voc_dink":  { "wav": "clips/voc_dink.wav",  "text": "Dink!" },
-    "voc_swing": { "wav": "clips/voc_swing.wav", "text": "Swing!" },
-    "voc_drive": { "wav": "clips/voc_drive.wav", "text": "Drive!" },
-    "adlib_yeah":      { "wav": "clips/adlib_yeah.wav",      "text": "Yeah!" },
-    "adlib_check":     { "wav": "clips/adlib_check.wav",     "text": "Check!" },
-    "adlib_uh":        { "wav": "clips/adlib_uh.wav",        "text": "Uh!" },
-    "sfx_whistle_start": { "wav": "clips/sfx_whistle_start.wav" },
-    "sfx_paddle_pop":    { "wav": "clips/sfx_paddle_pop.wav" },
-    "sfx_fault_buzz":    { "wav": "clips/sfx_fault_buzz.wav" },
-    "sfx_pickup_tick":   { "wav": "clips/sfx_pickup_tick.wav" }
+    "voc_step": {
+      "wav": "clips/voc_step.wav",
+      "text": "Step!"
+    },
+    "voc_dink": {
+      "wav": "clips/voc_dink.wav",
+      "text": "Dink!"
+    },
+    "voc_swing": {
+      "wav": "clips/voc_swing.wav",
+      "text": "Swing!"
+    },
+    "voc_drive": {
+      "wav": "clips/voc_drive.wav",
+      "text": "Drive!"
+    },
+    "adlib_yeah": {
+      "wav": "clips/adlib_yeah.wav",
+      "text": "Yeah!"
+    },
+    "adlib_check": {
+      "wav": "clips/adlib_check.wav",
+      "text": "Check!"
+    },
+    "adlib_uh": {
+      "wav": "clips/adlib_uh.wav",
+      "text": "Uh!"
+    },
+    "sfx_whistle_start": {
+      "wav": "clips/sfx_whistle_start.wav"
+    },
+    "sfx_paddle_pop": {
+      "wav": "clips/sfx_paddle_pop.wav"
+    },
+    "sfx_fault_buzz": {
+      "wav": "clips/sfx_fault_buzz.wav"
+    },
+    "sfx_pickup_tick": {
+      "wav": "clips/sfx_pickup_tick.wav"
+    },
+    "sfx_dill_intro_whistle_pickup": {
+      "wav": "clips/dill_intro_whistle_pickup.wav"
+    },
+    "sfx_dill_intro_motif_bar2": {
+      "wav": "clips/dill_intro_motif_bar2.wav"
+    },
+    "sfx_dill_intro_motif_bar4_answer": {
+      "wav": "clips/dill_intro_motif_bar4_answer.wav"
+    },
+    "sfx_dill_court_pock_hard": {
+      "wav": "clips/dill_court_pock_hard.wav"
+    },
+    "sfx_dill_court_pat_precise": {
+      "wav": "clips/dill_court_pat_precise.wav"
+    }
   }
 }

@@ -764,7 +764,7 @@
     Object.values(COACH_SOLO).forEach((f) => fetchAudioBuffer(`audio/coach/${f}`));
     Object.values(COACH_CALLS).forEach((f) => fetchAudioBuffer(`audio/coach/${f}`));
     COACH_REACTIONS.forEach((f) => fetchAudioBuffer(`audio/coach/${f}`));
-    ["sfx_whistle_start.wav", "sfx_paddle_pop.wav", "sfx_fault_buzz.wav", "sfx_pickup_tick.wav"].forEach((f) =>
+    ["sfx_whistle_start.wav", "sfx_paddle_pop.wav", "sfx_fault_buzz.wav", "sfx_pickup_tick.wav", "dill_intro_whistle_pickup.wav", "dill_intro_motif_bar2.wav", "dill_intro_motif_bar4_answer.wav", "dill_court_pock_hard.wav", "dill_court_pat_precise.wav"].forEach((f) =>
       fetchAudioBuffer(`audio/clips/${f}`)
     );
     Object.values(eventMap.events || {}).forEach((ev) => {
@@ -973,7 +973,11 @@
       $("feedback-banner").textContent = "";
       $("score-val").textContent = "00000";
       applyRankMix();
-      if (!withOpening) playOneShot("audio/clips/sfx_whistle_start.wav");
+      if (!withOpening) {
+        if (playOneShot("audio/clips/dill_intro_whistle_pickup.wav") === null) {
+          playOneShot("audio/clips/sfx_whistle_start.wav");
+        }
+      }
     } catch (err) {
       clearOpening();
       $("load-status").textContent = `Error: ${err.message}`;
@@ -1209,7 +1213,10 @@
 
         if (isPaddleHit && !resolvedContactCues.has(closest.key)) {
           resolvedContactCues.add(closest.key);
-          playOneShot("audio/clips/sfx_paddle_pop.wav", 1.0, false, contactDelaySec);
+          const hitSfx = mode === "dink" ? "audio/clips/dill_court_pat_precise.wav" : "audio/clips/dill_court_pock_hard.wav";
+          if (playOneShot(hitSfx, 1.0, false, contactDelaySec) === null) {
+            playOneShot("audio/clips/sfx_paddle_pop.wav", 1.0, false, contactDelaySec);
+          }
           // Paddle contact has its own burst. The net stays planted.
           ballLaunch = {
             id: "riffalo-" + closest.key,
